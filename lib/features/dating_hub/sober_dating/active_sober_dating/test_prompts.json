@@ -1,0 +1,62 @@
+[
+  {
+    "category": "Emotional Intelligence",
+    "icon": "psychology",
+    "prompt": "How do you show up when someone you care about is in pain?"
+  },
+  {
+    "category": "Emotional Intelligence",
+    "icon": "psychology",
+    "prompt": "What is one boundary you have learned to set without guilt?"
+  },
+  {
+    "category": "Spiritual Connection",
+    "icon": "self_improvement",
+    "prompt": "What daily practice keeps you spiritually grounded?"
+  },
+  {
+    "category": "Spiritual Connection",
+    "icon": "self_improvement",
+    "prompt": "When did you last feel truly connected to something bigger than yourself?"
+  },
+  {
+    "category": "Healing-Centered",
+    "icon": "healing",
+    "prompt": "What part of your recovery journey are you most proud of?"
+  },
+  {
+    "category": "Healing-Centered",
+    "icon": "healing",
+    "prompt": "How do you handle a bad day without falling back into old patterns?"
+  },
+  {
+    "category": "First Contact",
+    "icon": "waving_hand",
+    "prompt": "What is the best way someone can make you feel safe in a first conversation?"
+  },
+  {
+    "category": "First Contact",
+    "icon": "waving_hand",
+    "prompt": "If we met at a coffee shop, what would you want to talk about first?"
+  },
+  {
+    "category": "Fun and Playful",
+    "icon": "celebration",
+    "prompt": "What is your go-to sober activity that always puts you in a good mood?"
+  },
+  {
+    "category": "Fun and Playful",
+    "icon": "celebration",
+    "prompt": "If you could plan the perfect zero-pressure weekend, what would it look like?"
+  },
+  {
+    "category": "Emotional Intelligence",
+    "icon": "psychology",
+    "prompt": "What does emotional safety look like to you in a relationship?"
+  },
+  {
+    "category": "Healing-Centered",
+    "icon": "healing",
+    "prompt": "What song or book helped you through a difficult chapter of recovery?"
+  }
+]

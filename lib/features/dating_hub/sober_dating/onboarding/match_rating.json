@@ -1,0 +1,27 @@
+[
+  {
+    "min": 0,
+    "max": 69,
+    "description": "not match"
+  },
+  {
+    "min": 70,
+    "max": 79,
+    "description": "Strong Alignment"
+  },
+  {
+    "min": 80,
+    "max": 89,
+    "description": "Deep Compatibility"
+  },
+  {
+    "min": 90,
+    "max": 95,
+    "description": "Rare Harmony"
+  },
+  {
+    "min": 96,
+    "max": 100,
+    "description": "Destined Connection"
+  }
+]

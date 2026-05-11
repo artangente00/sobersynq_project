@@ -1,0 +1,126 @@
+[
+  {
+    "id": "full_name",
+    "question": "What's your name?",
+    "icon": "👤",
+    "display_name": "Full name",
+    "description": "Enter your full name so others know who you are.",
+    "input_type": "text_input",
+    "max_length": 50,
+    "options": [],
+    "allowsMultiple": false
+  },
+  {
+    "id": "profile_photo",
+    "question": "Add a profile photo",
+    "icon": "📸",
+    "display_name": "Profile photo",
+    "description": "Upload a photo so others can see who you are.",
+    "input_type": "image_picker",
+    "options": [],
+    "allowsMultiple": false
+  },
+  {
+    "id": "tagline",
+    "question": "What's your tagline?",
+    "icon": "✍️",
+    "display_name": "Tagline",
+    "description": "A short line that captures your vibe.",
+    "input_type": "text_input",
+    "max_length": 100,
+    "options": [],
+    "allowsMultiple": false
+  },
+  {
+    "id": "year_of_birth",
+    "question": "Year of birth?",
+    "icon": "🎂",
+    "display_name": "Year of birth",
+    "description": "Enter the year you were born.",
+    "input_type": "number_input",
+    "max_length": 4,
+    "options": [],
+    "allowsMultiple": false
+  },
+  {
+    "id": "looking_for",
+    "question": "Looking For?",
+    "icon": "🔥",
+    "display_name": "Looking for",
+    "description": "Choose the kind of connection you want right now.",
+    "options": ["Right now", "Tonight", "Regular FWB"],
+    "allowsMultiple": false
+  },
+  {
+    "id": "sexual_role",
+    "question": "Sexual Role?",
+    "icon": "↕️",
+    "display_name": "Sexual role",
+    "description": "Share how you usually like to play.",
+    "options": ["Top", "Bottom"],
+    "allowsMultiple": false
+  },
+  {
+    "id": "dick",
+    "question": "Dick?",
+    "icon": "🍆",
+    "display_name": "Dick",
+    "description": "Pick the descriptors that fit you best.",
+    "options": ["7-8 inches", "Thick", "Cut", "Curves up"],
+    "allowsMultiple": true
+  },
+  {
+    "id": "into",
+    "question": "Into?",
+    "icon": "⛓️",
+    "display_name": "Into",
+    "description": "Select the things you actively enjoy.",
+    "options": ["Bondage", "Edging", "Body worship", "Rough sex", "Spanking"],
+    "allowsMultiple": true
+  },
+  {
+    "id": "curious_about",
+    "question": "Curious About?",
+    "icon": "🧪",
+    "display_name": "Curious about",
+    "description": "Choose the things you are open to exploring.",
+    "options": ["Whipping", "Slings", "Electrostim"],
+    "allowsMultiple": true
+  },
+  {
+    "id": "hard_no",
+    "question": "Hard No?",
+    "icon": "🛑",
+    "display_name": "Hard no",
+    "description": "Mark the things that are completely off-limits.",
+    "options": ["Scat", "Blood play", "Extreme pain"],
+    "allowsMultiple": true
+  },
+  {
+    "id": "safe_sex",
+    "question": "Safe Sex?",
+    "icon": "🛡️",
+    "display_name": "Safe sex",
+    "description": "Share the practices that shape your boundaries.",
+    "options": ["Condoms always", "PrEP user", "Tested monthly"],
+    "allowsMultiple": true
+  },
+  {
+    "id": "location",
+    "question": "Location?",
+    "icon": "📍",
+    "display_name": "Location",
+    "description": "Choose the spaces that work best for you.",
+    "options": ["Hotel (I'll book)", "Your place", "My place"],
+    "allowsMultiple": true
+  },
+  {
+    "id": "substances",
+    "question": "Substances?",
+    "icon": "💊",
+    "display_name": "Substances",
+    "description": "Be direct about the environment you are okay with.",
+    "options": ["Sober only", "Drugs", "Alcohol okay", "420 friendly"],
+    "allowsMultiple": true
+  }
+]

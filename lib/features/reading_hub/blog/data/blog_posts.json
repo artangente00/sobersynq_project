@@ -1,0 +1,642 @@
+[
+  {
+    "id": 1,
+    "cat": "early-sobriety",
+    "tag": "Early Sobriety",
+    "tBg": "rgba(28,196,244,.12)",
+    "tClr": "#67e8f9",
+    "tBd": "rgba(28,196,244,.25)",
+    "sceneIdx": 0,
+    "time": "4 min · Audio",
+    "title": "The First Morning",
+    "excerpt": "The first morning sober feels like waking up inside someone else's life. Everything is too loud. Too bright. Too real.",
+    "track": "The First Morning",
+    "audioUrl": "https://sobersynq.org/wp-content/uploads/2026/02/The-First-Morning.mp3",
+    "author": "Bleu Byron",
+    "author_title": "Founder, SOBERSYNQ",
+    "body": [
+      {
+        "t": "p",
+        "tx": "The first morning sober feels like waking up inside someone else's life."
+      },
+      {
+        "t": "p",
+        "tx": "Everything is too loud. Too bright. Too real."
+      },
+      {
+        "t": "p",
+        "tx": "You lie there and think. Okay. I did it. One night. That is something."
+      },
+      {
+        "t": "p",
+        "tx": "Nobody tells you that early sobriety is mostly just waiting. Waiting for the shaking to stop. Waiting for the craving to pass. Waiting to feel like yourself again."
+      },
+      {
+        "t": "p",
+        "tx": "Except you are not sure who that is anymore, because you have been someone else for a long time."
+      },
+      {
+        "t": "p",
+        "tx": "The first days are not dramatic. They are quiet in a way that is almost unbearable."
+      },
+      {
+        "t": "q",
+        "tx": "That quiet is not emptiness. That quiet is your nervous system learning to rest."
+      },
+      {
+        "t": "p",
+        "tx": "That quiet is your body remembering it does not have to brace for impact every single morning."
+      },
+      {
+        "t": "p",
+        "tx": "You do not have to be okay yet. You just have to be here."
+      },
+      {
+        "t": "p",
+        "tx": "The first morning is enough. The second one comes whether you are ready or not."
+      },
+      {
+        "t": "q",
+        "tx": "And slowly, the mornings start to feel like yours again."
+      },
+      {
+        "t": "s",
+        "tx": "— Bleu Byron, Founder of SOBERSYNQ"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "cat": "recovery",
+    "tag": "Recovery",
+    "tBg": "rgba(110,43,255,.18)",
+    "tClr": "#a78bfa",
+    "tBd": "rgba(110,43,255,.3)",
+    "sceneIdx": 1,
+    "time": "5 min · Audio",
+    "title": "Sobriety Is About Stopping. Recovery Is About Healing.",
+    "excerpt": "One is an absence. The other is a becoming. You can be 90 days clean and still running the same patterns.",
+    "track": "Sobriety vs Recovery",
+    "audioUrl": "https://sobersynq.org/wp-content/uploads/2026/02/Sobriety-Is-About-Stopping.-Recovery-Is-About-Healing.mp3",
+    "author": "Bleu Byron",
+    "author_title": "Founder, SOBERSYNQ",
+    "body": [
+      {
+        "t": "p",
+        "tx": "The day you put it down — that was one kind of courage."
+      },
+      {
+        "t": "p",
+        "tx": "But the days after? That is a different kind entirely."
+      },
+      {
+        "t": "q",
+        "tx": "Sobriety gives you a clear head. Recovery gives you somewhere to go with it."
+      },
+      {
+        "t": "p",
+        "tx": "One is an absence. The other is a becoming."
+      },
+      {
+        "t": "p",
+        "tx": "A lot of people white-knuckle their way through the first part. They stop drinking, stop using, stop the behavior. And they think — okay. I did it. I am fixed."
+      },
+      {
+        "t": "p",
+        "tx": "But the body gets sober before the mind does. Before the heart does."
+      },
+      {
+        "t": "p",
+        "tx": "You can be ninety days clean and still be running the same patterns. The same loop of shame. The same reflex to escape. The same story about who you are and what you deserve."
+      },
+      {
+        "t": "q",
+        "tx": "Sobriety clears the screen. Recovery rewrites the code."
+      },
+      {
+        "t": "p",
+        "tx": "This is not a criticism. It is actually good news."
+      },
+      {
+        "t": "p",
+        "tx": "Because it means the work does not have to happen all at once. It means healing has a pace, and that pace is yours."
+      },
+      {
+        "t": "p",
+        "tx": "One day at a time was never just about not drinking. It was about not having to fix everything today."
+      },
+      {
+        "t": "p",
+        "tx": "You stopped. That took everything you had. Now you get to figure out what you are building."
+      },
+      {
+        "t": "q",
+        "tx": "That is not a burden. That is the whole point."
+      },
+      {
+        "t": "s",
+        "tx": "— Bleu Byron, Founder of SOBERSYNQ"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "cat": "identity",
+    "tag": "Identity",
+    "tBg": "rgba(74,120,255,.15)",
+    "tClr": "#93c5fd",
+    "tBd": "rgba(74,120,255,.3)",
+    "sceneIdx": 2,
+    "time": "4 min · Audio",
+    "title": "You Are Not Powerless Over Who You Become.",
+    "excerpt": "Recovery is not about discovering you have no power. It's about discovering where your power actually lives.",
+    "track": "Power & Becoming",
+    "audioUrl": "https://sobersynq.org/wp-content/uploads/2026/02/You-Are-Not-Powerless-Over-Who-You-Become.mp3",
+    "author": "Bleu Byron",
+    "author_title": "Founder, SOBERSYNQ",
+    "body": [
+      {
+        "t": "p",
+        "tx": "There is a phrase in recovery that stops a lot of people."
+      },
+      {
+        "t": "p",
+        "tx": "Powerless."
+      },
+      {
+        "t": "p",
+        "tx": "And it is true — in one specific and important way. Over the substance, over the compulsion at its peak, over the biochemistry of addiction? Yes. That kind of power was never really yours to hold."
+      },
+      {
+        "t": "p",
+        "tx": "But here is what the program also says, if you keep reading."
+      },
+      {
+        "t": "q",
+        "tx": "A power greater than ourselves could restore us to sanity."
+      },
+      {
+        "t": "p",
+        "tx": "Restore. Return. Bring back. Which means something was there before. And it can be there again."
+      },
+      {
+        "t": "p",
+        "tx": "Recovery is not about discovering that you have no power. It is about discovering where your power actually lives, and where it does not."
+      },
+      {
+        "t": "p",
+        "tx": "You are not powerful over the cravings the moment they hit. But you are powerful over what you do next."
+      },
+      {
+        "t": "p",
+        "tx": "You are not powerful over your past. But you are powerful over the meaning you assign to it."
+      },
+      {
+        "t": "q",
+        "tx": "Responsibility is not punishment. It is the proof that you came back."
+      },
+      {
+        "t": "p",
+        "tx": "You did not choose the addiction. You do get to choose the recovery."
+      },
+      {
+        "t": "s",
+        "tx": "— Bleu Byron, Founder of SOBERSYNQ"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "cat": "drug-use",
+    "tag": "Drug Use & Truth",
+    "tBg": "rgba(244,63,94,.12)",
+    "tClr": "#fda4af",
+    "tBd": "rgba(244,63,94,.25)",
+    "sceneIdx": 3,
+    "time": "5 min · Audio",
+    "title": "I'm Not an Alcoholic. I Just Like to Get High.",
+    "excerpt": "The labels we cling to aren't protecting our identity. They're protecting the habit.",
+    "track": "Labels & Truth",
+    "audioUrl": "https://sobersynq.org/wp-content/uploads/2026/02/Im-Not-an-Alcoholic.-I-Just-Like-to-Get-High.mp3",
+    "author": "Bleu Byron",
+    "author_title": "Founder, SOBERSYNQ",
+    "body": [
+      {
+        "t": "p",
+        "tx": "I never drank that much. I want to be clear about that."
+      },
+      {
+        "t": "p",
+        "tx": "It was other things. Pills. Powder. Whatever the weekend called for. But I was not sitting alone with a bottle every night, so I figured — that is not me. That is not my problem."
+      },
+      {
+        "t": "p",
+        "tx": "Alcohol was not my thing. So the word alcoholic never fit. And because it did not fit, I used it as a door. A way out of the conversation. A reason not to look too closely at anything else."
+      },
+      {
+        "t": "p",
+        "tx": "Here is what nobody said to me clearly enough, early enough."
+      },
+      {
+        "t": "q",
+        "tx": "Addiction does not care what your substance is. It cares about the pattern."
+      },
+      {
+        "t": "p",
+        "tx": "The using to escape. The using to feel normal. The using to get through the thing you cannot face without something in your system."
+      },
+      {
+        "t": "p",
+        "tx": "You can be addicted to cocaine and never touch a drink. You can be dependent on pills and think, at least I am not like those people. You can spend years drawing lines between yourself and the label, while the pattern keeps running underneath."
+      },
+      {
+        "t": "q",
+        "tx": "The label is not the point. The pattern is the point."
+      },
+      {
+        "t": "p",
+        "tx": "And the moment you stop debating what to call it, and start asking why you cannot stop — that is the moment everything can actually change."
+      },
+      {
+        "t": "p",
+        "tx": "You do not have to be an alcoholic to need recovery. You just have to be honest about what you are running from."
+      },
+      {
+        "t": "s",
+        "tx": "— Bleu Byron, Founder of SOBERSYNQ"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "cat": "relationships",
+    "tag": "Relationships",
+    "tBg": "rgba(234,179,8,.12)",
+    "tClr": "#fde68a",
+    "tBd": "rgba(234,179,8,.25)",
+    "sceneIdx": 4,
+    "time": "5 min · Audio",
+    "title": "What Getting Sober Did to My Relationships.",
+    "excerpt": "Some people got closer. Some disappeared. The ones who stayed had to meet a version of me they'd never seen before.",
+    "track": "Relationships in Recovery",
+    "audioUrl": "https://sobersynq.org/wp-content/uploads/2026/02/What-Getting-Sober-Did-to-My-Relationships.-1.mp3",
+    "author": "Bleu Byron",
+    "author_title": "Founder, SOBERSYNQ",
+    "body": [
+      {
+        "t": "p",
+        "tx": "Nobody warned me that getting sober would change who I wanted to be around."
+      },
+      {
+        "t": "p",
+        "tx": "I thought sobriety would fix things. Fix me, fix us, fix whatever had been broken for so long. I thought being clear-headed would make me a better friend, a better partner, a better version of everything I had been failing at."
+      },
+      {
+        "t": "p",
+        "tx": "And in some ways it did. But it also showed me things I had been too numb to see."
+      },
+      {
+        "t": "p",
+        "tx": "It showed me which relationships only worked when I was using. Which friendships were really just two people enabling each other and calling it loyalty. Which dynamics I had been maintaining because confronting them sober felt impossible."
+      },
+      {
+        "t": "q",
+        "tx": "Getting sober did not just change my chemistry. It changed my vision."
+      },
+      {
+        "t": "p",
+        "tx": "Some people in my life did not like the new clarity. Some people left. Some I had to let go of myself, which was harder."
+      },
+      {
+        "t": "p",
+        "tx": "But here is what I learned about relationships in recovery."
+      },
+      {
+        "t": "q",
+        "tx": "The ones worth keeping will make room for who you are becoming. They do not need you to stay small to feel comfortable."
+      },
+      {
+        "t": "p",
+        "tx": "The table gets smaller. And everyone still at it matters more."
+      },
+      {
+        "t": "s",
+        "tx": "— Bleu Byron, Founder of SOBERSYNQ"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "cat": "spirituality",
+    "tag": "Spirituality",
+    "tBg": "rgba(52,211,153,.12)",
+    "tClr": "#6ee7b7",
+    "tBd": "rgba(52,211,153,.25)",
+    "sceneIdx": 5,
+    "time": "5 min · Audio",
+    "title": "The God Thing. An Honest Conversation.",
+    "excerpt": "Whether you believe, doubt, or have been burned — there's something underneath the word 'spiritual' that belongs to you.",
+    "track": "The God Thing",
+    "audioUrl": "https://sobersynq.org/wp-content/uploads/2026/02/The-God-Thing.-An-Honest-Conversation.mp3",
+    "author": "Bleu Byron",
+    "author_title": "Founder, SOBERSYNQ",
+    "body": [
+      {
+        "t": "p",
+        "tx": "Let me be straight with you about the God thing."
+      },
+      {
+        "t": "p",
+        "tx": "Because for a lot of people, that is the moment they check out. Someone says higher power and something closes inside them. Old pain, old religion, old rules from someone else's life. And suddenly recovery feels like it belongs to other people."
+      },
+      {
+        "t": "p",
+        "tx": "I get it. I was one of those people."
+      },
+      {
+        "t": "q",
+        "tx": "The program does not tell you who or what your higher power has to be. It tells you that you cannot be it yourself."
+      },
+      {
+        "t": "p",
+        "tx": "Because most of us already tried that. We were the ones in charge. We made all the decisions. We managed everything right up until we could not."
+      },
+      {
+        "t": "p",
+        "tx": "Surrendering to something bigger than yourself is not weakness. It is accuracy."
+      },
+      {
+        "t": "p",
+        "tx": "Your higher power can be the ocean. It can be the group in that folding-chair circle. It can be something you do not have a name for yet. It can be the quiet feeling you get when you are making the right choice and you know it."
+      },
+      {
+        "t": "q",
+        "tx": "It does not have to look like anyone else's faith. It just has to be bigger than your own ego."
+      },
+      {
+        "t": "p",
+        "tx": "That is a low bar. And it saves lives."
+      },
+      {
+        "t": "s",
+        "tx": "— Bleu Byron, Founder of SOBERSYNQ"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "cat": "identity",
+    "tag": "Identity",
+    "tBg": "rgba(150,60,255,.15)",
+    "tClr": "#c4b5fd",
+    "tBd": "rgba(150,60,255,.3)",
+    "sceneIdx": 6,
+    "time": "4 min · Audio",
+    "title": "Who Were You Before All of This.",
+    "excerpt": "Recovery gives you back your attention. And when you finally have it back, you get to ask — what do I actually want to do with this?",
+    "track": "Before All of This",
+    "audioUrl": "https://sobersynq.org/wp-content/uploads/2026/02/Who-Were-You-Before-All-of-This.mp3",
+    "author": "Bleu Byron",
+    "author_title": "Founder, SOBERSYNQ",
+    "body": [
+      {
+        "t": "p",
+        "tx": "There is a question I want you to sit with."
+      },
+      {
+        "t": "q",
+        "tx": "Who were you before the substance became the main character?"
+      },
+      {
+        "t": "p",
+        "tx": "Not who you were trying to be. Not the version you performed for other people. The real one. The one with specific things they loved. Specific ways they saw the world. The one who existed before the using started filling in all the gaps."
+      },
+      {
+        "t": "p",
+        "tx": "Most people in recovery spend so much time focused on what they are stopping that they never ask what they are returning to."
+      },
+      {
+        "t": "p",
+        "tx": "But identity is not just something you build in recovery. Some of it is something you recover. Something that was always there, waiting underneath the noise."
+      },
+      {
+        "t": "q",
+        "tx": "Recovery gives you back your attention. And when you finally have it back, you get to ask — okay. What do I actually want to do with this?"
+      },
+      {
+        "t": "p",
+        "tx": "Who do I want to be when nobody is watching and nothing is at stake?"
+      },
+      {
+        "t": "p",
+        "tx": "Do not rush it. Let yourself be curious about yourself again."
+      },
+      {
+        "t": "q",
+        "tx": "That curiosity is not a small thing. That is how you find your way back to you."
+      },
+      {
+        "t": "s",
+        "tx": "— Bleu Byron, Founder of SOBERSYNQ"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "cat": "shame",
+    "tag": "Shame & Truth",
+    "tBg": "rgba(180,20,80,.12)",
+    "tClr": "#fca5a5",
+    "tBd": "rgba(180,20,80,.25)",
+    "sceneIdx": 7,
+    "time": "5 min · Audio",
+    "title": "On Shame. The Thing That Keeps You Sick.",
+    "excerpt": "Shame doesn't want you to move forward. It wants you to stay exactly where you are, convinced you're too broken to be worth the effort.",
+    "track": "On Shame",
+    "audioUrl": "https://sobersynq.org/wp-content/uploads/2026/02/On-Shame.-The-Thing-That-Keeps-You-Sick.mp3",
+    "author": "Bleu Byron",
+    "author_title": "Founder, SOBERSYNQ",
+    "body": [
+      {
+        "t": "q",
+        "tx": "Shame is not the same as guilt."
+      },
+      {
+        "t": "p",
+        "tx": "Guilt says, I did something bad. Shame says, I am something bad."
+      },
+      {
+        "t": "p",
+        "tx": "That distinction matters more than almost anything else in recovery."
+      },
+      {
+        "t": "p",
+        "tx": "Because guilt can be worked with. Guilt has edges. You can make amends for guilt. You can look at what happened, take responsibility, and move forward."
+      },
+      {
+        "t": "p",
+        "tx": "But shame does not work like that. Shame does not want you to move forward. Shame wants you to stay exactly where you are, convinced that you are too broken to be worth the effort."
+      },
+      {
+        "t": "p",
+        "tx": "And here is the cruelest thing about shame in addiction."
+      },
+      {
+        "t": "q",
+        "tx": "The using feeds it. Every time you use after you said you would not, shame grows. And then shame drives you back to the thing that feeds it. It is a closed loop. A trap with no visible door."
+      },
+      {
+        "t": "p",
+        "tx": "The door is telling someone the truth."
+      },
+      {
+        "t": "p",
+        "tx": "Not performing the truth. Not confessing for approval. Just saying, out loud, to another human being — here is what is actually happening with me."
+      },
+      {
+        "t": "p",
+        "tx": "That is the moment shame loses its grip. Because shame depends on silence. On the belief that if anyone really knew, they would leave."
+      },
+      {
+        "t": "q",
+        "tx": "Some people will. But the ones who stay are the ones who matter."
+      },
+      {
+        "t": "p",
+        "tx": "Tell one person the truth. That is where it starts."
+      },
+      {
+        "t": "s",
+        "tx": "— Bleu Byron, Founder of SOBERSYNQ"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "cat": "recovery",
+    "tag": "Recovery",
+    "tBg": "rgba(28,196,244,.12)",
+    "tClr": "#7dd3fc",
+    "tBd": "rgba(28,196,244,.25)",
+    "sceneIdx": 8,
+    "time": "5 min · Audio",
+    "title": "Relapse Is Not the End of Your Story.",
+    "excerpt": "You are not back at zero. Every single person who has long-term recovery has a story that includes hard days.",
+    "track": "Not the End",
+    "audioUrl": "https://sobersynq.org/wp-content/uploads/2026/02/Relapse-Is-Not-the-End-of-Your-Story.mp3",
+    "author": "Bleu Byron",
+    "author_title": "Founder, SOBERSYNQ",
+    "body": [
+      {
+        "t": "p",
+        "tx": "If you are listening to this after a relapse, I want to say something directly to you."
+      },
+      {
+        "t": "q",
+        "tx": "You are not back at zero."
+      },
+      {
+        "t": "p",
+        "tx": "I know that is what it feels like. I know the shame is loud right now. I know the voice in your head is listing all the days you lost, all the people you let down, all the evidence that you cannot do this."
+      },
+      {
+        "t": "p",
+        "tx": "That voice is not truth. That voice is the addiction talking."
+      },
+      {
+        "t": "p",
+        "tx": "Relapse is not proof that recovery is impossible for you. Relapse is part of many people's path. That is not an excuse. It is a fact. And pretending otherwise keeps people from asking for help when they need it most."
+      },
+      {
+        "t": "q",
+        "tx": "What matters now is not how you fell. What matters is what you do in the next twenty-four hours."
+      },
+      {
+        "t": "p",
+        "tx": "Every single person who has long-term recovery has a story that includes hard days. Days they are not proud of. Days they had to begin again."
+      },
+      {
+        "t": "q",
+        "tx": "Beginning again is not weakness. Beginning again is the whole practice."
+      },
+      {
+        "t": "p",
+        "tx": "You are not back at zero. You are exactly where the next chapter starts."
+      },
+      {
+        "t": "s",
+        "tx": "— Bleu Byron, Founder of SOBERSYNQ"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "cat": "growth",
+    "tag": "Growth",
+    "tBg": "rgba(0,200,120,.12)",
+    "tClr": "#6ee7b7",
+    "tBd": "rgba(0,200,120,.25)",
+    "sceneIdx": 9,
+    "time": "5 min · Audio",
+    "title": "Building a Life You Don't Want to Escape From.",
+    "excerpt": "The goal of recovery is not just to survive without the substance. Build a life so grounded, so genuinely yours, that escaping it loses its appeal.",
+    "track": "A Life Worth Living",
+    "audioUrl": "https://sobersynq.org/wp-content/uploads/2026/02/Building-a-Life-You-Dont-Want-to-Escape-From.mp3",
+    "author": "Bleu Byron",
+    "author_title": "Founder, SOBERSYNQ",
+    "body": [
+      {
+        "t": "p",
+        "tx": "At some point in recovery, the goal changes."
+      },
+      {
+        "t": "p",
+        "tx": "It stops being about not using. And it starts being about building something worth staying present for."
+      },
+      {
+        "t": "q",
+        "tx": "That shift is quiet. It does not announce itself."
+      },
+      {
+        "t": "p",
+        "tx": "One day you just notice that you are making a decision, not because you are avoiding a craving, but because you actually want something."
+      },
+      {
+        "t": "p",
+        "tx": "A morning that is yours. A conversation that is real. Work that means something. A relationship where you do not feel like you have to manage the version of yourself you are showing."
+      },
+      {
+        "t": "p",
+        "tx": "Sobriety just clears the ground. What you build on it is up to you."
+      },
+      {
+        "t": "p",
+        "tx": "And that is where a lot of people get stuck. Because for so long, the substance was the plan. It was how you got through the day, how you celebrated, how you coped, how you connected."
+      },
+      {
+        "t": "p",
+        "tx": "Now you have to figure out how to do all of those things as yourself, without a buffer."
+      },
+      {
+        "t": "q",
+        "tx": "That is hard. It is also the most important work you will ever do."
+      },
+      {
+        "t": "p",
+        "tx": "Because the goal of recovery is not just to survive without the substance. The goal is to build a life so grounded, so genuinely yours, that the idea of escaping it loses its appeal."
+      },
+      {
+        "t": "q",
+        "tx": "You are not just getting sober. You are getting a life."
+      },
+      {
+        "t": "p",
+        "tx": "One that fits you. One that you actually chose."
+      },
+      {
+        "t": "s",
+        "tx": "— Bleu Byron, Founder of SOBERSYNQ"
+      }
+    ]
+  }
+]

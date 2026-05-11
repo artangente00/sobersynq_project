@@ -1,0 +1,55 @@
+{
+  "public_photos": [
+    "https://images.unsplash.com/photo-1534030347209-467a5b0ad3e6?auto=format&fit=crop&w=600&q=80",
+    "https://images.unsplash.com/photo-1583195764036-6dc248ac07d9?auto=format&fit=crop&w=600&q=80",
+    "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=600&q=80"
+  ],
+  "private_photos": [
+    "https://images.unsplash.com/photo-1547425260-76bcadfb4f2c?auto=format&fit=crop&w=600&q=80",
+    "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=80",
+    "https://images.unsplash.com/photo-1492562080023-ab3db95bfbce?auto=format&fit=crop&w=600&q=80",
+    "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80",
+    "https://images.unsplash.com/photo-1504257432389-52343af06ae3?auto=format&fit=crop&w=600&q=80"
+  ],
+  "photo_requests": [
+    {
+      "uid": "user_marcus",
+      "requesterName": "Marcus",
+      "age": 31,
+      "message": "Clear on consent, safe sex, and hard no's. Mind sharing access?",
+      "requestedAt": "2026-03-15T14:30:00Z"
+    },
+    {
+      "uid": "user_dante",
+      "requesterName": "Dante",
+      "age": 28,
+      "message": "We matched 87%. I'd love to see more of you.",
+      "requestedAt": "2026-03-14T22:10:00Z"
+    },
+    {
+      "uid": "user_kai",
+      "requesterName": "Kai",
+      "age": 34,
+      "message": "95% match — top energy + bondage. Let's see if the rest clicks.",
+      "requestedAt": "2026-03-14T18:45:00Z"
+    },
+    {
+      "uid": "user_andre",
+      "requesterName": "Andre",
+      "age": 33,
+      "message": "Sober only, consent-first. Requesting private access.",
+      "requestedAt": "2026-03-13T09:20:00Z"
+    },
+    {
+      "uid": "user_leo",
+      "requesterName": "Leo",
+      "age": 26,
+      "message": "Into the same things. Would appreciate seeing your private set.",
+      "requestedAt": "2026-03-12T16:00:00Z"
+    }
+  ],
+  "access_granted": [
+    { "uid": "user_elijah", "grantedAt": "2026-03-11T10:00:00Z" },
+    { "uid": "user_renzo", "grantedAt": "2026-03-10T08:30:00Z" }
+  ]
+}

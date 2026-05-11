@@ -1,0 +1,37 @@
+# Build files
+
+build/
+
+**/build/
+
+# iOS
+
+ios/Pods/
+
+ios/.symlinks/
+
+ios/Flutter/Flutter.framework
+
+ios/Flutter/Flutter.podspec
+
+*.dSYM/
+
+# Android
+
+android/.gradle/
+
+android/app/build/
+
+# Dart/Flutter
+
+.dart_tool/
+
+.packages
+
+.pub-cache/
+
+.pub/
+
+EOF
+build/
+.claude/

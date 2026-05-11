@@ -1,0 +1,133 @@
+[
+  {
+    "id": "full_name",
+    "question": "What's your name?",
+    "icon": "👤",
+    "display_name": "Full name",
+    "description": "Enter your full name so others know who you are.",
+    "input_type": "text_input",
+    "max_length": 50,
+    "options": [],
+    "allowsMultiple": false
+  },
+  {
+    "id": "tagline",
+    "question": "What's your tagline?",
+    "icon": "✍️",
+    "display_name": "Tagline",
+    "description": "This will be displayed on your profile for other users to see.",
+    "input_type": "multiline_text_input",
+    "max_length": 150,
+    "options": [],
+    "allowsMultiple": false
+  },
+  {
+    "id": "date_of_birth",
+    "question": "Date of birth?",
+    "icon": "🎂",
+    "display_name": "Date of birth",
+    "description": "Select your date of birth so we can show your age on your profile.",
+    "input_type": "datepicker",
+    "options": [],
+    "allowsMultiple": false
+  },
+  {
+    "id": "profile_photo",
+    "question": "Add a profile photo",
+    "icon": "📸",
+    "display_name": "Profile photo",
+    "description": "Take a photo or choose one from your gallery.",
+    "input_type": "image_picker",
+    "options": [],
+    "allowsMultiple": false
+  },
+  {
+    "id": "kids",
+    "question": "Kids?",
+    "icon": "👶",
+    "display_name": "Has kids",
+    "description": "Choose the family path that fits where you are right now.",
+    "options": ["Yes", "No", "Want someday"],
+    "allowsMultiple": false
+  },
+  {
+    "id": "marriage_goals",
+    "question": "Marriage goals?",
+    "icon": "💍",
+    "display_name": "Marriage goals",
+    "description": "Pick the level of commitment you are open to.",
+    "options": ["Open to it", "Want it", "Not interested"],
+    "allowsMultiple": false
+  },
+  {
+    "id": "faith_spirituality",
+    "question": "Faith/Spirituality?",
+    "icon": "🕊️",
+    "display_name": "Faith or spirituality",
+    "description": "Share the belief system or spiritual lens that matters to you.",
+    "options": ["Buddhist", "Christian", "Spiritual", "Other"],
+    "allowsMultiple": false
+  },
+  {
+    "id": "relationship_type",
+    "question": "Relationship type?",
+    "icon": "💕",
+    "display_name": "Relationship type",
+    "description": "Select the relationship structure you are looking for.",
+    "options": ["Monogamous", "ENM", "Polyamorous"],
+    "allowsMultiple": false
+  },
+  {
+    "id": "emotional_availability",
+    "question": "Emotional availability?",
+    "icon": "🫶",
+    "display_name": "Emotional availability",
+    "description": "Be honest about what kind of connection you can hold right now.",
+    "options": ["Available", "Healing", "Depends"],
+    "allowsMultiple": false
+  },
+  {
+    "id": "relationship_intent",
+    "question": "Looking for a long term relationship?",
+    "icon": "🔎",
+    "display_name": "Looking for a long term relationship",
+    "description": "Share the kind of dating pace and commitment you are open to right now.",
+    "options": [
+      "Short term",
+      "Long term",
+      "Still figuring it out",
+      "Friendship first"
+    ],
+    "allowsMultiple": false
+  },
+  {
+    "id": "sobriety_start_date",
+    "question": "Date sobriety began?",
+    "icon": "📅",
+    "display_name": "Sobriety began on",
+    "description": "Choose the date that marks the beginning of your sobriety journey.",
+    "input_type": "datepicker",
+    "options": [],
+    "allowsMultiple": false
+  },
+  {
+    "id": "recovery_support_group",
+    "question": "Which recovery support group do you participate in?",
+    "icon": "🤝",
+    "display_name": "Recovery support group",
+    "description": "Select the recovery community that best reflects where you participate most often.",
+    "options": [
+      "Alcoholics Anonymous (AA)",
+      "Narcotics Anonymous (NA)",
+      "SMART Recovery",
+      "Recovery Dharma",
+      "Refuge Recovery",
+      "Celebrate Recovery",
+      "LifeRing Secular Recovery",
+      "Women for Sobriety (WFS)",
+      "SOS (Secular Organizations for Sobriety)",
+      "Cocaine Anonymous (CA)"
+    ],
+    "allowsMultiple": true
+  }
+]

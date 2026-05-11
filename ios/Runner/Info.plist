@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- Your existing keys... -->
+    <key>CFBundleDevelopmentRegion</key>
+    <string>$(DEVELOPMENT_LANGUAGE)</string>
+
+    <key>CFBundleDisplayName</key>
+    <string>SOBER SYNQ</string>
+
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+
+    <key>CFBundleIdentifier</key>
+    <string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+
+    <key>CFBundleName</key>
+    <string>SOBER SYNQ</string>
+
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+
+    <key>CFBundleShortVersionString</key>
+    <string>$(FLUTTER_BUILD_NAME)</string>
+
+    <key>CFBundleVersion</key>
+    <string>$(FLUTTER_BUILD_NUMBER)</string>
+
+    <key>LSRequiresIPhoneOS</key>
+    <true/>
+
+    <key>UILaunchStoryboardName</key>
+    <string>LaunchScreen</string>
+
+    <key>UIMainStoryboardFile</key>
+    <string>Main</string>
+
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+
+    <!-- ===== PRIVACY PERMISSIONS ===== -->
+
+    <!-- Location -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>SOBERSYNQ uses your location to help you find nearby recovery meetings and connect with local support through Sober Signal</string>
+
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>SOBERSYNQ uses your location to provide continuous support through Sober Signal and help you find recovery resources</string>
+
+    <key>NSLocationAlwaysUsageDescription</key>
+    <string>SoberSynq uses your location in the background for SOS features.</string>
+
+    <!-- Microphone -->
+    <key>NSMicrophoneUsageDescription</key>
+    <string>SOBERSYNQ needs access to your microphone for voice-to-text features and speaking with Celion, your AI recovery guide</string>
+
+    <!-- Speech Recognition -->
+    <key>NSSpeechRecognitionUsageDescription</key>
+    <string>SOBERSYNQ uses speech recognition to transcribe your voice messages and conversations with Celion</string>
+
+    <!-- Camera -->
+    <key>NSCameraUsageDescription</key>
+    <string>SOBERSYNQ needs camera access to take photos for your profile, gratitude posts, and visual journaling</string>
+
+    <!-- Photo Library -->
+    <key>NSPhotoLibraryUsageDescription</key>
+    <string>Sober Synq needs access to your photo library so you can select and upload images.</string>
+
+    <key>NSPhotoLibraryAddUsageDescription</key>
+    <string>Sober Synq may save images or exports to your photo library when you choose to do so.</string>
+
+    <!-- Contacts -->
+    <key>NSContactsUsageDescription</key>
+    <string>SOBERSYNQ needs access to your contacts to help you connect with friends and accountability partners</string>
+
+    <!-- Screen Time / SafeGuard (Family Controls) -->
+    <key>NSFamilyControlsUsageDescription</key>
+    <string>SOBERSYNQ uses Screen Time controls only when you enable SafeGuard to help you manage app access as part of your recovery plan.</string>
+
+    <!-- Motion -->
+    <key>NSMotionUsageDescription</key>
+    <string>SOBERSYNQ uses motion data to enhance wellness tracking and activity monitoring</string>
+
+    <!-- HealthKit -->
+    <key>NSHealthShareUsageDescription</key>
+    <string>SoberSynq reads your health data to detect early warning signs and support your recovery.</string>
+    <key>NSHealthUpdateUsageDescription</key>
+    <string>SoberSynq writes recovery milestones to your Health app.</string>
+
+    <!-- ✅ FIXED - Background Modes with required BGTaskScheduler identifiers -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>processing</string>
+        <string>fetch</string>
+    </array>
+
+    <!-- ✅ ADDED - Required when using 'processing' background mode -->
+    <key>BGTaskSchedulerPermittedIdentifiers</key>
+    <array>
+        <string>com.sobersynq.healthsync</string>
+        <string>com.sobersynq.datarefresh</string>
+    </array>
+
+    <key>GIDClientID</key>
+    <string>563110309976-r8r9m8bnpmr60ns2e6bbpkt7ldttlaaj.apps.googleusercontent.com</string>
+    <key>CFBundleURLTypes</key>
+    <array>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLName</key>
+            <string>com.sober.synq</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>sobersynq</string>
+            </array>
+        </dict>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>com.googleusercontent.apps.563110309976-r8r9m8bnpmr60ns2e6bbpkt7ldttlaaj</string>
+            </array>
+        </dict>
+        <dict>
+            <key>CFBundleTypeRole</key>
+            <string>Editor</string>
+            <key>CFBundleURLSchemes</key>
+            <array>
+                <string>fb1605968504016388</string>
+            </array>
+        </dict>
+    </array>
+    <key>CADisableMinimumFrameDurationOnPhone</key>
+    <true/>
+    <key>UIApplicationSupportsIndirectInputEvents</key>
+    <true/>
+    <key>ITSAppUsesNonExemptEncryption</key>
+    <false/>
+    <key>FacebookAppID</key>
+    <string>1605968504016388</string>
+    <key>FacebookClientToken</key>
+    <string>ff4e09854da675e70e7b0c3fdf639000</string>
+    <key>FacebookDisplayName</key>
+    <string>SOBER SYNQ</string>
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+        <string>fbapi</string>
+        <string>fb-messenger-share-api</string>
+        <string>fbauth2</string>
+        <string>fbshareextension</string>
+    </array>
+</dict>
+</plist>

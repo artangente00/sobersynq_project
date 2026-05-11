@@ -1,0 +1,2502 @@
+[
+    {
+        "id": "emotional_intelligence_001",
+        "category": "Emotional Intelligence",
+        "question": "How do you usually respond when someone you care about pulls away without explaining why?"
+    },
+    {
+        "id": "emotional_intelligence_002",
+        "category": "Emotional Intelligence",
+        "question": "How do you usually respond when a conversation suddenly becomes emotionally intense?"
+    },
+    {
+        "id": "emotional_intelligence_003",
+        "category": "Emotional Intelligence",
+        "question": "How do you usually respond when you realize you were wrong in an argument?"
+    },
+    {
+        "id": "emotional_intelligence_004",
+        "category": "Emotional Intelligence",
+        "question": "How do you usually respond when someone shares something vulnerable with you?"
+    },
+    {
+        "id": "emotional_intelligence_005",
+        "category": "Emotional Intelligence",
+        "question": "How do you usually respond when plans change at the last minute?"
+    },
+    {
+        "id": "emotional_intelligence_006",
+        "category": "Emotional Intelligence",
+        "question": "How do you usually respond when someone criticizes something you're proud of?"
+    },
+    {
+        "id": "emotional_intelligence_007",
+        "category": "Emotional Intelligence",
+        "question": "How do you usually respond when you feel overwhelmed by emotions in public?"
+    },
+    {
+        "id": "emotional_intelligence_008",
+        "category": "Emotional Intelligence",
+        "question": "How do you usually respond when a friend cancels on you repeatedly?"
+    },
+    {
+        "id": "emotional_intelligence_009",
+        "category": "Emotional Intelligence",
+        "question": "How do you usually respond when you sense someone is not being honest with you?"
+    },
+    {
+        "id": "emotional_intelligence_010",
+        "category": "Emotional Intelligence",
+        "question": "How do you usually respond when a loved one is going through a hard time and you can't fix it?"
+    },
+    {
+        "id": "emotional_intelligence_011",
+        "category": "Emotional Intelligence",
+        "question": "What helps you stay grounded when a difficult memory surfaces unexpectedly?"
+    },
+    {
+        "id": "emotional_intelligence_012",
+        "category": "Emotional Intelligence",
+        "question": "What helps you stay grounded when you feel pressure to be someone you're not?"
+    },
+    {
+        "id": "emotional_intelligence_013",
+        "category": "Emotional Intelligence",
+        "question": "What helps you stay grounded when everything around you feels chaotic?"
+    },
+    {
+        "id": "emotional_intelligence_014",
+        "category": "Emotional Intelligence",
+        "question": "What helps you stay grounded when you're triggered by something from your past?"
+    },
+    {
+        "id": "emotional_intelligence_015",
+        "category": "Emotional Intelligence",
+        "question": "What helps you stay grounded when you haven't slept well and emotions run high?"
+    },
+    {
+        "id": "emotional_intelligence_016",
+        "category": "Emotional Intelligence",
+        "question": "What helps you stay grounded when social media makes you feel behind in life?"
+    },
+    {
+        "id": "emotional_intelligence_017",
+        "category": "Emotional Intelligence",
+        "question": "What helps you stay grounded when someone questions your recovery journey?"
+    },
+    {
+        "id": "emotional_intelligence_018",
+        "category": "Emotional Intelligence",
+        "question": "What helps you stay grounded when you feel lonely even around people?"
+    },
+    {
+        "id": "emotional_intelligence_019",
+        "category": "Emotional Intelligence",
+        "question": "What helps you stay grounded when you're anxious about something you can't control?"
+    },
+    {
+        "id": "emotional_intelligence_020",
+        "category": "Emotional Intelligence",
+        "question": "What helps you stay grounded when the holidays bring up complicated feelings?"
+    },
+    {
+        "id": "emotional_intelligence_021",
+        "category": "Emotional Intelligence",
+        "question": "How can someone tell that you're truly comfortable around them?"
+    },
+    {
+        "id": "emotional_intelligence_022",
+        "category": "Emotional Intelligence",
+        "question": "How can someone tell that you need some quiet time alone?"
+    },
+    {
+        "id": "emotional_intelligence_023",
+        "category": "Emotional Intelligence",
+        "question": "How can someone tell that you're feeling emotionally drained?"
+    },
+    {
+        "id": "emotional_intelligence_024",
+        "category": "Emotional Intelligence",
+        "question": "How can someone tell that you're starting to trust them?"
+    },
+    {
+        "id": "emotional_intelligence_025",
+        "category": "Emotional Intelligence",
+        "question": "How can someone tell that you're genuinely happy versus just performing happiness?"
+    },
+    {
+        "id": "emotional_intelligence_026",
+        "category": "Emotional Intelligence",
+        "question": "How can someone tell that you're feeling disconnected from yourself?"
+    },
+    {
+        "id": "emotional_intelligence_027",
+        "category": "Emotional Intelligence",
+        "question": "How can someone tell that their words truly landed with you?"
+    },
+    {
+        "id": "emotional_intelligence_028",
+        "category": "Emotional Intelligence",
+        "question": "How can someone tell that you're processing something difficult internally?"
+    },
+    {
+        "id": "emotional_intelligence_029",
+        "category": "Emotional Intelligence",
+        "question": "How can someone tell that you feel safe enough to be vulnerable?"
+    },
+    {
+        "id": "emotional_intelligence_030",
+        "category": "Emotional Intelligence",
+        "question": "How can someone tell that you're holding back something you want to say?"
+    },
+    {
+        "id": "emotional_intelligence_031",
+        "category": "Emotional Intelligence",
+        "question": "What do you most appreciate when someone is trying to make you feel better?"
+    },
+    {
+        "id": "emotional_intelligence_032",
+        "category": "Emotional Intelligence",
+        "question": "What do you most appreciate when you're having a low-energy day?"
+    },
+    {
+        "id": "emotional_intelligence_033",
+        "category": "Emotional Intelligence",
+        "question": "What do you most appreciate when someone apologizes to you?"
+    },
+    {
+        "id": "emotional_intelligence_034",
+        "category": "Emotional Intelligence",
+        "question": "What do you most appreciate when someone checks in on you without being asked?"
+    },
+    {
+        "id": "emotional_intelligence_035",
+        "category": "Emotional Intelligence",
+        "question": "What do you most appreciate when you're celebrating a recovery milestone?"
+    },
+    {
+        "id": "emotional_intelligence_036",
+        "category": "Emotional Intelligence",
+        "question": "What do you most appreciate when someone gives you space after a disagreement?"
+    },
+    {
+        "id": "emotional_intelligence_037",
+        "category": "Emotional Intelligence",
+        "question": "What do you most appreciate when someone remembers something small you shared?"
+    },
+    {
+        "id": "emotional_intelligence_038",
+        "category": "Emotional Intelligence",
+        "question": "What do you most appreciate when you're opening up for the first time?"
+    },
+    {
+        "id": "emotional_intelligence_039",
+        "category": "Emotional Intelligence",
+        "question": "What do you most appreciate when someone shows they're listening deeply?"
+    },
+    {
+        "id": "emotional_intelligence_040",
+        "category": "Emotional Intelligence",
+        "question": "What do you most appreciate when someone supports you without trying to fix you?"
+    },
+    {
+        "id": "emotional_intelligence_041",
+        "category": "Emotional Intelligence",
+        "question": "How do you repair connection after saying something you regret?"
+    },
+    {
+        "id": "emotional_intelligence_042",
+        "category": "Emotional Intelligence",
+        "question": "How do you repair connection after a long period of silence between you and someone?"
+    },
+    {
+        "id": "emotional_intelligence_043",
+        "category": "Emotional Intelligence",
+        "question": "How do you repair connection after you realize you were dismissive of someone's feelings?"
+    },
+    {
+        "id": "emotional_intelligence_044",
+        "category": "Emotional Intelligence",
+        "question": "How do you repair connection after a misunderstanding that escalated too far?"
+    },
+    {
+        "id": "emotional_intelligence_045",
+        "category": "Emotional Intelligence",
+        "question": "How do you repair connection after accidentally crossing someone's boundary?"
+    },
+    {
+        "id": "emotional_intelligence_046",
+        "category": "Emotional Intelligence",
+        "question": "How do you repair connection after your own stress spilled onto someone else?"
+    },
+    {
+        "id": "emotional_intelligence_047",
+        "category": "Emotional Intelligence",
+        "question": "How do you repair connection after feeling too ashamed to reach out first?"
+    },
+    {
+        "id": "emotional_intelligence_048",
+        "category": "Emotional Intelligence",
+        "question": "How do you repair connection after breaking a promise you meant to keep?"
+    },
+    {
+        "id": "emotional_intelligence_049",
+        "category": "Emotional Intelligence",
+        "question": "How do you repair connection after letting fear keep you from showing up?"
+    },
+    {
+        "id": "emotional_intelligence_050",
+        "category": "Emotional Intelligence",
+        "question": "How do you repair connection after discovering you hurt someone without realizing it?"
+    },
+    {
+        "id": "emotional_intelligence_051",
+        "category": "Emotional Intelligence",
+        "question": "What boundary matters most when you're starting to date someone new?"
+    },
+    {
+        "id": "emotional_intelligence_052",
+        "category": "Emotional Intelligence",
+        "question": "What boundary matters most when someone wants to know about your past?"
+    },
+    {
+        "id": "emotional_intelligence_053",
+        "category": "Emotional Intelligence",
+        "question": "What boundary matters most when you're feeling emotionally stretched thin?"
+    },
+    {
+        "id": "emotional_intelligence_054",
+        "category": "Emotional Intelligence",
+        "question": "What boundary matters most when a partner's habits conflict with your sobriety?"
+    },
+    {
+        "id": "emotional_intelligence_055",
+        "category": "Emotional Intelligence",
+        "question": "What boundary matters most when family members have opinions about your relationships?"
+    },
+    {
+        "id": "emotional_intelligence_056",
+        "category": "Emotional Intelligence",
+        "question": "What boundary matters most when texting habits don't quite match in a new relationship?"
+    },
+    {
+        "id": "emotional_intelligence_057",
+        "category": "Emotional Intelligence",
+        "question": "What boundary matters most when someone wants to move faster than you're comfortable with?"
+    },
+    {
+        "id": "emotional_intelligence_058",
+        "category": "Emotional Intelligence",
+        "question": "What boundary matters most when you need alone time but your partner takes it personally?"
+    },
+    {
+        "id": "emotional_intelligence_059",
+        "category": "Emotional Intelligence",
+        "question": "What boundary matters most when sharing your recovery story with a new person?"
+    },
+    {
+        "id": "emotional_intelligence_060",
+        "category": "Emotional Intelligence",
+        "question": "What boundary matters most when conflicts arise around alcohol at social events?"
+    },
+    {
+        "id": "emotional_intelligence_061",
+        "category": "Emotional Intelligence",
+        "question": "What helps you open up when you've been hurt in past relationships?"
+    },
+    {
+        "id": "emotional_intelligence_062",
+        "category": "Emotional Intelligence",
+        "question": "What helps you open up when you're afraid of being judged for your story?"
+    },
+    {
+        "id": "emotional_intelligence_063",
+        "category": "Emotional Intelligence",
+        "question": "What helps you open up when trust doesn't come easily to you?"
+    },
+    {
+        "id": "emotional_intelligence_064",
+        "category": "Emotional Intelligence",
+        "question": "What helps you open up when someone is showing genuine interest in you?"
+    },
+    {
+        "id": "emotional_intelligence_065",
+        "category": "Emotional Intelligence",
+        "question": "What helps you open up when you feel nervous about saying too much too soon?"
+    },
+    {
+        "id": "emotional_intelligence_066",
+        "category": "Emotional Intelligence",
+        "question": "What helps you open up when the other person is also visibly nervous?"
+    },
+    {
+        "id": "emotional_intelligence_067",
+        "category": "Emotional Intelligence",
+        "question": "What helps you open up when you've been keeping your guard up for a long time?"
+    },
+    {
+        "id": "emotional_intelligence_068",
+        "category": "Emotional Intelligence",
+        "question": "What helps you open up when someone asks about your sobriety for the first time?"
+    },
+    {
+        "id": "emotional_intelligence_069",
+        "category": "Emotional Intelligence",
+        "question": "What helps you open up when you usually default to humor to avoid deeper talk?"
+    },
+    {
+        "id": "emotional_intelligence_070",
+        "category": "Emotional Intelligence",
+        "question": "What helps you open up when you're not sure the other person will understand?"
+    },
+    {
+        "id": "emotional_intelligence_071",
+        "category": "Emotional Intelligence",
+        "question": "How do you recognize that a relationship is bringing out the best in you?"
+    },
+    {
+        "id": "emotional_intelligence_072",
+        "category": "Emotional Intelligence",
+        "question": "How do you recognize that you need to slow down emotionally?"
+    },
+    {
+        "id": "emotional_intelligence_073",
+        "category": "Emotional Intelligence",
+        "question": "How do you recognize that someone respects your boundaries without you having to repeat them?"
+    },
+    {
+        "id": "emotional_intelligence_074",
+        "category": "Emotional Intelligence",
+        "question": "How do you recognize that you're people-pleasing instead of being honest?"
+    },
+    {
+        "id": "emotional_intelligence_075",
+        "category": "Emotional Intelligence",
+        "question": "How do you recognize that a friendship or connection has become one-sided?"
+    },
+    {
+        "id": "emotional_intelligence_076",
+        "category": "Emotional Intelligence",
+        "question": "How do you recognize that you've grown since your last relationship?"
+    },
+    {
+        "id": "emotional_intelligence_077",
+        "category": "Emotional Intelligence",
+        "question": "How do you recognize that someone genuinely cares versus just being polite?"
+    },
+    {
+        "id": "emotional_intelligence_078",
+        "category": "Emotional Intelligence",
+        "question": "How do you recognize that fear is guiding your decisions instead of clarity?"
+    },
+    {
+        "id": "emotional_intelligence_079",
+        "category": "Emotional Intelligence",
+        "question": "How do you recognize that you're ready to let someone new into your life?"
+    },
+    {
+        "id": "emotional_intelligence_080",
+        "category": "Emotional Intelligence",
+        "question": "How do you recognize that a conversation has shifted from surface-level to genuinely meaningful?"
+    },
+    {
+        "id": "emotional_intelligence_081",
+        "category": "Emotional Intelligence",
+        "question": "What kind of support feels best when you've had a rough day and just want to feel met?"
+    },
+    {
+        "id": "emotional_intelligence_082",
+        "category": "Emotional Intelligence",
+        "question": "What kind of support feels best when you're celebrating a victory nobody else understands?"
+    },
+    {
+        "id": "emotional_intelligence_083",
+        "category": "Emotional Intelligence",
+        "question": "What kind of support feels best when you're struggling but don't want to be a burden?"
+    },
+    {
+        "id": "emotional_intelligence_084",
+        "category": "Emotional Intelligence",
+        "question": "What kind of support feels best when someone is going through the same thing you once did?"
+    },
+    {
+        "id": "emotional_intelligence_085",
+        "category": "Emotional Intelligence",
+        "question": "What kind of support feels best when you just need to vent without advice?"
+    },
+    {
+        "id": "emotional_intelligence_086",
+        "category": "Emotional Intelligence",
+        "question": "What kind of support feels best when your progress feels invisible to others?"
+    },
+    {
+        "id": "emotional_intelligence_087",
+        "category": "Emotional Intelligence",
+        "question": "What kind of support feels best when you're having a hard time and someone texts instead of calls?"
+    },
+    {
+        "id": "emotional_intelligence_088",
+        "category": "Emotional Intelligence",
+        "question": "What kind of support feels best when a partner notices you're off without you saying anything?"
+    },
+    {
+        "id": "emotional_intelligence_089",
+        "category": "Emotional Intelligence",
+        "question": "What kind of support feels best when you're dealing with cravings or triggers?"
+    },
+    {
+        "id": "emotional_intelligence_090",
+        "category": "Emotional Intelligence",
+        "question": "What kind of support feels best when you need encouragement to keep going?"
+    },
+    {
+        "id": "emotional_intelligence_091",
+        "category": "Emotional Intelligence",
+        "question": "How do you protect your peace when someone close to you is being negative?"
+    },
+    {
+        "id": "emotional_intelligence_092",
+        "category": "Emotional Intelligence",
+        "question": "How do you protect your peace when an old pattern tries to pull you back?"
+    },
+    {
+        "id": "emotional_intelligence_093",
+        "category": "Emotional Intelligence",
+        "question": "How do you protect your peace when social situations revolve around drinking?"
+    },
+    {
+        "id": "emotional_intelligence_094",
+        "category": "Emotional Intelligence",
+        "question": "How do you protect your peace when you feel pressure to explain your choices?"
+    },
+    {
+        "id": "emotional_intelligence_095",
+        "category": "Emotional Intelligence",
+        "question": "How do you protect your peace when someone from your past reaches out unexpectedly?"
+    },
+    {
+        "id": "emotional_intelligence_096",
+        "category": "Emotional Intelligence",
+        "question": "How do you protect your peace when the news or world events feel overwhelming?"
+    },
+    {
+        "id": "emotional_intelligence_097",
+        "category": "Emotional Intelligence",
+        "question": "How do you protect your peace when you compare your progress to someone else's?"
+    },
+    {
+        "id": "emotional_intelligence_098",
+        "category": "Emotional Intelligence",
+        "question": "How do you protect your peace when someone dismisses your boundaries?"
+    },
+    {
+        "id": "emotional_intelligence_099",
+        "category": "Emotional Intelligence",
+        "question": "How do you protect your peace when dating feels exhausting instead of exciting?"
+    },
+    {
+        "id": "emotional_intelligence_100",
+        "category": "Emotional Intelligence",
+        "question": "How do you protect your peace when you're giving more than you're receiving?"
+    },
+    {
+        "id": "spiritual_connection_001",
+        "category": "Spiritual Connection",
+        "question": "Where do you feel most connected to something bigger when you're completely alone in nature?"
+    },
+    {
+        "id": "spiritual_connection_002",
+        "category": "Spiritual Connection",
+        "question": "Where do you feel most connected to something bigger when you reflect on how far you've come?"
+    },
+    {
+        "id": "spiritual_connection_003",
+        "category": "Spiritual Connection",
+        "question": "Where do you feel most connected to something bigger when you share a deep conversation with someone?"
+    },
+    {
+        "id": "spiritual_connection_004",
+        "category": "Spiritual Connection",
+        "question": "Where do you feel most connected to something bigger when the world goes quiet around you?"
+    },
+    {
+        "id": "spiritual_connection_005",
+        "category": "Spiritual Connection",
+        "question": "Where do you feel most connected to something bigger when a stranger shows unexpected kindness?"
+    },
+    {
+        "id": "spiritual_connection_006",
+        "category": "Spiritual Connection",
+        "question": "Where do you feel most connected to something bigger when music touches something words can't reach?"
+    },
+    {
+        "id": "spiritual_connection_007",
+        "category": "Spiritual Connection",
+        "question": "Where do you feel most connected to something bigger when you witness someone else's healing?"
+    },
+    {
+        "id": "spiritual_connection_008",
+        "category": "Spiritual Connection",
+        "question": "Where do you feel most connected to something bigger when you experience something beautiful you didn't plan?"
+    },
+    {
+        "id": "spiritual_connection_009",
+        "category": "Spiritual Connection",
+        "question": "Where do you feel most connected to something bigger when you look at the sky on a clear night?"
+    },
+    {
+        "id": "spiritual_connection_010",
+        "category": "Spiritual Connection",
+        "question": "Where do you feel most connected to something bigger when you think about the people who shaped who you are?"
+    },
+    {
+        "id": "spiritual_connection_011",
+        "category": "Spiritual Connection",
+        "question": "What practice brings you back to yourself when you've been running on autopilot?"
+    },
+    {
+        "id": "spiritual_connection_012",
+        "category": "Spiritual Connection",
+        "question": "What practice brings you back to yourself when stress has you disconnected from your body?"
+    },
+    {
+        "id": "spiritual_connection_013",
+        "category": "Spiritual Connection",
+        "question": "What practice brings you back to yourself when you've been overthinking for days?"
+    },
+    {
+        "id": "spiritual_connection_014",
+        "category": "Spiritual Connection",
+        "question": "What practice brings you back to yourself when everything feels flat and colorless?"
+    },
+    {
+        "id": "spiritual_connection_015",
+        "category": "Spiritual Connection",
+        "question": "What practice brings you back to yourself when you feel spiritually drained?"
+    },
+    {
+        "id": "spiritual_connection_016",
+        "category": "Spiritual Connection",
+        "question": "What practice brings you back to yourself when you've lost sight of what matters most?"
+    },
+    {
+        "id": "spiritual_connection_017",
+        "category": "Spiritual Connection",
+        "question": "What practice brings you back to yourself when mornings feel heavy and you want to stay in bed?"
+    },
+    {
+        "id": "spiritual_connection_018",
+        "category": "Spiritual Connection",
+        "question": "What practice brings you back to yourself when you compare your journey to someone else's?"
+    },
+    {
+        "id": "spiritual_connection_019",
+        "category": "Spiritual Connection",
+        "question": "What practice brings you back to yourself when you've been neglecting something that feeds your soul?"
+    },
+    {
+        "id": "spiritual_connection_020",
+        "category": "Spiritual Connection",
+        "question": "What practice brings you back to yourself when you realize you've been people-pleasing again?"
+    },
+    {
+        "id": "spiritual_connection_021",
+        "category": "Spiritual Connection",
+        "question": "How do you invite meaning into your day when everything feels routine and repetitive?"
+    },
+    {
+        "id": "spiritual_connection_022",
+        "category": "Spiritual Connection",
+        "question": "How do you invite meaning into your day when you wake up feeling empty?"
+    },
+    {
+        "id": "spiritual_connection_023",
+        "category": "Spiritual Connection",
+        "question": "How do you invite meaning into your day when the small things start feeling invisible?"
+    },
+    {
+        "id": "spiritual_connection_024",
+        "category": "Spiritual Connection",
+        "question": "How do you invite meaning into your day when your to-do list crowds out your spirit?"
+    },
+    {
+        "id": "spiritual_connection_025",
+        "category": "Spiritual Connection",
+        "question": "How do you invite meaning into your day when you're recovering from a setback?"
+    },
+    {
+        "id": "spiritual_connection_026",
+        "category": "Spiritual Connection",
+        "question": "How do you invite meaning into your day when nothing exciting is happening but you still want to feel alive?"
+    },
+    {
+        "id": "spiritual_connection_027",
+        "category": "Spiritual Connection",
+        "question": "How do you invite meaning into your day when you spend most of it alone?"
+    },
+    {
+        "id": "spiritual_connection_028",
+        "category": "Spiritual Connection",
+        "question": "How do you invite meaning into your day when you're surrounded by people who don't share your values?"
+    },
+    {
+        "id": "spiritual_connection_029",
+        "category": "Spiritual Connection",
+        "question": "How do you invite meaning into your day when you feel disconnected from your purpose?"
+    },
+    {
+        "id": "spiritual_connection_030",
+        "category": "Spiritual Connection",
+        "question": "How do you invite meaning into your day when you've been going through the motions of recovery?"
+    },
+    {
+        "id": "spiritual_connection_031",
+        "category": "Spiritual Connection",
+        "question": "What reminds you to stay present when your mind keeps drifting to the past?"
+    },
+    {
+        "id": "spiritual_connection_032",
+        "category": "Spiritual Connection",
+        "question": "What reminds you to stay present when you catch yourself worrying about things that haven't happened?"
+    },
+    {
+        "id": "spiritual_connection_033",
+        "category": "Spiritual Connection",
+        "question": "What reminds you to stay present when a beautiful moment is passing and you almost miss it?"
+    },
+    {
+        "id": "spiritual_connection_034",
+        "category": "Spiritual Connection",
+        "question": "What reminds you to stay present when you're rushing through something that deserves your attention?"
+    },
+    {
+        "id": "spiritual_connection_035",
+        "category": "Spiritual Connection",
+        "question": "What reminds you to stay present when your phone keeps pulling you out of the moment?"
+    },
+    {
+        "id": "spiritual_connection_036",
+        "category": "Spiritual Connection",
+        "question": "What reminds you to stay present when you're on a date and nerves take over?"
+    },
+    {
+        "id": "spiritual_connection_037",
+        "category": "Spiritual Connection",
+        "question": "What reminds you to stay present when grief sneaks in at unexpected times?"
+    },
+    {
+        "id": "spiritual_connection_038",
+        "category": "Spiritual Connection",
+        "question": "What reminds you to stay present when life moves so fast you forget to breathe?"
+    },
+    {
+        "id": "spiritual_connection_039",
+        "category": "Spiritual Connection",
+        "question": "What reminds you to stay present when someone shares something real and you want to truly hear them?"
+    },
+    {
+        "id": "spiritual_connection_040",
+        "category": "Spiritual Connection",
+        "question": "What reminds you to stay present when you start spiraling about the future?"
+    },
+    {
+        "id": "spiritual_connection_041",
+        "category": "Spiritual Connection",
+        "question": "How do you make space for gratitude when life feels difficult and unfair?"
+    },
+    {
+        "id": "spiritual_connection_042",
+        "category": "Spiritual Connection",
+        "question": "How do you make space for gratitude when your progress feels invisible to others?"
+    },
+    {
+        "id": "spiritual_connection_043",
+        "category": "Spiritual Connection",
+        "question": "How do you make space for gratitude when mornings are the hardest part of your day?"
+    },
+    {
+        "id": "spiritual_connection_044",
+        "category": "Spiritual Connection",
+        "question": "How do you make space for gratitude when you're surrounded by negativity?"
+    },
+    {
+        "id": "spiritual_connection_045",
+        "category": "Spiritual Connection",
+        "question": "How do you make space for gratitude when big changes are making everything feel uncertain?"
+    },
+    {
+        "id": "spiritual_connection_046",
+        "category": "Spiritual Connection",
+        "question": "How do you make space for gratitude when someone you love is struggling?"
+    },
+    {
+        "id": "spiritual_connection_047",
+        "category": "Spiritual Connection",
+        "question": "How do you make space for gratitude when the small wins feel too small to celebrate?"
+    },
+    {
+        "id": "spiritual_connection_048",
+        "category": "Spiritual Connection",
+        "question": "How do you make space for gratitude when loneliness is louder than everything else?"
+    },
+    {
+        "id": "spiritual_connection_049",
+        "category": "Spiritual Connection",
+        "question": "How do you make space for gratitude when you're tempted to focus on what you don't have?"
+    },
+    {
+        "id": "spiritual_connection_050",
+        "category": "Spiritual Connection",
+        "question": "How do you make space for gratitude when you realize how much recovery has given you?"
+    },
+    {
+        "id": "spiritual_connection_051",
+        "category": "Spiritual Connection",
+        "question": "What helps you listen inwardly when the noise around you drowns out your intuition?"
+    },
+    {
+        "id": "spiritual_connection_052",
+        "category": "Spiritual Connection",
+        "question": "What helps you listen inwardly when everyone has an opinion about what you should do?"
+    },
+    {
+        "id": "spiritual_connection_053",
+        "category": "Spiritual Connection",
+        "question": "What helps you listen inwardly when you're making a decision that could change everything?"
+    },
+    {
+        "id": "spiritual_connection_054",
+        "category": "Spiritual Connection",
+        "question": "What helps you listen inwardly when fear tries to talk louder than your gut feeling?"
+    },
+    {
+        "id": "spiritual_connection_055",
+        "category": "Spiritual Connection",
+        "question": "What helps you listen inwardly when your body is telling you something your mind doesn't want to hear?"
+    },
+    {
+        "id": "spiritual_connection_056",
+        "category": "Spiritual Connection",
+        "question": "What helps you listen inwardly when you need to decide if a relationship is right for you?"
+    },
+    {
+        "id": "spiritual_connection_057",
+        "category": "Spiritual Connection",
+        "question": "What helps you listen inwardly when you're not sure if you're healing or just avoiding?"
+    },
+    {
+        "id": "spiritual_connection_058",
+        "category": "Spiritual Connection",
+        "question": "What helps you listen inwardly when anxiety makes everything feel urgent?"
+    },
+    {
+        "id": "spiritual_connection_059",
+        "category": "Spiritual Connection",
+        "question": "What helps you listen inwardly when you've been ignoring a feeling for too long?"
+    },
+    {
+        "id": "spiritual_connection_060",
+        "category": "Spiritual Connection",
+        "question": "What helps you listen inwardly when you catch yourself saying yes to things you don't want?"
+    },
+    {
+        "id": "spiritual_connection_061",
+        "category": "Spiritual Connection",
+        "question": "How do you reconnect with wonder when adulthood makes everything feel heavy?"
+    },
+    {
+        "id": "spiritual_connection_062",
+        "category": "Spiritual Connection",
+        "question": "How do you reconnect with wonder when you stop noticing the beauty in everyday things?"
+    },
+    {
+        "id": "spiritual_connection_063",
+        "category": "Spiritual Connection",
+        "question": "How do you reconnect with wonder when you've been numb for a while?"
+    },
+    {
+        "id": "spiritual_connection_064",
+        "category": "Spiritual Connection",
+        "question": "How do you reconnect with wonder when cynicism starts to feel more comfortable than curiosity?"
+    },
+    {
+        "id": "spiritual_connection_065",
+        "category": "Spiritual Connection",
+        "question": "How do you reconnect with wonder when you feel stuck in the same routine?"
+    },
+    {
+        "id": "spiritual_connection_066",
+        "category": "Spiritual Connection",
+        "question": "How do you reconnect with wonder when life feels like a waiting room?"
+    },
+    {
+        "id": "spiritual_connection_067",
+        "category": "Spiritual Connection",
+        "question": "How do you reconnect with wonder when a child or animal shows you something simple and true?"
+    },
+    {
+        "id": "spiritual_connection_068",
+        "category": "Spiritual Connection",
+        "question": "How do you reconnect with wonder when someone surprises you with their depth?"
+    },
+    {
+        "id": "spiritual_connection_069",
+        "category": "Spiritual Connection",
+        "question": "How do you reconnect with wonder when you travel somewhere new and unfamiliar?"
+    },
+    {
+        "id": "spiritual_connection_070",
+        "category": "Spiritual Connection",
+        "question": "How do you reconnect with wonder when the seasons change and something stirs inside you?"
+    },
+    {
+        "id": "spiritual_connection_071",
+        "category": "Spiritual Connection",
+        "question": "What ritual grounds your spirit when you start a brand-new day?"
+    },
+    {
+        "id": "spiritual_connection_072",
+        "category": "Spiritual Connection",
+        "question": "What ritual grounds your spirit when you're about to face something intimidating?"
+    },
+    {
+        "id": "spiritual_connection_073",
+        "category": "Spiritual Connection",
+        "question": "What ritual grounds your spirit when the evening feels heavy with unfinished thoughts?"
+    },
+    {
+        "id": "spiritual_connection_074",
+        "category": "Spiritual Connection",
+        "question": "What ritual grounds your spirit when you're marking a meaningful anniversary in your recovery?"
+    },
+    {
+        "id": "spiritual_connection_075",
+        "category": "Spiritual Connection",
+        "question": "What ritual grounds your spirit when you need to let go of a day that didn't go as planned?"
+    },
+    {
+        "id": "spiritual_connection_076",
+        "category": "Spiritual Connection",
+        "question": "What ritual grounds your spirit when you feel restless and unsettled inside?"
+    },
+    {
+        "id": "spiritual_connection_077",
+        "category": "Spiritual Connection",
+        "question": "What ritual grounds your spirit when the transition between seasons makes you reflective?"
+    },
+    {
+        "id": "spiritual_connection_078",
+        "category": "Spiritual Connection",
+        "question": "What ritual grounds your spirit when you want to honor someone who helped you along the way?"
+    },
+    {
+        "id": "spiritual_connection_079",
+        "category": "Spiritual Connection",
+        "question": "What ritual grounds your spirit when you feel disconnected from your own body?"
+    },
+    {
+        "id": "spiritual_connection_080",
+        "category": "Spiritual Connection",
+        "question": "What ritual grounds your spirit when you're about to share something personal with someone new?"
+    },
+    {
+        "id": "spiritual_connection_081",
+        "category": "Spiritual Connection",
+        "question": "How do you seek clarity when you're torn between two choices that both feel right?"
+    },
+    {
+        "id": "spiritual_connection_082",
+        "category": "Spiritual Connection",
+        "question": "How do you seek clarity when emotions cloud your judgment?"
+    },
+    {
+        "id": "spiritual_connection_083",
+        "category": "Spiritual Connection",
+        "question": "How do you seek clarity when someone you trust gives you conflicting advice?"
+    },
+    {
+        "id": "spiritual_connection_084",
+        "category": "Spiritual Connection",
+        "question": "How do you seek clarity when you can't tell if you're scared or actually getting a warning sign?"
+    },
+    {
+        "id": "spiritual_connection_085",
+        "category": "Spiritual Connection",
+        "question": "How do you seek clarity when life presents a crossroads you didn't expect?"
+    },
+    {
+        "id": "spiritual_connection_086",
+        "category": "Spiritual Connection",
+        "question": "How do you seek clarity when the path forward is completely unknown?"
+    },
+    {
+        "id": "spiritual_connection_087",
+        "category": "Spiritual Connection",
+        "question": "How do you seek clarity when you've been overthinking and need to find your center?"
+    },
+    {
+        "id": "spiritual_connection_088",
+        "category": "Spiritual Connection",
+        "question": "How do you seek clarity when a relationship feels confusing and you're not sure what you want?"
+    },
+    {
+        "id": "spiritual_connection_089",
+        "category": "Spiritual Connection",
+        "question": "How do you seek clarity when you feel pulled in too many directions at once?"
+    },
+    {
+        "id": "spiritual_connection_090",
+        "category": "Spiritual Connection",
+        "question": "How do you seek clarity when something inside you shifts and you don't know why?"
+    },
+    {
+        "id": "spiritual_connection_091",
+        "category": "Spiritual Connection",
+        "question": "What helps you trust the moment when everything feels uncertain?"
+    },
+    {
+        "id": "spiritual_connection_092",
+        "category": "Spiritual Connection",
+        "question": "What helps you trust the moment when your mind wants to race ahead to what's next?"
+    },
+    {
+        "id": "spiritual_connection_093",
+        "category": "Spiritual Connection",
+        "question": "What helps you trust the moment when good things start happening and you're afraid it won't last?"
+    },
+    {
+        "id": "spiritual_connection_094",
+        "category": "Spiritual Connection",
+        "question": "What helps you trust the moment when a new connection feels almost too good to be real?"
+    },
+    {
+        "id": "spiritual_connection_095",
+        "category": "Spiritual Connection",
+        "question": "What helps you trust the moment when the silence between two people is filled with unspoken words?"
+    },
+    {
+        "id": "spiritual_connection_096",
+        "category": "Spiritual Connection",
+        "question": "What helps you trust the moment when you stop trying to control the outcome and just let things be?"
+    },
+    {
+        "id": "spiritual_connection_097",
+        "category": "Spiritual Connection",
+        "question": "What helps you trust the moment when a difficult conversation turns unexpectedly gentle?"
+    },
+    {
+        "id": "spiritual_connection_098",
+        "category": "Spiritual Connection",
+        "question": "What helps you trust the moment when you're doing something brave for the first time?"
+    },
+    {
+        "id": "spiritual_connection_099",
+        "category": "Spiritual Connection",
+        "question": "What helps you trust the moment when someone shows they truly see you?"
+    },
+    {
+        "id": "spiritual_connection_100",
+        "category": "Spiritual Connection",
+        "question": "What helps you trust the moment when life asks you to wait without knowing how it ends?"
+    },
+    {
+        "id": "healing_centered_001",
+        "category": "Healing-Centered",
+        "question": "What have you learned about yourself when a relapse forced you to start over?"
+    },
+    {
+        "id": "healing_centered_002",
+        "category": "Healing-Centered",
+        "question": "What have you learned about yourself when a relationship ended and you had to sit with the grief sober?"
+    },
+    {
+        "id": "healing_centered_003",
+        "category": "Healing-Centered",
+        "question": "What have you learned about yourself when you had to let go of someone who wasn't good for you?"
+    },
+    {
+        "id": "healing_centered_004",
+        "category": "Healing-Centered",
+        "question": "What have you learned about yourself when you chose honesty even though it was terrifying?"
+    },
+    {
+        "id": "healing_centered_005",
+        "category": "Healing-Centered",
+        "question": "What have you learned about yourself when you looked back at who you were a year ago?"
+    },
+    {
+        "id": "healing_centered_006",
+        "category": "Healing-Centered",
+        "question": "What have you learned about yourself when someone mirrored a pattern you didn't see before?"
+    },
+    {
+        "id": "healing_centered_007",
+        "category": "Healing-Centered",
+        "question": "What have you learned about yourself when forgiveness felt harder than holding a grudge?"
+    },
+    {
+        "id": "healing_centered_008",
+        "category": "Healing-Centered",
+        "question": "What have you learned about yourself when you stayed present through something painful instead of numbing?"
+    },
+    {
+        "id": "healing_centered_009",
+        "category": "Healing-Centered",
+        "question": "What have you learned about yourself when therapy or a support group gave you a mirror you didn't expect?"
+    },
+    {
+        "id": "healing_centered_010",
+        "category": "Healing-Centered",
+        "question": "What have you learned about yourself when vulnerability led to a deeper connection than you imagined?"
+    },
+    {
+        "id": "healing_centered_011",
+        "category": "Healing-Centered",
+        "question": "How do you care for yourself when you're exhausted but still pushing through?"
+    },
+    {
+        "id": "healing_centered_012",
+        "category": "Healing-Centered",
+        "question": "How do you care for yourself when everyone around you needs something from you?"
+    },
+    {
+        "id": "healing_centered_013",
+        "category": "Healing-Centered",
+        "question": "How do you care for yourself when loneliness hits harder than usual?"
+    },
+    {
+        "id": "healing_centered_014",
+        "category": "Healing-Centered",
+        "question": "How do you care for yourself when your inner critic is louder than your kindness?"
+    },
+    {
+        "id": "healing_centered_015",
+        "category": "Healing-Centered",
+        "question": "How do you care for yourself when you feel like you don't deserve good things?"
+    },
+    {
+        "id": "healing_centered_016",
+        "category": "Healing-Centered",
+        "question": "How do you care for yourself when a craving or urge shows up out of nowhere?"
+    },
+    {
+        "id": "healing_centered_017",
+        "category": "Healing-Centered",
+        "question": "How do you care for yourself when you've been pouring into others and forgetting about you?"
+    },
+    {
+        "id": "healing_centered_018",
+        "category": "Healing-Centered",
+        "question": "How do you care for yourself when the grief of what addiction took from you resurfaces?"
+    },
+    {
+        "id": "healing_centered_019",
+        "category": "Healing-Centered",
+        "question": "How do you care for yourself when you realize you've been running from something instead of facing it?"
+    },
+    {
+        "id": "healing_centered_020",
+        "category": "Healing-Centered",
+        "question": "How do you care for yourself when you need comfort but there's no one around?"
+    },
+    {
+        "id": "healing_centered_021",
+        "category": "Healing-Centered",
+        "question": "What does healing look like for you when you stop measuring it by perfection?"
+    },
+    {
+        "id": "healing_centered_022",
+        "category": "Healing-Centered",
+        "question": "What does healing look like for you when you realize it isn't linear?"
+    },
+    {
+        "id": "healing_centered_023",
+        "category": "Healing-Centered",
+        "question": "What does healing look like for you when you're able to laugh at something that once made you cry?"
+    },
+    {
+        "id": "healing_centered_024",
+        "category": "Healing-Centered",
+        "question": "What does healing look like for you when you set a boundary you used to be afraid to set?"
+    },
+    {
+        "id": "healing_centered_025",
+        "category": "Healing-Centered",
+        "question": "What does healing look like for you when you notice you're not reacting the way you used to?"
+    },
+    {
+        "id": "healing_centered_026",
+        "category": "Healing-Centered",
+        "question": "What does healing look like for you when someone asks how you're really doing and you answer honestly?"
+    },
+    {
+        "id": "healing_centered_027",
+        "category": "Healing-Centered",
+        "question": "What does healing look like for you when you choose rest without guilt?"
+    },
+    {
+        "id": "healing_centered_028",
+        "category": "Healing-Centered",
+        "question": "What does healing look like for you when a song or place that used to hurt now brings peace?"
+    },
+    {
+        "id": "healing_centered_029",
+        "category": "Healing-Centered",
+        "question": "What does healing look like for you when you're finally ready to talk about something you buried?"
+    },
+    {
+        "id": "healing_centered_030",
+        "category": "Healing-Centered",
+        "question": "What does healing look like for you when you wake up feeling genuinely hopeful?"
+    },
+    {
+        "id": "healing_centered_031",
+        "category": "Healing-Centered",
+        "question": "What truth became clear after you hit a breaking point you never expected?"
+    },
+    {
+        "id": "healing_centered_032",
+        "category": "Healing-Centered",
+        "question": "What truth became clear after you tried to go back to something that no longer fit?"
+    },
+    {
+        "id": "healing_centered_033",
+        "category": "Healing-Centered",
+        "question": "What truth became clear after someone you admired showed they were also struggling?"
+    },
+    {
+        "id": "healing_centered_034",
+        "category": "Healing-Centered",
+        "question": "What truth became clear after you stopped running and finally sat with the silence?"
+    },
+    {
+        "id": "healing_centered_035",
+        "category": "Healing-Centered",
+        "question": "What truth became clear after you lost something you thought you couldn't live without?"
+    },
+    {
+        "id": "healing_centered_036",
+        "category": "Healing-Centered",
+        "question": "What truth became clear after you made a choice based on your values instead of fear?"
+    },
+    {
+        "id": "healing_centered_037",
+        "category": "Healing-Centered",
+        "question": "What truth became clear after you heard your own story reflected in someone else's words?"
+    },
+    {
+        "id": "healing_centered_038",
+        "category": "Healing-Centered",
+        "question": "What truth became clear after you forgave yourself for something you carried too long?"
+    },
+    {
+        "id": "healing_centered_039",
+        "category": "Healing-Centered",
+        "question": "What truth became clear after you chose sobriety and saw relationships differently?"
+    },
+    {
+        "id": "healing_centered_040",
+        "category": "Healing-Centered",
+        "question": "What truth became clear after you realized the story you told yourself wasn't the whole picture?"
+    },
+    {
+        "id": "healing_centered_041",
+        "category": "Healing-Centered",
+        "question": "How do you stay compassionate with yourself when you fall short of your own expectations?"
+    },
+    {
+        "id": "healing_centered_042",
+        "category": "Healing-Centered",
+        "question": "How do you stay compassionate with yourself when you repeat a mistake you thought you'd outgrown?"
+    },
+    {
+        "id": "healing_centered_043",
+        "category": "Healing-Centered",
+        "question": "How do you stay compassionate with yourself when shame tries to convince you you're not enough?"
+    },
+    {
+        "id": "healing_centered_044",
+        "category": "Healing-Centered",
+        "question": "How do you stay compassionate with yourself when others seem to have it more together than you?"
+    },
+    {
+        "id": "healing_centered_045",
+        "category": "Healing-Centered",
+        "question": "How do you stay compassionate with yourself when you remember who you were at your lowest?"
+    },
+    {
+        "id": "healing_centered_046",
+        "category": "Healing-Centered",
+        "question": "How do you stay compassionate with yourself when a bad day makes you question all your progress?"
+    },
+    {
+        "id": "healing_centered_047",
+        "category": "Healing-Centered",
+        "question": "How do you stay compassionate with yourself when you feel like you should be further along by now?"
+    },
+    {
+        "id": "healing_centered_048",
+        "category": "Healing-Centered",
+        "question": "How do you stay compassionate with yourself when your body holds tension from emotions you can't name?"
+    },
+    {
+        "id": "healing_centered_049",
+        "category": "Healing-Centered",
+        "question": "How do you stay compassionate with yourself when you set a goal and missed it?"
+    },
+    {
+        "id": "healing_centered_050",
+        "category": "Healing-Centered",
+        "question": "How do you stay compassionate with yourself when healing feels slower than you hoped?"
+    },
+    {
+        "id": "healing_centered_051",
+        "category": "Healing-Centered",
+        "question": "What has recovery taught you about love when you finally stopped settling for less?"
+    },
+    {
+        "id": "healing_centered_052",
+        "category": "Healing-Centered",
+        "question": "What has recovery taught you about love when you learned to love yourself first?"
+    },
+    {
+        "id": "healing_centered_053",
+        "category": "Healing-Centered",
+        "question": "What has recovery taught you about love when you realized real love doesn't require you to shrink?"
+    },
+    {
+        "id": "healing_centered_054",
+        "category": "Healing-Centered",
+        "question": "What has recovery taught you about love when you saw the difference between attachment and connection?"
+    },
+    {
+        "id": "healing_centered_055",
+        "category": "Healing-Centered",
+        "question": "What has recovery taught you about love when honesty replaced the need to perform?"
+    },
+    {
+        "id": "healing_centered_056",
+        "category": "Healing-Centered",
+        "question": "What has recovery taught you about love when you started choosing people who choose you back?"
+    },
+    {
+        "id": "healing_centered_057",
+        "category": "Healing-Centered",
+        "question": "What has recovery taught you about love when patience became more important than passion?"
+    },
+    {
+        "id": "healing_centered_058",
+        "category": "Healing-Centered",
+        "question": "What has recovery taught you about love when you let someone see the parts you used to hide?"
+    },
+    {
+        "id": "healing_centered_059",
+        "category": "Healing-Centered",
+        "question": "What has recovery taught you about love when you found out you could be alone without being lonely?"
+    },
+    {
+        "id": "healing_centered_060",
+        "category": "Healing-Centered",
+        "question": "What has recovery taught you about love when you stopped needing someone to complete you?"
+    },
+    {
+        "id": "healing_centered_061",
+        "category": "Healing-Centered",
+        "question": "How do you rebuild trust in yourself when you've broken promises to yourself before?"
+    },
+    {
+        "id": "healing_centered_062",
+        "category": "Healing-Centered",
+        "question": "How do you rebuild trust in yourself when doubt feels louder than confidence?"
+    },
+    {
+        "id": "healing_centered_063",
+        "category": "Healing-Centered",
+        "question": "How do you rebuild trust in yourself when you ignored your intuition and paid the price?"
+    },
+    {
+        "id": "healing_centered_064",
+        "category": "Healing-Centered",
+        "question": "How do you rebuild trust in yourself when you keep second-guessing decisions?"
+    },
+    {
+        "id": "healing_centered_065",
+        "category": "Healing-Centered",
+        "question": "How do you rebuild trust in yourself when past choices left you feeling unreliable?"
+    },
+    {
+        "id": "healing_centered_066",
+        "category": "Healing-Centered",
+        "question": "How do you rebuild trust in yourself when you successfully keep a commitment to yourself?"
+    },
+    {
+        "id": "healing_centered_067",
+        "category": "Healing-Centered",
+        "question": "How do you rebuild trust in yourself when others remind you of who you used to be?"
+    },
+    {
+        "id": "healing_centered_068",
+        "category": "Healing-Centered",
+        "question": "How do you rebuild trust in yourself when fear tells you it's dangerous to believe in yourself again?"
+    },
+    {
+        "id": "healing_centered_069",
+        "category": "Healing-Centered",
+        "question": "How do you rebuild trust in yourself when you show up for something you almost gave up on?"
+    },
+    {
+        "id": "healing_centered_070",
+        "category": "Healing-Centered",
+        "question": "How do you rebuild trust in yourself when your recovery streak gives you evidence that you can do hard things?"
+    },
+    {
+        "id": "healing_centered_071",
+        "category": "Healing-Centered",
+        "question": "What kind of pace feels healthiest when getting to know someone new?"
+    },
+    {
+        "id": "healing_centered_072",
+        "category": "Healing-Centered",
+        "question": "What kind of pace feels healthiest when you really like someone but also want to protect your heart?"
+    },
+    {
+        "id": "healing_centered_073",
+        "category": "Healing-Centered",
+        "question": "What kind of pace feels healthiest when both people are in recovery and navigating trust together?"
+    },
+    {
+        "id": "healing_centered_074",
+        "category": "Healing-Centered",
+        "question": "What kind of pace feels healthiest when moving from texting to meeting in person?"
+    },
+    {
+        "id": "healing_centered_075",
+        "category": "Healing-Centered",
+        "question": "What kind of pace feels healthiest when deciding how much to share about your past?"
+    },
+    {
+        "id": "healing_centered_076",
+        "category": "Healing-Centered",
+        "question": "What kind of pace feels healthiest when a new connection starts to feel serious?"
+    },
+    {
+        "id": "healing_centered_077",
+        "category": "Healing-Centered",
+        "question": "What kind of pace feels healthiest when you're balancing recovery, work, and a relationship?"
+    },
+    {
+        "id": "healing_centered_078",
+        "category": "Healing-Centered",
+        "question": "What kind of pace feels healthiest when introducing someone new to your inner circle?"
+    },
+    {
+        "id": "healing_centered_079",
+        "category": "Healing-Centered",
+        "question": "What kind of pace feels healthiest when you've been single for a long time and are slowly reentering dating?"
+    },
+    {
+        "id": "healing_centered_080",
+        "category": "Healing-Centered",
+        "question": "What kind of pace feels healthiest when vulnerability feels like a risk but also like growth?"
+    },
+    {
+        "id": "healing_centered_081",
+        "category": "Healing-Centered",
+        "question": "How do you notice growth when you handle a trigger differently than you used to?"
+    },
+    {
+        "id": "healing_centered_082",
+        "category": "Healing-Centered",
+        "question": "How do you notice growth when your relationships start looking healthier?"
+    },
+    {
+        "id": "healing_centered_083",
+        "category": "Healing-Centered",
+        "question": "How do you notice growth when you stop needing to explain your choices to everyone?"
+    },
+    {
+        "id": "healing_centered_084",
+        "category": "Healing-Centered",
+        "question": "How do you notice growth when someone compliments the person you've become?"
+    },
+    {
+        "id": "healing_centered_085",
+        "category": "Healing-Centered",
+        "question": "How do you notice growth when you can sit in silence without needing to fill it?"
+    },
+    {
+        "id": "healing_centered_086",
+        "category": "Healing-Centered",
+        "question": "How do you notice growth when old situations stop having power over you?"
+    },
+    {
+        "id": "healing_centered_087",
+        "category": "Healing-Centered",
+        "question": "How do you notice growth when joy starts showing up in unexpected moments?"
+    },
+    {
+        "id": "healing_centered_088",
+        "category": "Healing-Centered",
+        "question": "How do you notice growth when you apologize quickly instead of defending yourself?"
+    },
+    {
+        "id": "healing_centered_089",
+        "category": "Healing-Centered",
+        "question": "How do you notice growth when you choose to walk away instead of fight?"
+    },
+    {
+        "id": "healing_centered_090",
+        "category": "Healing-Centered",
+        "question": "How do you notice growth when you look in the mirror and recognize who stares back?"
+    },
+    {
+        "id": "healing_centered_091",
+        "category": "Healing-Centered",
+        "question": "What helps you choose healing when going back to old coping feels easier?"
+    },
+    {
+        "id": "healing_centered_092",
+        "category": "Healing-Centered",
+        "question": "What helps you choose healing when the people around you don't understand what you're going through?"
+    },
+    {
+        "id": "healing_centered_093",
+        "category": "Healing-Centered",
+        "question": "What helps you choose healing when progress is so slow it feels invisible?"
+    },
+    {
+        "id": "healing_centered_094",
+        "category": "Healing-Centered",
+        "question": "What helps you choose healing when someone from your past enters your life again?"
+    },
+    {
+        "id": "healing_centered_095",
+        "category": "Healing-Centered",
+        "question": "What helps you choose healing when a hard day makes you question whether it's all worth it?"
+    },
+    {
+        "id": "healing_centered_096",
+        "category": "Healing-Centered",
+        "question": "What helps you choose healing when you see someone living the life you used to live?"
+    },
+    {
+        "id": "healing_centered_097",
+        "category": "Healing-Centered",
+        "question": "What helps you choose healing when grief shows up and there's no easy fix?"
+    },
+    {
+        "id": "healing_centered_098",
+        "category": "Healing-Centered",
+        "question": "What helps you choose healing when the world feels unkind and you're tempted to shut down?"
+    },
+    {
+        "id": "healing_centered_099",
+        "category": "Healing-Centered",
+        "question": "What helps you choose healing when you remember the version of yourself that needed saving?"
+    },
+    {
+        "id": "healing_centered_100",
+        "category": "Healing-Centered",
+        "question": "What helps you choose healing when someone you love refuses to choose it for themselves?"
+    },
+    {
+        "id": "first_contact_001",
+        "category": "First Contact",
+        "question": "What would you love to talk about first if you knew the other person wouldn't judge you?"
+    },
+    {
+        "id": "first_contact_002",
+        "category": "First Contact",
+        "question": "What would you love to talk about first if you found out you shared a rare interest?"
+    },
+    {
+        "id": "first_contact_003",
+        "category": "First Contact",
+        "question": "What would you love to talk about first if the conversation had no time limit?"
+    },
+    {
+        "id": "first_contact_004",
+        "category": "First Contact",
+        "question": "What would you love to talk about first if the person genuinely wanted to hear the real you?"
+    },
+    {
+        "id": "first_contact_005",
+        "category": "First Contact",
+        "question": "What would you love to talk about first if you had to skip small talk entirely?"
+    },
+    {
+        "id": "first_contact_006",
+        "category": "First Contact",
+        "question": "What would you love to talk about first if you matched with someone who shared your recovery journey?"
+    },
+    {
+        "id": "first_contact_007",
+        "category": "First Contact",
+        "question": "What would you love to talk about first if comfort mattered more than impressing someone?"
+    },
+    {
+        "id": "first_contact_008",
+        "category": "First Contact",
+        "question": "What would you love to talk about first if both of you were a little nervous but curious?"
+    },
+    {
+        "id": "first_contact_009",
+        "category": "First Contact",
+        "question": "What would you love to talk about first if the conversation happened on a long walk instead of a screen?"
+    },
+    {
+        "id": "first_contact_010",
+        "category": "First Contact",
+        "question": "What would you love to talk about first if you found someone who already felt like home?"
+    },
+    {
+        "id": "first_contact_011",
+        "category": "First Contact",
+        "question": "What kind of first impression feels best when someone is relaxed and not trying too hard?"
+    },
+    {
+        "id": "first_contact_012",
+        "category": "First Contact",
+        "question": "What kind of first impression feels best when humor leads the way?"
+    },
+    {
+        "id": "first_contact_013",
+        "category": "First Contact",
+        "question": "What kind of first impression feels best when someone is honest about being nervous?"
+    },
+    {
+        "id": "first_contact_014",
+        "category": "First Contact",
+        "question": "What kind of first impression feels best when someone shows they read your profile carefully?"
+    },
+    {
+        "id": "first_contact_015",
+        "category": "First Contact",
+        "question": "What kind of first impression feels best when someone asks thoughtful questions right away?"
+    },
+    {
+        "id": "first_contact_016",
+        "category": "First Contact",
+        "question": "What kind of first impression feels best when the energy feels mutual from the start?"
+    },
+    {
+        "id": "first_contact_017",
+        "category": "First Contact",
+        "question": "What kind of first impression feels best when someone leads with curiosity instead of compliments?"
+    },
+    {
+        "id": "first_contact_018",
+        "category": "First Contact",
+        "question": "What kind of first impression feels best when someone references something meaningful in your bio?"
+    },
+    {
+        "id": "first_contact_019",
+        "category": "First Contact",
+        "question": "What kind of first impression feels best when it feels more like catching up with a friend than a first date?"
+    },
+    {
+        "id": "first_contact_020",
+        "category": "First Contact",
+        "question": "What kind of first impression feels best when someone shares a little vulnerability right away?"
+    },
+    {
+        "id": "first_contact_021",
+        "category": "First Contact",
+        "question": "How do you like someone to start the conversation when you've just matched online?"
+    },
+    {
+        "id": "first_contact_022",
+        "category": "First Contact",
+        "question": "How do you like someone to start the conversation when they don't know much about you yet?"
+    },
+    {
+        "id": "first_contact_023",
+        "category": "First Contact",
+        "question": "How do you like someone to start the conversation when you're feeling shy that day?"
+    },
+    {
+        "id": "first_contact_024",
+        "category": "First Contact",
+        "question": "How do you like someone to start the conversation when your profile is intentionally simple?"
+    },
+    {
+        "id": "first_contact_025",
+        "category": "First Contact",
+        "question": "How do you like someone to start the conversation when you're tired of generic openers?"
+    },
+    {
+        "id": "first_contact_026",
+        "category": "First Contact",
+        "question": "How do you like someone to start the conversation when you've been hurt before and are cautious?"
+    },
+    {
+        "id": "first_contact_027",
+        "category": "First Contact",
+        "question": "How do you like someone to start the conversation when both of you are in recovery?"
+    },
+    {
+        "id": "first_contact_028",
+        "category": "First Contact",
+        "question": "How do you like someone to start the conversation when it's late at night and the mood is calm?"
+    },
+    {
+        "id": "first_contact_029",
+        "category": "First Contact",
+        "question": "How do you like someone to start the conversation when they want to ask you out but haven't yet?"
+    },
+    {
+        "id": "first_contact_030",
+        "category": "First Contact",
+        "question": "How do you like someone to start the conversation when you want to feel seen and not just swiped?"
+    },
+    {
+        "id": "first_contact_031",
+        "category": "First Contact",
+        "question": "What makes an opening message stand out when it shows someone actually cares?"
+    },
+    {
+        "id": "first_contact_032",
+        "category": "First Contact",
+        "question": "What makes an opening message stand out when it asks something unexpected?"
+    },
+    {
+        "id": "first_contact_033",
+        "category": "First Contact",
+        "question": "What makes an opening message stand out when it feels personal instead of copy-pasted?"
+    },
+    {
+        "id": "first_contact_034",
+        "category": "First Contact",
+        "question": "What makes an opening message stand out when it makes you smile before you even reply?"
+    },
+    {
+        "id": "first_contact_035",
+        "category": "First Contact",
+        "question": "What makes an opening message stand out when someone shares something real about themselves first?"
+    },
+    {
+        "id": "first_contact_036",
+        "category": "First Contact",
+        "question": "What makes an opening message stand out when it references a shared value or experience?"
+    },
+    {
+        "id": "first_contact_037",
+        "category": "First Contact",
+        "question": "What makes an opening message stand out when someone uses playful humor that isn't forced?"
+    },
+    {
+        "id": "first_contact_038",
+        "category": "First Contact",
+        "question": "What makes an opening message stand out when it skips the weather and goes straight to what matters?"
+    },
+    {
+        "id": "first_contact_039",
+        "category": "First Contact",
+        "question": "What makes an opening message stand out when it's short but thoughtful and gives you something to reply to?"
+    },
+    {
+        "id": "first_contact_040",
+        "category": "First Contact",
+        "question": "What makes an opening message stand out when the person asks about something in your profile nobody else noticed?"
+    },
+    {
+        "id": "first_contact_041",
+        "category": "First Contact",
+        "question": "What kind of energy do you hope for when meeting someone for the first time?"
+    },
+    {
+        "id": "first_contact_042",
+        "category": "First Contact",
+        "question": "What kind of energy do you hope for when you're texting back and forth for the first time?"
+    },
+    {
+        "id": "first_contact_043",
+        "category": "First Contact",
+        "question": "What kind of energy do you hope for when a video call replaces an in-person date?"
+    },
+    {
+        "id": "first_contact_044",
+        "category": "First Contact",
+        "question": "What kind of energy do you hope for when someone asks you out to do something you've never tried?"
+    },
+    {
+        "id": "first_contact_045",
+        "category": "First Contact",
+        "question": "What kind of energy do you hope for when both of you are openly sober and looking to date intentionally?"
+    },
+    {
+        "id": "first_contact_046",
+        "category": "First Contact",
+        "question": "What kind of energy do you hope for when you show up to a first date feeling a little anxious?"
+    },
+    {
+        "id": "first_contact_047",
+        "category": "First Contact",
+        "question": "What kind of energy do you hope for when a casual hangout has potential to become something more?"
+    },
+    {
+        "id": "first_contact_048",
+        "category": "First Contact",
+        "question": "What kind of energy do you hope for when the conversation shifts from light to meaningful?"
+    },
+    {
+        "id": "first_contact_049",
+        "category": "First Contact",
+        "question": "What kind of energy do you hope for when someone invites you to share something personal?"
+    },
+    {
+        "id": "first_contact_050",
+        "category": "First Contact",
+        "question": "What kind of energy do you hope for when you want to leave a date feeling better about yourself?"
+    },
+    {
+        "id": "first_contact_051",
+        "category": "First Contact",
+        "question": "What do you enjoy learning first when getting to know someone's personality?"
+    },
+    {
+        "id": "first_contact_052",
+        "category": "First Contact",
+        "question": "What do you enjoy learning first when someone is open about their recovery?"
+    },
+    {
+        "id": "first_contact_053",
+        "category": "First Contact",
+        "question": "What do you enjoy learning first when you're deciding if someone is worth a deeper conversation?"
+    },
+    {
+        "id": "first_contact_054",
+        "category": "First Contact",
+        "question": "What do you enjoy learning first when someone shares little details about their daily life?"
+    },
+    {
+        "id": "first_contact_055",
+        "category": "First Contact",
+        "question": "What do you enjoy learning first when trying to figure out compatibility?"
+    },
+    {
+        "id": "first_contact_056",
+        "category": "First Contact",
+        "question": "What do you enjoy learning first when you want to understand how someone handles conflict?"
+    },
+    {
+        "id": "first_contact_057",
+        "category": "First Contact",
+        "question": "What do you enjoy learning first when you wonder what makes someone feel most alive?"
+    },
+    {
+        "id": "first_contact_058",
+        "category": "First Contact",
+        "question": "What do you enjoy learning first when humor is the fastest way to your heart?"
+    },
+    {
+        "id": "first_contact_059",
+        "category": "First Contact",
+        "question": "What do you enjoy learning first when you want to know if someone is emotionally available?"
+    },
+    {
+        "id": "first_contact_060",
+        "category": "First Contact",
+        "question": "What do you enjoy learning first when someone's values matter more to you than their hobbies?"
+    },
+    {
+        "id": "first_contact_061",
+        "category": "First Contact",
+        "question": "How do you know a first chat is going well when the conversation flows without awkward pauses?"
+    },
+    {
+        "id": "first_contact_062",
+        "category": "First Contact",
+        "question": "How do you know a first chat is going well when you both forget to check the time?"
+    },
+    {
+        "id": "first_contact_063",
+        "category": "First Contact",
+        "question": "How do you know a first chat is going well when someone asks a follow-up question that shows they're listening?"
+    },
+    {
+        "id": "first_contact_064",
+        "category": "First Contact",
+        "question": "How do you know a first chat is going well when laughter happens naturally?"
+    },
+    {
+        "id": "first_contact_065",
+        "category": "First Contact",
+        "question": "How do you know a first chat is going well when the other person shares something they don't usually share?"
+    },
+    {
+        "id": "first_contact_066",
+        "category": "First Contact",
+        "question": "How do you know a first chat is going well when you find yourself looking forward to the next message?"
+    },
+    {
+        "id": "first_contact_067",
+        "category": "First Contact",
+        "question": "How do you know a first chat is going well when you can be honest without overthinking it?"
+    },
+    {
+        "id": "first_contact_068",
+        "category": "First Contact",
+        "question": "How do you know a first chat is going well when the conversation moves from surface level to something deeper?"
+    },
+    {
+        "id": "first_contact_069",
+        "category": "First Contact",
+        "question": "How do you know a first chat is going well when both of you are asking questions instead of just answering?"
+    },
+    {
+        "id": "first_contact_070",
+        "category": "First Contact",
+        "question": "How do you know a first chat is going well when you say something real and they meet you with equal honesty?"
+    },
+    {
+        "id": "first_contact_071",
+        "category": "First Contact",
+        "question": "What would make you feel comfortable right away if someone mentioned they understood your journey?"
+    },
+    {
+        "id": "first_contact_072",
+        "category": "First Contact",
+        "question": "What would make you feel comfortable right away if the first date had zero pressure to perform?"
+    },
+    {
+        "id": "first_contact_073",
+        "category": "First Contact",
+        "question": "What would make you feel comfortable right away if someone showed they weren't in a rush?"
+    },
+    {
+        "id": "first_contact_074",
+        "category": "First Contact",
+        "question": "What would make you feel comfortable right away if someone said it was okay to be nervous?"
+    },
+    {
+        "id": "first_contact_075",
+        "category": "First Contact",
+        "question": "What would make you feel comfortable right away if the other person openly talked about their recovery too?"
+    },
+    {
+        "id": "first_contact_076",
+        "category": "First Contact",
+        "question": "What would make you feel comfortable right away if you met somewhere quiet instead of loud?"
+    },
+    {
+        "id": "first_contact_077",
+        "category": "First Contact",
+        "question": "What would make you feel comfortable right away if someone asked what topics are off-limits?"
+    },
+    {
+        "id": "first_contact_078",
+        "category": "First Contact",
+        "question": "What would make you feel comfortable right away if the person laughed at themselves first?"
+    },
+    {
+        "id": "first_contact_079",
+        "category": "First Contact",
+        "question": "What would make you feel comfortable right away if someone picked an activity you could do side by side?"
+    },
+    {
+        "id": "first_contact_080",
+        "category": "First Contact",
+        "question": "What would make you feel comfortable right away if you knew ahead of time it was okay to leave early?"
+    },
+    {
+        "id": "first_contact_081",
+        "category": "First Contact",
+        "question": "What kind of question wins you over when it's direct but kind?"
+    },
+    {
+        "id": "first_contact_082",
+        "category": "First Contact",
+        "question": "What kind of question wins you over when it reveals how someone thinks rather than what they want?"
+    },
+    {
+        "id": "first_contact_083",
+        "category": "First Contact",
+        "question": "What kind of question wins you over when someone asks about your dreams instead of your job?"
+    },
+    {
+        "id": "first_contact_084",
+        "category": "First Contact",
+        "question": "What kind of question wins you over when it comes from genuine curiosity, not just conversation filler?"
+    },
+    {
+        "id": "first_contact_085",
+        "category": "First Contact",
+        "question": "What kind of question wins you over when it makes you think before you answer?"
+    },
+    {
+        "id": "first_contact_086",
+        "category": "First Contact",
+        "question": "What kind of question wins you over when someone asks about the little things that bring you joy?"
+    },
+    {
+        "id": "first_contact_087",
+        "category": "First Contact",
+        "question": "What kind of question wins you over when someone wants to know what moves your heart?"
+    },
+    {
+        "id": "first_contact_088",
+        "category": "First Contact",
+        "question": "What kind of question wins you over when it's playful but shows real interest?"
+    },
+    {
+        "id": "first_contact_089",
+        "category": "First Contact",
+        "question": "What kind of question wins you over when someone asks what you value most in a connection?"
+    },
+    {
+        "id": "first_contact_090",
+        "category": "First Contact",
+        "question": "What kind of question wins you over when it opens a door to a story you've been wanting to tell?"
+    },
+    {
+        "id": "first_contact_091",
+        "category": "First Contact",
+        "question": "How do you like a new connection to begin when you've been taking a break from dating?"
+    },
+    {
+        "id": "first_contact_092",
+        "category": "First Contact",
+        "question": "How do you like a new connection to begin when mutual friends introduced you?"
+    },
+    {
+        "id": "first_contact_093",
+        "category": "First Contact",
+        "question": "How do you like a new connection to begin when you're looking for something real and lasting?"
+    },
+    {
+        "id": "first_contact_094",
+        "category": "First Contact",
+        "question": "How do you like a new connection to begin when your guard is up but your heart is open?"
+    },
+    {
+        "id": "first_contact_095",
+        "category": "First Contact",
+        "question": "How do you like a new connection to begin when the first sign of chemistry shows up?"
+    },
+    {
+        "id": "first_contact_096",
+        "category": "First Contact",
+        "question": "How do you like a new connection to begin when you want to build friendship first?"
+    },
+    {
+        "id": "first_contact_097",
+        "category": "First Contact",
+        "question": "How do you like a new connection to begin when both people agree to be honest from the start?"
+    },
+    {
+        "id": "first_contact_098",
+        "category": "First Contact",
+        "question": "How do you like a new connection to begin when you're still figuring out what you need?"
+    },
+    {
+        "id": "first_contact_099",
+        "category": "First Contact",
+        "question": "How do you like a new connection to begin when someone respects your pace without being asked?"
+    },
+    {
+        "id": "first_contact_100",
+        "category": "First Contact",
+        "question": "How do you like a new connection to begin when vulnerability is on the table from the very first message?"
+    },
+    {
+        "id": "fun_playful_001",
+        "category": "Fun & Playful",
+        "question": "What would make you laugh instantly if someone said it in their opening message?"
+    },
+    {
+        "id": "fun_playful_002",
+        "category": "Fun & Playful",
+        "question": "What would make you laugh instantly if it happened on a first date?"
+    },
+    {
+        "id": "fun_playful_003",
+        "category": "Fun & Playful",
+        "question": "What would make you laugh instantly if someone texted it to you at 2 in the morning?"
+    },
+    {
+        "id": "fun_playful_004",
+        "category": "Fun & Playful",
+        "question": "What would make you laugh instantly if someone did it while trying to be serious?"
+    },
+    {
+        "id": "fun_playful_005",
+        "category": "Fun & Playful",
+        "question": "What would make you laugh instantly if you saw it on someone's dating profile?"
+    },
+    {
+        "id": "fun_playful_006",
+        "category": "Fun & Playful",
+        "question": "What would make you laugh instantly if it was a voice note instead of a text?"
+    },
+    {
+        "id": "fun_playful_007",
+        "category": "Fun & Playful",
+        "question": "What would make you laugh instantly if someone told you their most embarrassing recovery story?"
+    },
+    {
+        "id": "fun_playful_008",
+        "category": "Fun & Playful",
+        "question": "What would make you laugh instantly if it was a silly dare as a conversation starter?"
+    },
+    {
+        "id": "fun_playful_009",
+        "category": "Fun & Playful",
+        "question": "What would make you laugh instantly if someone made fun of themselves in the most charming way?"
+    },
+    {
+        "id": "fun_playful_010",
+        "category": "Fun & Playful",
+        "question": "What would make you laugh instantly if someone pointed out the awkward silence and owned it?"
+    },
+    {
+        "id": "fun_playful_011",
+        "category": "Fun & Playful",
+        "question": "What is your favorite kind of low-pressure fun when you want to forget about everything else?"
+    },
+    {
+        "id": "fun_playful_012",
+        "category": "Fun & Playful",
+        "question": "What is your favorite kind of low-pressure fun when you're with someone you've just started seeing?"
+    },
+    {
+        "id": "fun_playful_013",
+        "category": "Fun & Playful",
+        "question": "What is your favorite kind of low-pressure fun when it's raining outside and you have no plans?"
+    },
+    {
+        "id": "fun_playful_014",
+        "category": "Fun & Playful",
+        "question": "What is your favorite kind of low-pressure fun when the weekend is completely yours?"
+    },
+    {
+        "id": "fun_playful_015",
+        "category": "Fun & Playful",
+        "question": "What is your favorite kind of low-pressure fun when you need to decompress after a heavy week?"
+    },
+    {
+        "id": "fun_playful_016",
+        "category": "Fun & Playful",
+        "question": "What is your favorite kind of low-pressure fun when you're hanging out with your best friend?"
+    },
+    {
+        "id": "fun_playful_017",
+        "category": "Fun & Playful",
+        "question": "What is your favorite kind of low-pressure fun when it doesn't cost a dime?"
+    },
+    {
+        "id": "fun_playful_018",
+        "category": "Fun & Playful",
+        "question": "What is your favorite kind of low-pressure fun when it involves something you loved as a kid?"
+    },
+    {
+        "id": "fun_playful_019",
+        "category": "Fun & Playful",
+        "question": "What is your favorite kind of low-pressure fun when someone suggests something you've never tried?"
+    },
+    {
+        "id": "fun_playful_020",
+        "category": "Fun & Playful",
+        "question": "What is your favorite kind of low-pressure fun when you want to feel like a kid without explanation?"
+    },
+    {
+        "id": "fun_playful_021",
+        "category": "Fun & Playful",
+        "question": "How do you turn an ordinary day into something memorable when the weather is perfect?"
+    },
+    {
+        "id": "fun_playful_022",
+        "category": "Fun & Playful",
+        "question": "How do you turn an ordinary day into something memorable when you have nothing planned after work?"
+    },
+    {
+        "id": "fun_playful_023",
+        "category": "Fun & Playful",
+        "question": "How do you turn an ordinary day into something memorable when someone you like is free for a few hours?"
+    },
+    {
+        "id": "fun_playful_024",
+        "category": "Fun & Playful",
+        "question": "How do you turn an ordinary day into something memorable when you decide to say yes to the first idea that pops up?"
+    },
+    {
+        "id": "fun_playful_025",
+        "category": "Fun & Playful",
+        "question": "How do you turn an ordinary day into something memorable when you're exploring a neighborhood you've never been to?"
+    },
+    {
+        "id": "fun_playful_026",
+        "category": "Fun & Playful",
+        "question": "How do you turn an ordinary day into something memorable when music changes your whole mood?"
+    },
+    {
+        "id": "fun_playful_027",
+        "category": "Fun & Playful",
+        "question": "How do you turn an ordinary day into something memorable when you decide to cook something new?"
+    },
+    {
+        "id": "fun_playful_028",
+        "category": "Fun & Playful",
+        "question": "How do you turn an ordinary day into something memorable when a random act of kindness finds you?"
+    },
+    {
+        "id": "fun_playful_029",
+        "category": "Fun & Playful",
+        "question": "How do you turn an ordinary day into something memorable when you let go of the plan and follow the feeling?"
+    },
+    {
+        "id": "fun_playful_030",
+        "category": "Fun & Playful",
+        "question": "How do you turn an ordinary day into something memorable when you're with someone who makes even boring things fun?"
+    },
+    {
+        "id": "fun_playful_031",
+        "category": "Fun & Playful",
+        "question": "What playful side of you comes out when you're around someone who makes you feel safe?"
+    },
+    {
+        "id": "fun_playful_032",
+        "category": "Fun & Playful",
+        "question": "What playful side of you comes out when nobody is watching and you can be 100% yourself?"
+    },
+    {
+        "id": "fun_playful_033",
+        "category": "Fun & Playful",
+        "question": "What playful side of you comes out when you're trying to impress someone you really like?"
+    },
+    {
+        "id": "fun_playful_034",
+        "category": "Fun & Playful",
+        "question": "What playful side of you comes out when a song you love starts playing?"
+    },
+    {
+        "id": "fun_playful_035",
+        "category": "Fun & Playful",
+        "question": "What playful side of you comes out when a friend dares you to try something ridiculous?"
+    },
+    {
+        "id": "fun_playful_036",
+        "category": "Fun & Playful",
+        "question": "What playful side of you comes out when you're competing in something totally unimportant?"
+    },
+    {
+        "id": "fun_playful_037",
+        "category": "Fun & Playful",
+        "question": "What playful side of you comes out when it's late and you're getting silly with someone you trust?"
+    },
+    {
+        "id": "fun_playful_038",
+        "category": "Fun & Playful",
+        "question": "What playful side of you comes out when you realize the date is going better than expected?"
+    },
+    {
+        "id": "fun_playful_039",
+        "category": "Fun & Playful",
+        "question": "What playful side of you comes out when you're cooking, dancing, or creating something with someone?"
+    },
+    {
+        "id": "fun_playful_040",
+        "category": "Fun & Playful",
+        "question": "What playful side of you comes out when a pet or animal is involved?"
+    },
+    {
+        "id": "fun_playful_041",
+        "category": "Fun & Playful",
+        "question": "What would your ideal sober adventure include if money was no object?"
+    },
+    {
+        "id": "fun_playful_042",
+        "category": "Fun & Playful",
+        "question": "What would your ideal sober adventure include if it lasted an entire weekend?"
+    },
+    {
+        "id": "fun_playful_043",
+        "category": "Fun & Playful",
+        "question": "What would your ideal sober adventure include if it had to involve water?"
+    },
+    {
+        "id": "fun_playful_044",
+        "category": "Fun & Playful",
+        "question": "What would your ideal sober adventure include if you could bring one special person?"
+    },
+    {
+        "id": "fun_playful_045",
+        "category": "Fun & Playful",
+        "question": "What would your ideal sober adventure include if it started at sunrise?"
+    },
+    {
+        "id": "fun_playful_046",
+        "category": "Fun & Playful",
+        "question": "What would your ideal sober adventure include if food was a central part of the plan?"
+    },
+    {
+        "id": "fun_playful_047",
+        "category": "Fun & Playful",
+        "question": "What would your ideal sober adventure include if the goal was to get totally lost on purpose?"
+    },
+    {
+        "id": "fun_playful_048",
+        "category": "Fun & Playful",
+        "question": "What would your ideal sober adventure include if you wanted to come home feeling refreshed and alive?"
+    },
+    {
+        "id": "fun_playful_049",
+        "category": "Fun & Playful",
+        "question": "What would your ideal sober adventure include if it involved learning something completely new together?"
+    },
+    {
+        "id": "fun_playful_050",
+        "category": "Fun & Playful",
+        "question": "What would your ideal sober adventure include if it ended under the stars?"
+    },
+    {
+        "id": "fun_playful_051",
+        "category": "Fun & Playful",
+        "question": "How do you make a date feel light and easy when nerves are running high?"
+    },
+    {
+        "id": "fun_playful_052",
+        "category": "Fun & Playful",
+        "question": "How do you make a date feel light and easy when conversation starts to feel like an interview?"
+    },
+    {
+        "id": "fun_playful_053",
+        "category": "Fun & Playful",
+        "question": "How do you make a date feel light and easy when you choose an activity over just sitting across a table?"
+    },
+    {
+        "id": "fun_playful_054",
+        "category": "Fun & Playful",
+        "question": "How do you make a date feel light and easy when you're at a coffee shop and the vibes are right?"
+    },
+    {
+        "id": "fun_playful_055",
+        "category": "Fun & Playful",
+        "question": "How do you make a date feel light and easy when you settle on a walk instead of something elaborate?"
+    },
+    {
+        "id": "fun_playful_056",
+        "category": "Fun & Playful",
+        "question": "How do you make a date feel light and easy when you realize it's okay to just be yourselves?"
+    },
+    {
+        "id": "fun_playful_057",
+        "category": "Fun & Playful",
+        "question": "How do you make a date feel light and easy when food is the love language that connects you?"
+    },
+    {
+        "id": "fun_playful_058",
+        "category": "Fun & Playful",
+        "question": "How do you make a date feel light and easy when you share a playlist or a song to break the ice?"
+    },
+    {
+        "id": "fun_playful_059",
+        "category": "Fun & Playful",
+        "question": "How do you make a date feel light and easy when the environment is new and exciting for both of you?"
+    },
+    {
+        "id": "fun_playful_060",
+        "category": "Fun & Playful",
+        "question": "How do you make a date feel light and easy when you bring a spirit of adventure instead of expectations?"
+    },
+    {
+        "id": "fun_playful_061",
+        "category": "Fun & Playful",
+        "question": "What harmless little obsession shows up when you're really into someone?"
+    },
+    {
+        "id": "fun_playful_062",
+        "category": "Fun & Playful",
+        "question": "What harmless little obsession shows up when you're deep into a new hobby?"
+    },
+    {
+        "id": "fun_playful_063",
+        "category": "Fun & Playful",
+        "question": "What harmless little obsession shows up when you find a new show or book you can't stop talking about?"
+    },
+    {
+        "id": "fun_playful_064",
+        "category": "Fun & Playful",
+        "question": "What harmless little obsession shows up when you're planning an outing and want it to be perfect?"
+    },
+    {
+        "id": "fun_playful_065",
+        "category": "Fun & Playful",
+        "question": "What harmless little obsession shows up when you discover a food you could eat every single day?"
+    },
+    {
+        "id": "fun_playful_066",
+        "category": "Fun & Playful",
+        "question": "What harmless little obsession shows up when you're scrolling through someone's profile a little too many times?"
+    },
+    {
+        "id": "fun_playful_067",
+        "category": "Fun & Playful",
+        "question": "What harmless little obsession shows up when you start collecting something weird and can't stop?"
+    },
+    {
+        "id": "fun_playful_068",
+        "category": "Fun & Playful",
+        "question": "What harmless little obsession shows up when you hear a song lyric that perfectly describes your mood?"
+    },
+    {
+        "id": "fun_playful_069",
+        "category": "Fun & Playful",
+        "question": "What harmless little obsession shows up when you research a random topic at midnight and can't put it down?"
+    },
+    {
+        "id": "fun_playful_070",
+        "category": "Fun & Playful",
+        "question": "What harmless little obsession shows up when you buy the same coffee order for a month straight?"
+    },
+    {
+        "id": "fun_playful_071",
+        "category": "Fun & Playful",
+        "question": "What kind of spontaneous plan sounds perfect when the sun is setting and you have nowhere to be?"
+    },
+    {
+        "id": "fun_playful_072",
+        "category": "Fun & Playful",
+        "question": "What kind of spontaneous plan sounds perfect when someone texts you saying they're free right now?"
+    },
+    {
+        "id": "fun_playful_073",
+        "category": "Fun & Playful",
+        "question": "What kind of spontaneous plan sounds perfect when you're craving connection but not a formal date?"
+    },
+    {
+        "id": "fun_playful_074",
+        "category": "Fun & Playful",
+        "question": "What kind of spontaneous plan sounds perfect when the first snow of the year just fell?"
+    },
+    {
+        "id": "fun_playful_075",
+        "category": "Fun & Playful",
+        "question": "What kind of spontaneous plan sounds perfect when someone says let's go on an adventure with no destination?"
+    },
+    {
+        "id": "fun_playful_076",
+        "category": "Fun & Playful",
+        "question": "What kind of spontaneous plan sounds perfect when you want to laugh hard enough to forget about the week?"
+    },
+    {
+        "id": "fun_playful_077",
+        "category": "Fun & Playful",
+        "question": "What kind of spontaneous plan sounds perfect when a friend finds a cool pop-up event downtown?"
+    },
+    {
+        "id": "fun_playful_078",
+        "category": "Fun & Playful",
+        "question": "What kind of spontaneous plan sounds perfect when you decide to stay up late and do something random?"
+    },
+    {
+        "id": "fun_playful_079",
+        "category": "Fun & Playful",
+        "question": "What kind of spontaneous plan sounds perfect when you pass something interesting on your drive home?"
+    },
+    {
+        "id": "fun_playful_080",
+        "category": "Fun & Playful",
+        "question": "What kind of spontaneous plan sounds perfect when you realize you haven't done anything purely fun in too long?"
+    },
+    {
+        "id": "fun_playful_081",
+        "category": "Fun & Playful",
+        "question": "What comfort ritual feels oddly delightful when it's the end of a long day and you're finally home?"
+    },
+    {
+        "id": "fun_playful_082",
+        "category": "Fun & Playful",
+        "question": "What comfort ritual feels oddly delightful when it involves something warm to drink?"
+    },
+    {
+        "id": "fun_playful_083",
+        "category": "Fun & Playful",
+        "question": "What comfort ritual feels oddly delightful when you have the house completely to yourself?"
+    },
+    {
+        "id": "fun_playful_084",
+        "category": "Fun & Playful",
+        "question": "What comfort ritual feels oddly delightful when the weather outside is terrible but you're cozy inside?"
+    },
+    {
+        "id": "fun_playful_085",
+        "category": "Fun & Playful",
+        "question": "What comfort ritual feels oddly delightful when you share it with someone for the first time?"
+    },
+    {
+        "id": "fun_playful_086",
+        "category": "Fun & Playful",
+        "question": "What comfort ritual feels oddly delightful when it involves a specific texture like a blanket or a hoodie?"
+    },
+    {
+        "id": "fun_playful_087",
+        "category": "Fun & Playful",
+        "question": "What comfort ritual feels oddly delightful when you pair it with your favorite background noise?"
+    },
+    {
+        "id": "fun_playful_088",
+        "category": "Fun & Playful",
+        "question": "What comfort ritual feels oddly delightful when it starts small but ends up being the highlight of your night?"
+    },
+    {
+        "id": "fun_playful_089",
+        "category": "Fun & Playful",
+        "question": "What comfort ritual feels oddly delightful when it's totally mundane but makes you unreasonably happy?"
+    },
+    {
+        "id": "fun_playful_090",
+        "category": "Fun & Playful",
+        "question": "What comfort ritual feels oddly delightful when someone you care about joins you in it without being asked?"
+    },
+    {
+        "id": "fun_playful_091",
+        "category": "Fun & Playful",
+        "question": "How do you keep things fun when a relationship starts to feel routine?"
+    },
+    {
+        "id": "fun_playful_092",
+        "category": "Fun & Playful",
+        "question": "How do you keep things fun when life gets busy and dates get rarer?"
+    },
+    {
+        "id": "fun_playful_093",
+        "category": "Fun & Playful",
+        "question": "How do you keep things fun when stress threatens to suck the joy out of everything?"
+    },
+    {
+        "id": "fun_playful_094",
+        "category": "Fun & Playful",
+        "question": "How do you keep things fun when you're getting to know someone over text and the spark needs fuel?"
+    },
+    {
+        "id": "fun_playful_095",
+        "category": "Fun & Playful",
+        "question": "How do you keep things fun when you realize you've been having the same conversations on repeat?"
+    },
+    {
+        "id": "fun_playful_096",
+        "category": "Fun & Playful",
+        "question": "How do you keep things fun when the budget is tight but the desire to connect is strong?"
+    },
+    {
+        "id": "fun_playful_097",
+        "category": "Fun & Playful",
+        "question": "How do you keep things fun when one person is an introvert and the other is an extrovert?"
+    },
+    {
+        "id": "fun_playful_098",
+        "category": "Fun & Playful",
+        "question": "How do you keep things fun when you want to surprise someone but aren't sure what they'd like?"
+    },
+    {
+        "id": "fun_playful_099",
+        "category": "Fun & Playful",
+        "question": "How do you keep things fun when you inject a little healthy competition into the relationship?"
+    },
+    {
+        "id": "fun_playful_100",
+        "category": "Fun & Playful",
+        "question": "How do you keep things fun when you commit to trying one new thing together every week?"
+    }
+]

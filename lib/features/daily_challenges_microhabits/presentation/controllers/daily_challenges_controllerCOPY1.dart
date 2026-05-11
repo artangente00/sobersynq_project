@@ -1,0 +1,368 @@
+import 'dart:math';
+import 'package:flutter/material.dart';
+import 'package:get/get.dart';
+import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:sober_synq/core/models/daily_challenge_models.dart';
+import 'package:sober_synq/core/data/habit_library.dart';
+
+class DailyChallengesController extends GetxController {
+  // Services
+  final FirebaseFirestore _firestore = FirebaseFirestore.instance;
+  final FirebaseAuth _auth = FirebaseAuth.instance;
+
+  // Observable variables
+  final RxList<Habit> selectedHabits = <Habit>[].obs;
+  final RxList<String> completedToday = <String>[].obs;
+  final RxBool showModal = false.obs;
+  final RxString currentBlessing = ''.obs;
+  final RxBool showBlessing = false.obs;
+  final Rx<OraclePrompt?> dailyOracle = Rx<OraclePrompt?>(null);
+  final RxInt streak = 0.obs;
+  final RxBool isLoading = false.obs;
+
+  // Animation controller (will be initialized in the UI)
+  late AnimationController blessingController;
+  late Animation<double> blessingAnimation;
+
+  String? get userId => _auth.currentUser?.uid;
+
+  @override
+  void onInit() {
+    super.onInit();
+    loadDailyData();
+    selectRandomOracle();
+  }
+
+  /// Load daily challenges data for current user
+  Future<void> loadDailyData() async {
+    if (userId == null) {
+      print('❌ No user logged in');
+      return;
+    }
+
+    isLoading.value = true;
+
+    try {
+      final today = _getTodayString();
+      final doc = await _firestore
+          .collection('users')
+          .doc(userId)
+          .collection('daily_challenges')
+          .doc(today)
+          .get();
+
+      if (doc.exists) {
+        final data = DailyData.fromJson(doc.data()!);
+
+        // Check if it's still today
+        if (data.date == today) {
+          selectedHabits.value = data.habits;
+          completedToday.value = data.completed;
+          streak.value = data.streak;
+        } else {
+          // New day - reset
+          await resetDaily();
+        }
+      } else {
+        // No data for today - reset
+        await resetDaily();
+      }
+    } catch (e) {
+      print('❌ Error loading daily data: $e');
+      Get.snackbar(
+        'Error',
+        'Failed to load daily challenges. Please try again.',
+        snackPosition: SnackPosition.BOTTOM,
+        backgroundColor: Colors.red.withOpacity(0.8),
+        colorText: Colors.white,
+      );
+    } finally {
+      isLoading.value = false;
+    }
+  }
+
+  /// Reset daily challenges (new day or first time)
+  Future<void> resetDaily() async {
+    final randomHabits = getRandomHabits(3);
+
+    selectedHabits.value = randomHabits;
+    completedToday.clear();
+
+    // Get streak from yesterday to increment or reset
+    final yesterday = _getYesterdayString();
+    final streakValue = await _getStreakFromYesterday(yesterday);
+
+    streak.value = streakValue;
+
+    await saveDailyData(randomHabits, [], streakValue);
+  }
+
+  /// Get random habits from library
+  List<Habit> getRandomHabits(int count) {
+    final allHabits = HabitLibrary.getAllHabits();
+    allHabits.shuffle();
+    return allHabits.take(count).toList();
+  }
+
+  /// Select random oracle prompt for the day
+  void selectRandomOracle() {
+    final random = Random();
+    dailyOracle.value = HabitLibrary
+        .oraclePrompts[random.nextInt(HabitLibrary.oraclePrompts.length)];
+  }
+
+  /// Save daily data to Firebase
+  Future<void> saveDailyData(
+    List<Habit> habits,
+    List<String> completed,
+    int streakCount,
+  ) async {
+    if (userId == null) return;
+
+    try {
+      final today = _getTodayString();
+      final data = DailyData(
+        date: today,
+        habits: habits,
+        completed: completed,
+        streak: streakCount,
+      );
+
+      await _firestore
+          .collection('users')
+          .doc(userId)
+          .collection('daily_challenges')
+          .doc(today)
+          .set(data.toJson());
+
+      print('✅ Daily data saved successfully');
+    } catch (e) {
+      print('❌ Error saving daily data: $e');
+      Get.snackbar(
+        'Error',
+        'Failed to save your progress. Please check your connection.',
+        snackPosition: SnackPosition.BOTTOM,
+        backgroundColor: Colors.red.withOpacity(0.8),
+        colorText: Colors.white,
+      );
+    }
+  }
+
+  /// Handle habit completion
+  Future<void> handleComplete(String habitId) async {
+    if (completedToday.contains(habitId)) return;
+
+    final newCompleted = [...completedToday, habitId];
+    completedToday.value = newCompleted;
+
+    // Check if all habits completed
+    final allComplete = selectedHabits.every(
+      (h) => newCompleted.contains(h.id),
+    );
+
+    final newStreak = allComplete ? streak.value + 1 : streak.value;
+    streak.value = newStreak;
+
+    await saveDailyData(selectedHabits, newCompleted, newStreak);
+
+    // Show blessing animation
+    _showBlessing();
+  }
+
+  /// Show blessing animation
+  void _showBlessing() {
+    final random = Random();
+    final blessing =
+        HabitLibrary.blessings[random.nextInt(HabitLibrary.blessings.length)];
+
+    currentBlessing.value = blessing;
+    showBlessing.value = true;
+
+    blessingController.forward(from: 0);
+
+    Future.delayed(const Duration(seconds: 4), () {
+      showBlessing.value = false;
+    });
+  }
+
+  /// Toggle habit selection in modal
+  void toggleHabitSelection(Habit habit) {
+    final isSelected = selectedHabits.any((h) => h.id == habit.id);
+
+    if (isSelected) {
+      selectedHabits.removeWhere((h) => h.id == habit.id);
+    } else if (selectedHabits.length < 5) {
+      selectedHabits.add(habit);
+    } else {
+      Get.snackbar(
+        'Limit Reached',
+        'You can only select up to 5 habits per day.',
+        snackPosition: SnackPosition.BOTTOM,
+        backgroundColor: Colors.orange.withOpacity(0.8),
+        colorText: Colors.white,
+      );
+    }
+  }
+
+  /// Save selected habits from modal
+  Future<void> saveSelectedHabits() async {
+    await saveDailyData(selectedHabits, completedToday, streak.value);
+    showModal.value = false;
+
+    Get.snackbar(
+      'Success',
+      'Your habits have been saved!',
+      snackPosition: SnackPosition.BOTTOM,
+      backgroundColor: const Color(0xFF4CAF50),
+      colorText: Colors.white,
+    );
+  }
+
+  /// Open habit selection modal
+  void openHabitModal() {
+    showModal.value = true;
+  }
+
+  /// Close habit selection modal
+  void closeHabitModal() {
+    showModal.value = false;
+  }
+
+  /// Get streak from yesterday's data
+  Future<int> _getStreakFromYesterday(String yesterday) async {
+    if (userId == null) return 0;
+
+    try {
+      final doc = await _firestore
+          .collection('users')
+          .doc(userId)
+          .collection('daily_challenges')
+          .doc(yesterday)
+          .get();
+
+      if (doc.exists) {
+        final data = DailyData.fromJson(doc.data()!);
+
+        // Check if all habits were completed yesterday
+        final allCompleted =
+            data.habits.isNotEmpty &&
+            data.habits.every((h) => data.completed.contains(h.id));
+
+        return allCompleted ? data.streak : 0;
+      }
+
+      return 0;
+    } catch (e) {
+      print('❌ Error getting yesterday streak: $e');
+      return 0;
+    }
+  }
+
+  /// Get today's date as string (YYYY-MM-DD)
+  String _getTodayString() {
+    return DateTime.now().toString().split(' ')[0];
+  }
+
+  /// Get yesterday's date as string (YYYY-MM-DD)
+  String _getYesterdayString() {
+    final yesterday = DateTime.now().subtract(const Duration(days: 1));
+    return yesterday.toString().split(' ')[0];
+  }
+
+  /// Get progress percentage
+  double get progress {
+    if (selectedHabits.isEmpty) return 0.0;
+    return completedToday.length / selectedHabits.length;
+  }
+
+  /// Check if all habits are complete
+  bool get allHabitsComplete {
+    return selectedHabits.isNotEmpty &&
+        completedToday.length == selectedHabits.length;
+  }
+
+  /// Get category icon
+  IconData getCategoryIcon(HabitCategory category) {
+    switch (category) {
+      case HabitCategory.body:
+        return Icons.favorite;
+      case HabitCategory.mind:
+        return Icons.psychology;
+      case HabitCategory.spirit:
+        return Icons.auto_awesome;
+      case HabitCategory.shadow:
+        return Icons.dark_mode;
+      case HabitCategory.service:
+        return Icons.people;
+    }
+  }
+
+  /// Get category color
+  Color getCategoryColor(HabitCategory category) {
+    switch (category) {
+      case HabitCategory.body:
+        return const Color(0xFFEC4899); // Pink
+      case HabitCategory.mind:
+        return const Color(0xFF8B5CF6); // Purple
+      case HabitCategory.spirit:
+        return const Color(0xFF06B6D4); // Cyan
+      case HabitCategory.shadow:
+        return const Color(0xFF6366F1); // Indigo
+      case HabitCategory.service:
+        return const Color(0xFF10B981); // Green
+    }
+  }
+
+  /// Get user statistics (for analytics)
+  Future<Map<String, dynamic>> getUserStats() async {
+    if (userId == null) return {};
+
+    try {
+      final snapshot = await _firestore
+          .collection('users')
+          .doc(userId)
+          .collection('daily_challenges')
+          .orderBy('date', descending: true)
+          .limit(30)
+          .get();
+
+      int totalDays = snapshot.docs.length;
+      int completeDays = 0;
+      int totalHabitsCompleted = 0;
+      int maxStreak = 0;
+
+      for (var doc in snapshot.docs) {
+        final data = DailyData.fromJson(doc.data());
+
+        final allComplete =
+            data.habits.isNotEmpty &&
+            data.habits.every((h) => data.completed.contains(h.id));
+
+        if (allComplete) completeDays++;
+
+        totalHabitsCompleted += data.completed.length;
+
+        if (data.streak > maxStreak) maxStreak = data.streak;
+      }
+
+      return {
+        'totalDays': totalDays,
+        'completeDays': completeDays,
+        'completionRate': totalDays > 0 ? (completeDays / totalDays) * 100 : 0,
+        'totalHabitsCompleted': totalHabitsCompleted,
+        'maxStreak': maxStreak,
+        'currentStreak': streak.value,
+      };
+    } catch (e) {
+      print('❌ Error getting user stats: $e');
+      return {};
+    }
+  }
+
+  @override
+  void onClose() {
+    blessingController.dispose();
+    super.onClose();
+  }
+}

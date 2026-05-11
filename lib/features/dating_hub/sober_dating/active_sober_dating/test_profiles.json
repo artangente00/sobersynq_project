@@ -1,0 +1,86 @@
+[
+  {
+    "firstName": "Mia",
+    "lastName": "Chen",
+    "image": "https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=900&q=80",
+    "description": "Morning meeting regular, tea over chaos, and always up for a walk that turns into a real conversation.",
+    "match_compatibility": 94,
+    "match_description": "Deep Soul",
+    "age": 32,
+    "answers": {
+      "kids": "Want someday",
+      "marriage_goals": "Open to it",
+      "faith_spirituality": "Spiritual",
+      "relationship_type": "Monogamous",
+      "emotional_availability": "Available"
+    },
+    "why_you_match": [
+      "👶 Has kids: Want someday",
+      "💍 Marriage goals: Open to it",
+      "💕 Relationship type: Monogamous"
+    ]
+  },
+  {
+    "firstName": "Jordan",
+    "lastName": "Wells",
+    "image": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=900&q=80",
+    "description": "Sober musician who likes river trails, early dinners, and people who can be direct without being harsh.",
+    "match_compatibility": 87,
+    "match_description": "Kind Heart",
+    "age": 35,
+    "answers": {
+      "kids": "No",
+      "marriage_goals": "Want it",
+      "faith_spirituality": "Christian",
+      "relationship_type": "Monogamous",
+      "emotional_availability": "Available"
+    },
+    "why_you_match": [
+      "💍 Marriage goals: Want it",
+      "💕 Relationship type: Monogamous",
+      "🫶 Emotional availability: Available"
+    ]
+  },
+  {
+    "firstName": "Elena",
+    "lastName": "Torres",
+    "image": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=900&q=80",
+    "description": "Building a calm life with beach mornings, therapy, recovery community, and slower connection pacing.",
+    "match_compatibility": 91,
+    "match_description": "Warm Light",
+    "age": 30,
+    "answers": {
+      "kids": "Yes",
+      "marriage_goals": "Open to it",
+      "faith_spirituality": "Buddhist",
+      "relationship_type": "Monogamous",
+      "emotional_availability": "Healing"
+    },
+    "why_you_match": [
+      "💍 Marriage goals: Open to it",
+      "💕 Relationship type: Monogamous",
+      "🕊️ Faith or spirituality: Buddhist"
+    ]
+  },
+  {
+    "firstName": "Noah",
+    "lastName": "Bennett",
+    "image": "https://images.unsplash.com/photo-1562544118-69189da5d91f?auto=format&fit=crop&w=900&q=80",
+    "description": "Coffee, bookstores, and daytime dates. Looking for grounded energy and consistent follow-through.",
+    "match_compatibility": 83,
+    "match_description": "Steady Calm",
+    "age": 38,
+    "answers": {
+      "kids": "Want someday",
+      "marriage_goals": "Want it",
+      "faith_spirituality": "Other",
+      "relationship_type": "Monogamous",
+      "emotional_availability": "Depends"
+    },
+    "why_you_match": [
+      "👶 Has kids: Want someday",
+      "💕 Relationship type: Monogamous",
+      "🫶 Emotional availability: Depends"
+    ]
+  }
+]

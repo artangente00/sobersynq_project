@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SafeGuard Mode - SOBERSYNQ Demo</title>
+  <script crossorigin src="https://unpkg.com/react@18/umd/react.development.js"></script>
+  <script crossorigin src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+  <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    }
+    #root {
+      min-height: 100vh;
+    }
+  </style>
+</head>
+<body>
+  <div id="root"></div>
+  
+  <script type="text/babel">
+    const { useState, useEffect } = React;
+
+    // Lucide Icons as SVG components
+    const Shield = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+      </svg>
+    );
+
+    const Lock = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+        <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+      </svg>
+    );
+
+    const Unlock = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+        <path d="M7 11V7a5 5 0 0 1 9.9-1"/>
+      </svg>
+    );
+
+    const Clock = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <circle cx="12" cy="12" r="10"/>
+        <polyline points="12 6 12 12 16 14"/>
+      </svg>
+    );
+
+    const User = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+        <circle cx="12" cy="7" r="4"/>
+      </svg>
+    );
+
+    const AlertTriangle = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/>
+        <line x1="12" y1="9" x2="12" y2="13"/>
+        <line x1="12" y1="17" x2="12.01" y2="17"/>
+      </svg>
+    );
+
+    const Check = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <polyline points="20 6 9 17 4 12"/>
+      </svg>
+    );
+
+    const X = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <line x1="18" y1="6" x2="6" y2="18"/>
+        <line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    );
+
+    const Phone = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+      </svg>
+    );
+
+    const Bell = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+        <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+      </svg>
+    );
+
+    const Calendar = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/>
+        <line x1="16" y1="2" x2="16" y2="6"/>
+        <line x1="8" y1="2" x2="8" y2="6"/>
+        <line x1="3" y1="10" x2="21" y2="10"/>
+      </svg>
+    );
+
+    const TrendingUp = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/>
+        <polyline points="17 6 23 6 23 12"/>
+      </svg>
+    );
+
+    const Settings = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <circle cx="12" cy="12" r="3"/>
+        <path d="M12 1v6m0 6v6m8.66-11.66l-4.24 4.24m-8.48 0L3.34 7.34m17.32 9.32l-4.24-4.24m-8.48 8.48L3.34 16.66"/>
+      </svg>
+    );
+
+    const Eye = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/>
+        <circle cx="12" cy="12" r="3"/>
+      </svg>
+    );
+
+    const Smartphone = ({ size = 24, color = "currentColor", ...props }) => (
+      <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke={color} strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" {...props}>
+        <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
+        <line x1="12" y1="18" x2="12.01" y2="18"/>
+      </svg>
+    );
+
+    // Demo Data
+    const DEMO_USER = {
+      id: 'user_001',
+      name: 'Jordan Martinez',
+      cleanDays: 45,
+      addiction: 'substance',
+      accountabilityPartner: {
+        name: 'Sarah Chen',
+        phone: '+1 (555) 123-4567',
+        email: 'sarah.chen@example.com'
+      }
+    };
+
+    const SafeGuardMode = () => {
+      const [viewMode, setViewMode] = useState('user');
+      const [user] = useState(DEMO_USER);
+      
+      const [config, setConfig] = useState({
+        enabled: true,
+        blockAdultContent: true,
+        blockDatingApps: true,
+        blockSocialMedia: false,
+        restrictCalls: true,
+        restrictMessaging: true,
+        preventAppInstall: true,
+        scheduleEnabled: true,
+        scheduleStart: '22:00',
+        scheduleEnd: '06:00',
+        approvedContacts: [
+          { id: 1, name: 'Sarah Chen (Sponsor)', phone: '+1 (555) 123-4567', relationship: 'Sponsor' },
+          { id: 2, name: 'Dr. Michael Ross', phone: '+1 (555) 234-5678', relationship: 'Therapist' },
+          { id: 3, name: 'Mom', phone: '+1 (555) 345-6789', relationship: 'Family' },
+          { id: 4, name: 'AA Hotline', phone: '1-800-555-0199', relationship: 'Support' }
+        ]
+      });
+
+      const [activityLog, setActivityLog] = useState([
+        { id: 1, timestamp: new Date(Date.now() - 3600000), type: 'block', action: 'Blocked access to dating app', severity: 'high' },
+        { id: 2, timestamp: new Date(Date.now() - 7200000), type: 'block', action: 'Blocked adult website', severity: 'high' },
+        { id: 3, timestamp: new Date(Date.now() - 10800000), type: 'restrict', action: 'Call restricted: Unknown number', severity: 'medium' },
+        { id: 4, timestamp: new Date(Date.now() - 14400000), type: 'allow', action: 'Call approved: Mom', severity: 'low' },
+        { id: 5, timestamp: new Date(Date.now() - 86400000), type: 'override_request', action: 'Emergency override requested', severity: 'critical' }
+      ]);
+
+      const [overrideRequest, setOverrideRequest] = useState(null);
+      const [overrideWaitTime, setOverrideWaitTime] = useState(0);
+
+      const [stats] = useState({
+        blocksToday: 12,
+        blocksThisWeek: 67,
+        complianceRate: 98.5,
+        avgDailyBlocks: 9.6
+      });
+
+      const getRestrictionLevel = (cleanDays) => {
+        if (cleanDays < 30) return 'maximum';
+        if (cleanDays < 90) return 'moderate';
+        return 'minimal';
+      };
+
+      const restrictionLevel = getRestrictionLevel(user.cleanDays);
+
+      const requestOverride = (reason) => {
+        const request = {
+          id: Date.now(),
+          reason,
+          timestamp: new Date(),
+          status: 'pending',
+          waitMinutes: 30
+        };
+        setOverrideRequest(request);
+        setOverrideWaitTime(30 * 60);
+        addActivity('override_request', `Override requested: ${reason}`, 'critical');
+      };
+
+      const addActivity = (type, action, severity) => {
+        const newActivity = {
+          id: Date.now(),
+          timestamp: new Date(),
+          type,
+          action,
+          severity
+        };
+        setActivityLog(prev => [newActivity, ...prev]);
+      };
+
+      useEffect(() => {
+        if (overrideWaitTime > 0) {
+          const timer = setInterval(() => {
+            setOverrideWaitTime(prev => {
+              if (prev <= 1) {
+                clearInterval(timer);
+                return 0;
+              }
+              return prev - 1;
+            });
+          }, 1000);
+          return () => clearInterval(timer);
+        }
+      }, [overrideWaitTime]);
+
+      const formatTimeRemaining = (seconds) => {
+        const mins = Math.floor(seconds / 60);
+        const secs = seconds % 60;
+        return `${mins}:${secs.toString().padStart(2, '0')}`;
+      };
+
+      const toggleConfig = (key) => {
+        if (viewMode === 'partner') {
+          setConfig(prev => ({ ...prev, [key]: !prev[key] }));
+          addActivity('config_change', `${key} ${!config[key] ? 'enabled' : 'disabled'} by accountability partner`, 'medium');
+        }
+      };
+
+      const renderUserDashboard = () => (
+        <div style={styles.contentSection}>
+          {/* Status Card */}
+          <div style={styles.statusCard}>
+            <div style={styles.statusHeader}>
+              <div style={styles.statusIconWrapper}>
+                <Shield size={36} color="white" />
+              </div>
+              <div>
+                <h2 style={styles.statusTitle}>SafeGuard Active</h2>
+                <p style={styles.statusSubtitle}>Protected for {user.cleanDays} days</p>
+              </div>
+            </div>
+            <div style={styles.restrictionLevel}>
+              <span style={{...styles.restrictionBadge, ...styles[`badge_${restrictionLevel}`]}}>
+                {restrictionLevel.toUpperCase()} PROTECTION
+              </span>
+            </div>
+          </div>
+
+          {/* Progress Section */}
+          <div style={styles.card}>
+            <div style={styles.cardHeader}>
+              <Calendar size={24} color="#00d4ff" />
+              <h3 style={styles.cardTitle}>Recovery Progress</h3>
+            </div>
+            <div style={styles.milestoneTrack}>
+              <div style={user.cleanDays >= 30 ? styles.milestoneCompleted : styles.milestoneActive}>
+                <div style={styles.milestoneNumber}>30</div>
+                <div style={styles.milestoneLabel}>Days</div>
+                {user.cleanDays >= 30 && <div style={styles.checkmark}>✓</div>}
+              </div>
+              <div style={user.cleanDays >= 30 ? styles.milestoneLineCompleted : styles.milestoneLine} />
+              <div style={user.cleanDays >= 90 ? styles.milestoneCompleted : (user.cleanDays >= 30 ? styles.milestoneActive : styles.milestone)}>
+                <div style={styles.milestoneNumber}>90</div>
+                <div style={styles.milestoneLabel}>Days</div>
+                {user.cleanDays >= 90 && <div style={styles.checkmark}>✓</div>}
+              </div>
+              <div style={user.cleanDays >= 90 ? styles.milestoneLineCompleted : styles.milestoneLine} />
+              <div style={user.cleanDays >= 365 ? styles.milestoneCompleted : (user.cleanDays >= 90 ? styles.milestoneActive : styles.milestone)}>
+                <div style={styles.milestoneNumber}>365</div>
+                <div style={styles.milestoneLabel}>Days</div>
+                {user.cleanDays >= 365 && <div style={styles.checkmark}>✓</div>}
+              </div>
+            </div>
+            <div style={styles.progressInfo}>
+              <p>Next milestone in <strong style={{color: '#00d4ff'}}>{user.cleanDays < 30 ? 30 - user.cleanDays : user.cleanDays < 90 ? 90 - user.cleanDays : 365 - user.cleanDays}</strong> days</p>
+              <p style={styles.progressNote}>Restrictions automatically ease as you reach milestones</p>
+            </div>
+          </div>
+
+          {/* Active Restrictions */}
+          <div style={styles.card}>
+            <div style={styles.cardHeader}>
+              <Lock size={24} color="#00d4ff" />
+              <h3 style={styles.cardTitle}>Active Protections</h3>
+            </div>
+            <div style={styles.restrictionsList}>
+              {config.blockAdultContent && (
+                <div style={styles.restrictionItem}>
+                  <div style={styles.restrictionIcon}>🔞</div>
+                  <div style={styles.restrictionDetails}>
+                    <div style={styles.restrictionName}>Adult Content Blocked</div>
+                    <div style={styles.restrictionDesc}>Websites and apps filtered</div>
+                  </div>
+                  <Lock size={20} color="#00d4ff" />
+                </div>
+              )}
+              {config.blockDatingApps && (
+                <div style={styles.restrictionItem}>
+                  <div style={styles.restrictionIcon}>💕</div>
+                  <div style={styles.restrictionDetails}>
+                    <div style={styles.restrictionName}>Dating Apps Blocked</div>
+                    <div style={styles.restrictionDesc}>All dating platforms restricted</div>
+                  </div>
+                  <Lock size={20} color="#00d4ff" />
+                </div>
+              )}
+              {config.restrictCalls && (
+                <div style={styles.restrictionItem}>
+                  <div style={styles.restrictionIcon}>📞</div>
+                  <div style={styles.restrictionDetails}>
+                    <div style={styles.restrictionName}>Call Restrictions</div>
+                    <div style={styles.restrictionDesc}>{config.approvedContacts.length} approved contacts only</div>
+                  </div>
+                  <Lock size={20} color="#00d4ff" />
+                </div>
+              )}
+              {config.scheduleEnabled && (
+                <div style={styles.restrictionItem}>
+                  <div style={styles.restrictionIcon}>🌙</div>
+                  <div style={styles.restrictionDetails}>
+                    <div style={styles.restrictionName}>Night Protection</div>
+                    <div style={styles.restrictionDesc}>{config.scheduleStart} - {config.scheduleEnd} enhanced mode</div>
+                  </div>
+                  <Lock size={20} color="#00d4ff" />
+                </div>
+              )}
+            </div>
+          </div>
+
+          {/* Approved Contacts */}
+          <div style={styles.card}>
+            <div style={styles.cardHeader}>
+              <Phone size={24} color="#00d4ff" />
+              <h3 style={styles.cardTitle}>Approved Contacts</h3>
+            </div>
+            <div style={styles.contactsList}>
+              {config.approvedContacts.map(contact => (
+                <div key={contact.id} style={styles.contactItem}>
+                  <div style={styles.contactAvatar}>{contact.name.charAt(0)}</div>
+                  <div style={styles.contactInfo}>
+                    <div style={styles.contactName}>{contact.name}</div>
+                    <div style={styles.contactRelationship}>{contact.relationship}</div>
+                  </div>
+                  <a href={`tel:${contact.phone}`} style={styles.callButton}>
+                    <Phone size={16} color="white" />
+                  </a>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Emergency Override */}
+          <div style={{...styles.card, ...styles.emergencyCard}}>
+            <div style={styles.cardHeader}>
+              <AlertTriangle size={24} color="#ef4444" />
+              <h3 style={styles.cardTitle}>Emergency Override</h3>
+            </div>
+            {!overrideRequest ? (
+              <div style={styles.emergencyContent}>
+                <p style={styles.emergencyWarning}>
+                  Request temporary access to restricted content. Your accountability partner will be notified immediately.
+                </p>
+                <button 
+                  style={styles.overrideButton}
+                  onClick={() => requestOverride('Emergency medical need')}
+                  onMouseOver={(e) => e.target.style.transform = 'translateY(-2px)'}
+                  onMouseOut={(e) => e.target.style.transform = 'translateY(0)'}
+                >
+                  Request Emergency Access
+                </button>
+              </div>
+            ) : (
+              <div style={styles.overridePending}>
+                <div style={styles.overrideStatus}>
+                  <Clock size={48} color="#fbbf24" style={{animation: 'rotate 2s linear infinite'}} />
+                  <div>
+                    <div style={styles.overrideTitle}>Waiting Period Active</div>
+                    <div style={styles.overrideTime}>{formatTimeRemaining(overrideWaitTime)}</div>
+                  </div>
+                </div>
+                <p style={styles.overrideMessage}>
+                  Your accountability partner has been notified. You must wait before access can be granted.
+                </p>
+                <button 
+                  style={styles.cancelButton}
+                  onClick={() => {
+                    setOverrideRequest(null);
+                    setOverrideWaitTime(0);
+                    addActivity('override_cancelled', 'Override request cancelled by user', 'medium');
+                  }}
+                >
+                  Cancel Request
+                </button>
+              </div>
+            )}
+          </div>
+
+          {/* Recent Activity */}
+          <div style={styles.card}>
+            <div style={styles.cardHeader}>
+              <Bell size={24} color="#00d4ff" />
+              <h3 style={styles.cardTitle}>Recent Activity</h3>
+            </div>
+            <div style={styles.activityList}>
+              {activityLog.slice(0, 5).map(log => (
+                <div key={log.id} style={styles.activityItem}>
+                  <div style={styles.activityTime}>
+                    {log.timestamp.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
+                  </div>
+                  <div style={styles.activityDetails}>
+                    <div style={styles.activityAction}>{log.action}</div>
+                    <div style={styles.activityType}>{log.type.replace('_', ' ')}</div>
+                  </div>
+                  <div style={{...styles.activityBadge, ...styles[`severity_${log.severity}`]}}>
+                    {log.severity}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      );
+
+      const renderPartnerDashboard = () => (
+        <div style={styles.contentSection}>
+          {/* Partner Header */}
+          <div style={styles.partnerStatusCard}>
+            <div style={styles.statusHeader}>
+              <div style={styles.partnerIconWrapper}>
+                <User size={36} color="white" />
+              </div>
+              <div>
+                <h2 style={styles.statusTitle}>Accountability Partner</h2>
+                <p style={styles.statusSubtitle}>Managing {user.name}'s SafeGuard</p>
+              </div>
+            </div>
+          </div>
+
+          {/* User Status Overview */}
+          <div style={styles.card}>
+            <div style={styles.cardHeader}>
+              <TrendingUp size={24} color="#00d4ff" />
+              <h3 style={styles.cardTitle}>User Status</h3>
+            </div>
+            <div style={styles.statsGrid}>
+              <div style={styles.statItem}>
+                <div style={styles.statValue}>{user.cleanDays}</div>
+                <div style={styles.statLabel}>Clean Days</div>
+              </div>
+              <div style={styles.statItem}>
+                <div style={styles.statValue}>{stats.blocksToday}</div>
+                <div style={styles.statLabel}>Blocks Today</div>
+              </div>
+              <div style={styles.statItem}>
+                <div style={styles.statValue}>{stats.complianceRate}%</div>
+                <div style={styles.statLabel}>Compliance</div>
+              </div>
+              <div style={styles.statItem}>
+                <div style={styles.statValue}>{restrictionLevel}</div>
+                <div style={styles.statLabel}>Protection Level</div>
+              </div>
+            </div>
+          </div>
+
+          {/* Pending Override */}
+          {overrideRequest && (
+            <div style={{...styles.card, ...styles.alertCard}}>
+              <div style={styles.cardHeader}>
+                <AlertTriangle size={24} color="#fbbf24" />
+                <h3 style={styles.cardTitle}>Override Request Pending</h3>
+              </div>
+              <div style={styles.overrideRequest}>
+                <div style={styles.requestDetails}>
+                  <div style={styles.requestInfo}><strong>Reason:</strong> {overrideRequest.reason}</div>
+                  <div style={styles.requestInfo}><strong>Requested:</strong> {overrideRequest.timestamp.toLocaleTimeString()}</div>
+                  <div style={styles.requestInfo}><strong>Wait Time:</strong> {formatTimeRemaining(overrideWaitTime)} remaining</div>
+                </div>
+                <div style={styles.requestActions}>
+                  <button 
+                    style={{...styles.approveButton, opacity: overrideWaitTime > 0 ? 0.5 : 1}}
+                    onClick={() => {
+                      if (overrideWaitTime === 0) {
+                        setOverrideRequest({ ...overrideRequest, status: 'approved' });
+                        addActivity('override_approved', 'Override approved by accountability partner', 'high');
+                        setTimeout(() => setOverrideRequest(null), 3000);
+                      }
+                    }}
+                    disabled={overrideWaitTime > 0}
+                  >
+                    <Check size={16} color="white" />
+                    <span>Approve Access</span>
+                  </button>
+                  <button 
+                    style={styles.denyButton}
+                    onClick={() => {
+                      setOverrideRequest(null);
+                      setOverrideWaitTime(0);
+                      addActivity('override_denied', 'Override denied by accountability partner', 'high');
+                    }}
+                  >
+                    <X size={16} color="white" />
+                    <span>Deny Request</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Configuration Controls */}
+          <div style={styles.card}>
+            <div style={styles.cardHeader}>
+              <Settings size={24} color="#00d4ff" />
+              <h3 style={styles.cardTitle}>Protection Configuration</h3>
+            </div>
+            <div style={styles.configControls}>
+              {[
+                { key: 'blockAdultContent', name: 'Block Adult Content', desc: 'Websites, apps, and streaming services' },
+                { key: 'blockDatingApps', name: 'Block Dating Apps', desc: 'Tinder, Grindr, Bumble, etc.' },
+                { key: 'blockSocialMedia', name: 'Block Social Media', desc: 'Instagram, Snapchat, Facebook, etc.' },
+                { key: 'restrictCalls', name: 'Restrict Phone Calls', desc: 'Only approved contacts can call/be called' },
+                { key: 'restrictMessaging', name: 'Restrict Messaging', desc: 'Only approved contacts for SMS/messaging' },
+                { key: 'preventAppInstall', name: 'Prevent App Installation', desc: 'Block downloading new apps' },
+                { key: 'scheduleEnabled', name: 'Night Protection Schedule', desc: `${config.scheduleStart} - ${config.scheduleEnd} enhanced restrictions` }
+              ].map(item => (
+                <div key={item.key} style={styles.configItem}>
+                  <div style={styles.configInfo}>
+                    <div style={styles.configName}>{item.name}</div>
+                    <div style={styles.configDesc}>{item.desc}</div>
+                  </div>
+                  <button 
+                    style={{...styles.toggleButton, ...(config[item.key] ? styles.toggleActive : {})}}
+                    onClick={() => toggleConfig(item.key)}
+                  >
+                    {config[item.key] ? <Lock size={20} color="white" /> : <Unlock size={20} color="rgba(255,255,255,0.6)" />}
+                  </button>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Activity Monitor */}
+          <div style={styles.card}>
+            <div style={styles.cardHeader}>
+              <Eye size={24} color="#00d4ff" />
+              <h3 style={styles.cardTitle}>Activity Monitor</h3>
+            </div>
+            <div style={styles.activityList}>
+              {activityLog.map(log => (
+                <div key={log.id} style={styles.activityItem}>
+                  <div style={styles.activityTimestamp}>
+                    {log.timestamp.toLocaleDateString()} {log.timestamp.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}
+                  </div>
+                  <div style={styles.activityDetails}>
+                    <div style={styles.activityAction}>{log.action}</div>
+                    <div style={styles.activityType}>{log.type.replace('_', ' ')}</div>
+                  </div>
+                  <div style={{...styles.activityBadge, ...styles[`severity_${log.severity}`]}}>
+                    {log.severity}
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </div>
+      );
+
+      return (
+        <div style={styles.container}>
+          {/* Header */}
+          <header style={styles.header}>
+            <div style={styles.headerContent}>
+              <div style={styles.logo}>
+                <Shield size={32} color="#00d4ff" />
+                <span style={styles.logoText}>SafeGuard Mode</span>
+              </div>
+              <div style={styles.viewSwitcher}>
+                <button 
+                  style={{...styles.viewButton, ...(viewMode === 'user' ? styles.viewButtonActive : {})}}
+                  onClick={() => setViewMode('user')}
+                >
+                  <Smartphone size={18} color="white" />
+                  <span>User View</span>
+                </button>
+                <button 
+                  style={{...styles.viewButton, ...(viewMode === 'partner' ? styles.viewButtonActive : {})}}
+                  onClick={() => setViewMode('partner')}
+                >
+                  <User size={18} color="white" />
+                  <span>Partner View</span>
+                </button>
+              </div>
+            </div>
+          </header>
+
+          {/* Main Content */}
+          <main style={styles.main}>
+            {viewMode === 'user' ? renderUserDashboard() : renderPartnerDashboard()}
+          </main>
+        </div>
+      );
+    };
+
+    // Styles
+    const styles = {
+      container: {
+        minHeight: '100vh',
+        background: 'linear-gradient(135deg, #0f0c29 0%, #302b63 50%, #24243e 100%)',
+        color: 'white'
+      },
+      header: {
+        background: 'rgba(15, 12, 41, 0.9)',
+        backdropFilter: 'blur(20px)',
+        borderBottom: '1px solid rgba(255, 255, 255, 0.1)',
+        padding: '1.5rem 0',
+        position: 'sticky',
+        top: 0,
+        zIndex: 100
+      },
+      headerContent: {
+        maxWidth: '1200px',
+        margin: '0 auto',
+        padding: '0 2rem',
+        display: 'flex',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        flexWrap: 'wrap',
+        gap: '1rem'
+      },
+      logo: {
+        display: 'flex',
+        alignItems: 'center',
+        gap: '0.75rem'
+      },
+      logoText: {
+        fontSize: '1.5rem',
+        fontWeight: 700,
+        background: 'linear-gradient(135deg, #00d4ff, #7b2ff7)',
+        WebkitBackgroundClip: 'text',
+        WebkitTextFillColor: 'transparent',
+        backgroundClip: 'text'
+      },
+      viewSwitcher: {
+        display: 'flex',
+        gap: '0.5rem',
+        background: 'rgba(255, 255, 255, 0.05)',
+        padding: '0.25rem',
+        borderRadius: '12px'
+      },
+      viewButton: {
+        display: 'flex',
+        alignItems: 'center',
+        gap: '0.5rem',
+        padding: '0.75rem 1.5rem',
+        background: 'transparent',
+        border: 'none',
+        color: 'rgba(255, 255, 255, 0.6)',
+        borderRadius: '8px',
+        cursor: 'pointer',
+        transition: 'all 0.3s ease',
+        fontSize: '0.95rem',
+        fontWeight: 500
+      },
+      viewButtonActive: {
+        background: 'linear-gradient(135deg, #00d4ff, #7b2ff7)',
+        color: 'white',
+        boxShadow: '0 4px 15px rgba(0, 212, 255, 0.3)'
+      },
+      main: {
+        padding: '3rem 0'
+      },
+      contentSection: {
+        maxWidth: '1200px',
+        margin: '0 auto',
+        padding: '0 2rem',
+        display: 'flex',
+        flexDirection: 'column',
+        gap: '1.5rem'
+      },
+      card: {
+        background: 'rgba(255, 255, 255, 0.05)',
+        backdropFilter: 'blur(10px)',
+        border: '1px solid rgba(255, 255, 255, 0.1)',
+        borderRadius: '16px',
+        padding: '1.5rem',
+        transition: 'all 0.3s ease'
+      },
+      emergencyCard: {
+        background: 'rgba(239, 68, 68, 0.1)',
+        borderColor: 'rgba(239, 68, 68, 0.3)'
+      },
+      alertCard: {
+        background: 'rgba(251, 191, 36, 0.1)',
+        borderColor: 'rgba(251, 191, 36, 0.3)'
+      },
+      cardHeader: {
+        display: 'flex',
+        alignItems: 'center',
+        gap: '0.75rem',
+        marginBottom: '1.5rem'
+      },
+      cardTitle: {
+        fontSize: '1.25rem',
+        fontWeight: 600,
+        margin: 0
+      },
+      statusCard: {
+        background: 'linear-gradient(135deg, rgba(0, 212, 255, 0.1), rgba(123, 47, 247, 0.1))',
+        border: '2px solid rgba(0, 212, 255, 0.3)',
+        borderRadius: '20px',
+        padding: '2rem',
+        boxShadow: '0 8px 32px rgba(0, 212, 255, 0.2)'
+      },
+      partnerStatusCard: {
+        background: 'linear-gradient(135deg, rgba(34, 197, 94, 0.1), rgba(16, 185, 129, 0.1))',
+        border: '2px solid rgba(34, 197, 94, 0.3)',
+        borderRadius: '20px',
+        padding: '2rem',
+        boxShadow: '0 8px 32px rgba(34, 197, 94, 0.2)'
+      },
+      statusHeader: {
+        display: 'flex',
+        alignItems: 'center',
+        gap: '1.5rem',
+        marginBottom: '1rem'
+      },
+      statusIconWrapper: {
+        width: '64px',
+        height: '64px',
+        background: 'linear-gradient(135deg, #00d4ff, #7b2ff7)',
+        borderRadius: '16px',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        boxShadow: '0 4px 20px rgba(0, 212, 255, 0.4)'
+      },
+      partnerIconWrapper: {
+        width: '64px',
+        height: '64px',
+        background: 'linear-gradient(135deg, #22c55e, #10b981)',
+        borderRadius: '16px',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        boxShadow: '0 4px 20px rgba(34, 197, 94, 0.4)'
+      },
+      statusTitle: {
+        fontSize: '1.75rem',
+        fontWeight: 700,
+        margin: 0,
+        marginBottom: '0.25rem'
+      },
+      statusSubtitle: {
+        fontSize: '1rem',
+        color: 'rgba(255, 255, 255, 0.7)',
+        margin: 0
+      },
+      restrictionLevel: {
+        marginTop: '1rem'
+      },
+      restrictionBadge: {
+        display: 'inline-block',
+        padding: '0.5rem 1rem',
+        borderRadius: '8px',
+        fontSize: '0.875rem',
+        fontWeight: 600,
+        letterSpacing: '0.05em'
+      },
+      badge_maximum: {
+        background: 'rgba(239, 68, 68, 0.2)',
+        color: '#fca5a5',
+        border: '1px solid rgba(239, 68, 68, 0.4)'
+      },
+      badge_moderate: {
+        background: 'rgba(251, 191, 36, 0.2)',
+        color: '#fcd34d',
+        border: '1px solid rgba(251, 191, 36, 0.4)'
+      },
+      badge_minimal: {
+        background: 'rgba(34, 197, 94, 0.2)',
+        color: '#86efac',
+        border: '1px solid rgba(34, 197, 94, 0.4)'
+      },
+      milestoneTrack: {
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        marginBottom: '2rem',
+        padding: '0 2rem'
+      },
+      milestone: {
+        position: 'relative',
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        gap: '0.5rem'
+      },
+      milestoneActive: {
+        position: 'relative',
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        gap: '0.5rem'
+      },
+      milestoneCompleted: {
+        position: 'relative',
+        display: 'flex',
+        flexDirection: 'column',
+        alignItems: 'center',
+        gap: '0.5rem'
+      },
+      milestoneNumber: {
+        width: '60px',
+        height: '60px',
+        borderRadius: '50%',
+        background: 'rgba(255, 255, 255, 0.1)',
+        border: '2px solid rgba(255, 255, 255, 0.3)',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        fontSize: '1.25rem',
+        fontWeight: 700
+      },
+      milestoneLabel: {
+        fontSize: '0.875rem',
+        color: 'rgba(255, 255, 255, 0.7)'
+      },
+      checkmark: {
+        position: 'absolute',
+        top: '-5px',
+        right: '-5px',
+        width: '24px',
+        height: '24px',
+        background: '#22c55e',
+        borderRadius: '50%',
+        color: 'white',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        fontSize: '14px'
+      },
+      milestoneLine: {
+        flex: 1,
+        height: '2px',
+        background: 'rgba(255, 255, 255, 0.2)',
+        margin: '0 1rem'
+      },
+      milestoneLineCompleted: {
+        flex: 1,
+        height: '2px',
+        background: 'linear-gradient(90deg, #22c55e, #10b981)',
+        margin: '0 1rem'
+      },
+      progressInfo: {
+        textAlign: 'center',
+        padding: '1rem',
+        background: 'rgba(255, 255, 255, 0.05)',
+        borderRadius: '12px'
+      },
+      progressNote: {
+        fontSize: '0.875rem',
+        color: 'rgba(255, 255, 255, 0.6)',
+        marginTop: '0.5rem'
+      },
+      restrictionsList: {
+        display: 'grid',
+        gap: '1rem'
+      },
+      restrictionItem: {
+        display: 'flex',
+        alignItems: 'center',
+        gap: '1rem',
+        padding: '1rem',
+        background: 'rgba(255, 255, 255, 0.05)',
+        borderRadius: '12px',
+        border: '1px solid rgba(255, 255, 255, 0.1)'
+      },
+      restrictionIcon: {
+        fontSize: '2rem',
+        width: '48px',
+        height: '48px',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        background: 'rgba(255, 255, 255, 0.1)',
+        borderRadius: '10px'
+      },
+      restrictionDetails: {
+        flex: 1
+      },
+      restrictionName: {
+        fontWeight: 600,
+        marginBottom: '0.25rem'
+      },
+      restrictionDesc: {
+        fontSize: '0.875rem',
+        color: 'rgba(255, 255, 255, 0.6)'
+      },
+      contactsList: {
+        display: 'grid',
+        gap: '0.75rem'
+      },
+      contactItem: {
+        display: 'flex',
+        alignItems: 'center',
+        gap: '1rem',
+        padding: '1rem',
+        background: 'rgba(255, 255, 255, 0.05)',
+        borderRadius: '12px'
+      },
+      contactAvatar: {
+        width: '48px',
+        height: '48px',
+        borderRadius: '50%',
+        background: 'linear-gradient(135deg, #00d4ff, #7b2ff7)',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        fontWeight: 700,
+        fontSize: '1.25rem'
+      },
+      contactInfo: {
+        flex: 1
+      },
+      contactName: {
+        fontWeight: 600,
+        marginBottom: '0.25rem'
+      },
+      contactRelationship: {
+        fontSize: '0.875rem',
+        color: 'rgba(255, 255, 255, 0.6)'
+      },
+      callButton: {
+        width: '40px',
+        height: '40px',
+        borderRadius: '50%',
+        background: 'linear-gradient(135deg, #22c55e, #10b981)',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        textDecoration: 'none',
+        transition: 'all 0.2s ease'
+      },
+      emergencyContent: {
+        textAlign: 'center',
+        padding: '1rem'
+      },
+      emergencyWarning: {
+        marginBottom: '1.5rem',
+        color: 'rgba(255, 255, 255, 0.8)'
+      },
+      overrideButton: {
+        width: '100%',
+        padding: '1rem',
+        background: 'linear-gradient(135deg, #ef4444, #dc2626)',
+        border: 'none',
+        borderRadius: '12px',
+        color: 'white',
+        fontWeight: 600,
+        fontSize: '1rem',
+        cursor: 'pointer',
+        transition: 'all 0.3s ease'
+      },
+      overridePending: {
+        textAlign: 'center'
+      },
+      overrideStatus: {
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        gap: '1rem',
+        padding: '1.5rem',
+        background: 'rgba(251, 191, 36, 0.1)',
+        borderRadius: '12px',
+        marginBottom: '1rem'
+      },
+      overrideTitle: {
+        fontWeight: 600,
+        marginBottom: '0.5rem'
+      },
+      overrideTime: {
+        fontSize: '1.5rem',
+        fontWeight: 700,
+        color: '#fbbf24'
+      },
+      overrideMessage: {
+        marginBottom: '1.5rem',
+        color: 'rgba(255, 255, 255, 0.8)'
+      },
+      cancelButton: {
+        padding: '0.75rem 2rem',
+        background: 'rgba(255, 255, 255, 0.1)',
+        border: '1px solid rgba(255, 255, 255, 0.2)',
+        borderRadius: '8px',
+        color: 'white',
+        fontWeight: 500,
+        cursor: 'pointer'
+      },
+      activityList: {
+        display: 'grid',
+        gap: '0.75rem'
+      },
+      activityItem: {
+        display: 'flex',
+        alignItems: 'center',
+        gap: '1rem',
+        padding: '1rem',
+        background: 'rgba(255, 255, 255, 0.05)',
+        borderRadius: '12px'
+      },
+      activityTime: {
+        fontSize: '0.875rem',
+        color: 'rgba(255, 255, 255, 0.6)',
+        minWidth: '80px'
+      },
+      activityTimestamp: {
+        fontSize: '0.875rem',
+        color: 'rgba(255, 255, 255, 0.6)',
+        minWidth: '150px'
+      },
+      activityDetails: {
+        flex: 1
+      },
+      activityAction: {
+        fontWeight: 500,
+        marginBottom: '0.25rem'
+      },
+      activityType: {
+        fontSize: '0.875rem',
+        color: 'rgba(255, 255, 255, 0.6)',
+        textTransform: 'capitalize'
+      },
+      activityBadge: {
+        padding: '0.25rem 0.75rem',
+        borderRadius: '6px',
+        fontSize: '0.75rem',
+        fontWeight: 600,
+        textTransform: 'uppercase'
+      },
+      severity_low: {
+        background: 'rgba(34, 197, 94, 0.2)',
+        color: '#86efac'
+      },
+      severity_medium: {
+        background: 'rgba(251, 191, 36, 0.2)',
+        color: '#fcd34d'
+      },
+      severity_high: {
+        background: 'rgba(249, 115, 22, 0.2)',
+        color: '#fdba74'
+      },
+      severity_critical: {
+        background: 'rgba(239, 68, 68, 0.2)',
+        color: '#fca5a5'
+      },
+      statsGrid: {
+        display: 'grid',
+        gridTemplateColumns: 'repeat(auto-fit, minmax(150px, 1fr))',
+        gap: '1.5rem'
+      },
+      statItem: {
+        textAlign: 'center',
+        padding: '1.5rem',
+        background: 'rgba(255, 255, 255, 0.05)',
+        borderRadius: '12px'
+      },
+      statValue: {
+        fontSize: '2rem',
+        fontWeight: 700,
+        color: '#00d4ff',
+        marginBottom: '0.5rem'
+      },
+      statLabel: {
+        fontSize: '0.875rem',
+        color: 'rgba(255, 255, 255, 0.6)',
+        textTransform: 'uppercase',
+        letterSpacing: '0.05em'
+      },
+      configControls: {
+        display: 'grid',
+        gap: '1rem'
+      },
+      configItem: {
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'space-between',
+        padding: '1rem',
+        background: 'rgba(255, 255, 255, 0.05)',
+        borderRadius: '12px'
+      },
+      configInfo: {
+        flex: 1
+      },
+      configName: {
+        fontWeight: 600,
+        marginBottom: '0.25rem'
+      },
+      configDesc: {
+        fontSize: '0.875rem',
+        color: 'rgba(255, 255, 255, 0.6)'
+      },
+      toggleButton: {
+        width: '56px',
+        height: '32px',
+        borderRadius: '16px',
+        border: 'none',
+        background: 'rgba(255, 255, 255, 0.1)',
+        cursor: 'pointer',
+        transition: 'all 0.3s ease',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center'
+      },
+      toggleActive: {
+        background: 'linear-gradient(135deg, #00d4ff, #7b2ff7)',
+        boxShadow: '0 4px 15px rgba(0, 212, 255, 0.3)'
+      },
+      overrideRequest: {
+        padding: '1rem'
+      },
+      requestDetails: {
+        marginBottom: '1.5rem',
+        padding: '1rem',
+        background: 'rgba(255, 255, 255, 0.05)',
+        borderRadius: '12px'
+      },
+      requestInfo: {
+        marginBottom: '0.75rem',
+        fontSize: '0.95rem'
+      },
+      requestActions: {
+        display: 'flex',
+        gap: '1rem'
+      },
+      approveButton: {
+        flex: 1,
+        padding: '1rem',
+        border: 'none',
+        borderRadius: '12px',
+        fontWeight: 600,
+        cursor: 'pointer',
+        transition: 'all 0.3s ease',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        gap: '0.5rem',
+        background: 'linear-gradient(135deg, #22c55e, #10b981)',
+        color: 'white'
+      },
+      denyButton: {
+        flex: 1,
+        padding: '1rem',
+        border: 'none',
+        borderRadius: '12px',
+        fontWeight: 600,
+        cursor: 'pointer',
+        transition: 'all 0.3s ease',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        gap: '0.5rem',
+        background: 'linear-gradient(135deg, #ef4444, #dc2626)',
+        color: 'white'
+      }
+    };
+
+    // Render
+    const root = ReactDOM.createRoot(document.getElementById('root'));
+    root.render(<SafeGuardMode />);
+  </script>
+</body>
+</html>

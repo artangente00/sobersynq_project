@@ -1,0 +1,52 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Glow layer (keeps the same icon, just adds scalable neon glow) -->
+  <g opacity="0.28" filter="url(#glow)" stroke="#00E5FF" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <circle cx="256" cy="210" r="172"/>
+    <path d="M170 350 L342 350 L378 460 H134 L170 350 Z"/>
+    <rect x="146" y="395" width="220" height="86" rx="22"/>
+    <path d="M165 438 H347"/>
+    <path d="M256 140
+             C246 175 228 188 190 200
+             C228 212 246 225 256 280
+             C266 225 284 212 322 200
+             C284 188 266 175 256 140 Z"/>
+    <path d="M340 150
+             C334 168 324 174 306 180
+             C324 186 334 192 340 214
+             C346 192 356 186 374 180
+             C356 174 346 168 340 150 Z"/>
+  </g>
+
+  <!-- Crisp outline -->
+  <g stroke="#00E5FF" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Crystal ball -->
+    <circle cx="256" cy="210" r="172"/>
+
+    <!-- Stand -->
+    <path d="M170 350 L342 350 L378 460 H134 L170 350 Z"/>
+    <rect x="146" y="395" width="220" height="86" rx="22"/>
+    <path d="M165 438 H347"/>
+
+    <!-- Sparkles -->
+    <path d="M256 140
+             C246 175 228 188 190 200
+             C228 212 246 225 256 280
+             C266 225 284 212 322 200
+             C284 188 266 175 256 140 Z"/>
+    <path d="M340 150
+             C334 168 324 174 306 180
+             C324 186 334 192 340 214
+             C346 192 356 186 374 180
+             C356 174 346 168 340 150 Z"/>
+  </g>
+</svg>

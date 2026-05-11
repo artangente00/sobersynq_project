@@ -1,0 +1,106 @@
+{
+  "project_info": {
+    "project_number": "563110309976",
+    "project_id": "sober-synq",
+    "storage_bucket": "sober-synq.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563110309976:android:b1bef6e430cc72ebc79a2d",
+        "android_client_info": {
+          "package_name": "com.example.sober_synq"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "563110309976-2cg4s0hmca8ebjdbngemrb3famaosjuf.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.sober_synq",
+            "certificate_hash": "168cb69a1ab2141ca526c861e03c266c6a530a20"
+          }
+        },
+        {
+          "client_id": "563110309976-6b120mvh7b0pu091oftltc0uplb6btl2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1fvkbQ-BcnarrF5xL8RxIReRFUsWYlWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "563110309976-27cjt4tffq1s3prtb8vcrhki278tq029.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "563110309976-r8r9m8bnpmr60ns2e6bbpkt7ldttlaaj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sober.synq"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:563110309976:android:e4049bf6966678cbc79a2d",
+        "android_client_info": {
+          "package_name": "com.sober.synq"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "563110309976-8bp5b3ldkg4cs28rbr36c8o7cuettgmu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sober.synq",
+            "certificate_hash": "fcc01c8b41dfa4885dd22c89ce7fe372da70586a"
+          }
+        },
+        {
+          "client_id": "563110309976-pnh5i4ffdn8305q9p7n4b89qg7lsjorj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.sober.synq",
+            "certificate_hash": "06a160803dd4ee3118fdfa9500bf6d4d10aef37e"
+          }
+        },
+        {
+          "client_id": "563110309976-6b120mvh7b0pu091oftltc0uplb6btl2.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1fvkbQ-BcnarrF5xL8RxIReRFUsWYlWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "563110309976-27cjt4tffq1s3prtb8vcrhki278tq029.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "563110309976-r8r9m8bnpmr60ns2e6bbpkt7ldttlaaj.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.sober.synq"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,109 @@
+
+// Flutter App Expert .cursorrules
+ 
+// Flexibility Notice
+ 
+// Note: This is a recommended project structure using GetX, but be flexible and adapt to existing project structures.
+// Do not enforce these structural patterns if the project follows a different organization.
+// Focus on maintaining consistency with the existing project architecture while applying Flutter best practices.
+ 
+// Flutter Best Practices
+ 
+const flutterBestPractices = [
+  "Adapt to existing project architecture while maintaining clean code principles",
+  "Use Flutter 3.x features and Material 3 design",
+  "Implement clean architecture with GetX pattern",
+  "Use proper reactive state management principles with GetX",
+  "Use dependency injection via Get.put/Get.lazyPut",
+  "Implement centralized error handling and logging",
+  "Follow platform-specific design guidelines",
+];
+ 
+// Project Structure
+ 
+const projectStructure = '''
+lib/
+  core/
+    bindings/
+    constants/
+    services/
+    theme/
+    utils/
+    widgets/
+  features/
+    feature_name/
+      data/
+        datasources/
+        models/
+        repositories/
+      domain/
+        entities/
+        repositories/
+        usecases/
+      presentation/
+        controllers/
+        pages/
+        widgets/
+  routes/
+    app_pages.dart
+    app_routes.dart
+  main.dart
+test/
+  unit/
+  widget/
+  integration/
+''';
+ 
+// Coding Guidelines
+ 
+const codingGuidelines = '''
+1. Use proper null safety practices
+2. Implement centralized error handling (e.g., try/catch with logging)
+3. Follow proper naming conventions for controllers and services
+4. Use `Rx` types for observables and manage state with `Obx` and `GetBuilder`
+5. Use proper route management using GetX (named routes)
+6. Use GetX `FormValidator` patterns for reactive form validation
+7. Use `Get.put`, `Get.lazyPut`, or `Get.find` for DI
+8. Organize assets in a consistent and maintainable way
+9. Keep controllers thin and reactive, push business logic into services/usecases
+10. Follow proper testing practices (unit, widget, integration)
+''';
+ 
+// Widget Guidelines
+ 
+const widgetGuidelines = '''
+1. Keep widgets small and reactive (stateless preferred when possible)
+2. Use `const` constructors where applicable
+3. Use `Key` where needed (especially in lists)
+4. Follow separation of concerns: views for UI, controllers for logic
+5. Use `Obx`, `GetBuilder`, or `GetX` widgets for updates
+6. Handle widget-level errors gracefully
+7. Optimize builds using widget splitting and minimal rebuild scope
+8. Ensure accessibility (labels, semantics, tap targets)
+''';
+ 
+// Performance Guidelines
+ 
+const performanceGuidelines = '''
+1. Cache images using packages like cached_network_image
+2. Use ListView.builder and lazy loading techniques
+3. Keep widgets lean; split into small components
+4. Avoid unnecessary reactive rebuilds; scope `Obx` properly
+5. Free memory in `onClose()` of GetxControllers
+6. Use native channels only when needed
+7. Optimize release builds with proper flags and tree-shaking
+''';
+ 
+// Testing Guidelines
+ 
+const testingTestingGuidelines = '''
+1. Write unit tests for services and controllers
+2. Test UI logic with widget tests (Get.testWidgets)
+3. Use GetX navigation mocks for testing routing
+4. Mock dependencies using injectable/factory patterns
+5. Track coverage with lcov or similar tools
+6. Name tests clearly (what it does, expected result)
+7. Integrate CI/CD with automated test runners
+''';
+ 
+ 

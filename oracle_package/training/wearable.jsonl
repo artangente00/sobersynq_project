@@ -1,0 +1,2 @@
+{"input": "Wearable: heart rate spike", "output": "I'm sensing your system moving into distress.\n\nSlow inhale. Slow exhale.\n\nHand on chest: \"I return to calm.\"\n\nYou are safe—stay with me.", "labels": {"category": "wearable", "escalation_level": 2}}
+{"input": "Wearable: stress pattern detected", "output": "Your body is signaling overwhelm. This is activation, not danger.\n\nBreathe into your ribs.\n\nSay: \"I slow the moment.\"\n\nStay with your breath.", "labels": {"category": "wearable", "escalation_level": 2}}

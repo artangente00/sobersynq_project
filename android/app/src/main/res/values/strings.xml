@@ -1,0 +1,7 @@
+<resources>
+    <string name="safeguard_accessibility_label">Sober Synq SafeGuard</string>
+    <string name="safeguard_accessibility_description">Blocks selected apps when SafeGuard Mode is enabled.</string>
+    <string name="facebook_app_id">1605968504016388</string>
+    <string name="facebook_client_token">ff4e09854da675e70e7b0c3fdf639000</string>
+    <string name="fb_login_protocol_scheme">fb1605968504016388</string>
+</resources>

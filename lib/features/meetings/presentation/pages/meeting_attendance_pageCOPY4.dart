@@ -1,0 +1,711 @@
+// lib/features/meetings/pages/meeting_attendance_page.dart
+import 'package:cloud_firestore/cloud_firestore.dart';
+import 'package:firebase_auth/firebase_auth.dart';
+import 'package:flutter/material.dart';
+import 'package:intl/intl.dart';
+import 'package:url_launcher/url_launcher.dart';
+
+import '../../../../core/models/meetings.dart';
+
+class MeetingAttendancePage extends StatefulWidget {
+  final Meeting meeting;
+  const MeetingAttendancePage({super.key, required this.meeting});
+
+  @override
+  State<MeetingAttendancePage> createState() => _MeetingAttendancePageState();
+}
+
+class _MeetingAttendancePageState extends State<MeetingAttendancePage> {
+  final _db = FirebaseFirestore.instance;
+
+  String? _ownerUid;
+  List<String> _invitedUserIds = <String>[];
+  bool _loadingMeta = true;
+  bool _savingInvites = false;
+
+  // uid -> nice label (email if present; else uid)
+  final Map<String, String> _labelByUid = {};
+
+  // Optional Meet link stored on the meeting doc. If absent we use fallback.
+  String? _meetLink;
+  static const String _fallbackMeetLink =
+      'https://meet.google.com/dkm-eknr-oor?authuser=0&hl=en';
+
+  // stream for THIS user's invite doc under this meeting
+  Stream<DocumentSnapshot<Map<String, dynamic>>>? _inviteStream;
+
+  @override
+  void initState() {
+    super.initState();
+    _loadMeta();
+    final uid = FirebaseAuth.instance.currentUser?.uid;
+    if (uid != null) {
+      _inviteStream = _db
+          .collection('meetings')
+          .doc(widget.meeting.id)
+          .collection('invites')
+          .doc(uid)
+          .snapshots();
+    }
+  }
+
+  // ───────────────── helpers: label cache ─────────────────
+  String _labelFor(String uid) => _labelByUid[uid] ?? uid;
+
+  Future<void> _warmLabelsForUids(List<String> uids) async {
+    // fetch in chunks of 10 (whereIn limit)
+    const chunk = 10;
+    final toFetch = <String>{
+      for (final u in uids)
+        if (!_labelByUid.containsKey(u)) u,
+    }.toList();
+
+    for (var i = 0; i < toFetch.length; i += chunk) {
+      final part = toFetch.sublist(
+        i,
+        i + chunk > toFetch.length ? toFetch.length : i + chunk,
+      );
+      final snap = await _db
+          .collection('users')
+          .where(FieldPath.documentId, whereIn: part)
+          .get();
+
+      for (final d in snap.docs) {
+        final data = d.data() as Map<String, dynamic>;
+        final uid = (data['uid'] ?? d.id).toString();
+        final email = (data['email'] ?? '').toString().trim();
+        _labelByUid[uid] = email.isNotEmpty ? email : uid;
+      }
+
+      // any missing docIds (not found in users) → fall back to uid
+      for (final uid in part) {
+        _labelByUid.putIfAbsent(uid, () => uid);
+      }
+    }
+    if (mounted) setState(() {});
+  }
+
+  Future<void> _warmAllUsersOnce() async {
+    // Used by the invite sheet to show everyone with email labels
+    final usersSnap = await _db.collection('users').limit(500).get();
+    for (final d in usersSnap.docs) {
+      final data = d.data();
+      final uid = (data['uid'] ?? d.id).toString();
+      final email = (data['email'] ?? '').toString().trim();
+      _labelByUid[uid] = email.isNotEmpty ? email : uid;
+    }
+    if (mounted) setState(() {});
+  }
+
+  // ───────────────── load meeting meta ─────────────────
+  Future<void> _loadMeta() async {
+    try {
+      final snap = await _db
+          .collection('meetings')
+          .doc(widget.meeting.id)
+          .get();
+      final data = snap.data() ?? {};
+      final owner = (data['ownerUid'] ?? '') as String;
+      final List<dynamic>? arr = data['invitedUserIds'] as List<dynamic>?;
+      final invited = arr == null
+          ? <String>[]
+          : arr.map((e) => e.toString()).toList();
+
+      // NEW: read meetLink if present
+      final link = (data['meetLink'] ?? '').toString().trim();
+      _meetLink = link.isEmpty ? null : link;
+
+      setState(() {
+        _ownerUid = owner.isEmpty ? null : owner;
+        _invitedUserIds = invited;
+        _loadingMeta = false;
+      });
+
+      // warm labels for owner + invited so chips show emails
+      final toWarm = <String>[];
+      if (owner.isNotEmpty) toWarm.add(owner);
+      toWarm.addAll(invited);
+      if (toWarm.isNotEmpty) {
+        await _warmLabelsForUids(toWarm);
+      }
+    } catch (e) {
+      setState(() => _loadingMeta = false);
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(content: Text('Failed to load meeting meta: $e')),
+      );
+    }
+  }
+
+  bool get _isOwner =>
+      _ownerUid != null && _ownerUid == FirebaseAuth.instance.currentUser?.uid;
+
+  // ───────────────── Invite management (owner) ─────────────────
+  Future<void> _openInviteSheet() async {
+    // Warm labels for all users so the list shows emails
+    await _warmAllUsersOnce();
+
+    final currentOwner = _ownerUid;
+    // Build candidate list from the label map (populated from users)
+    final candidates =
+        _labelByUid.keys.where((uid) => uid != currentOwner).toList()
+          ..sort((a, b) => _labelFor(a).compareTo(_labelFor(b)));
+
+    final picked = await showModalBottomSheet<List<String>>(
+      context: context,
+      isScrollControlled: true,
+      builder: (ctx) {
+        final selected = {..._invitedUserIds};
+        return StatefulBuilder(
+          builder: (ctx, setBS) => Padding(
+            padding: EdgeInsets.only(
+              left: 16,
+              right: 16,
+              top: 16,
+              bottom: MediaQuery.of(ctx).viewInsets.bottom + 16,
+            ),
+            child: SafeArea(
+              top: false,
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Container(
+                    width: 40,
+                    height: 5,
+                    margin: const EdgeInsets.only(bottom: 12),
+                    decoration: BoxDecoration(
+                      color: Colors.grey.shade400,
+                      borderRadius: BorderRadius.circular(3),
+                    ),
+                  ),
+                  Row(
+                    children: [
+                      const Icon(Icons.person_add_alt_1),
+                      const SizedBox(width: 8),
+                      const Text(
+                        'Invite users (max 4)',
+                        style: TextStyle(
+                          fontSize: 16,
+                          fontWeight: FontWeight.w600,
+                        ),
+                      ),
+                      const Spacer(),
+                      Text('${selected.length}/4'),
+                    ],
+                  ),
+                  const SizedBox(height: 8),
+                  Flexible(
+                    child: ListView.separated(
+                      shrinkWrap: true,
+                      itemCount: candidates.length,
+                      separatorBuilder: (_, __) => const Divider(height: 1),
+                      itemBuilder: (_, i) {
+                        final uid = candidates[i];
+                        final checked = selected.contains(uid);
+                        final atLimit = !checked && selected.length >= 4;
+                        final emailLabel = _labelFor(uid);
+                        return ListTile(
+                          leading: const CircleAvatar(
+                            child: Icon(Icons.person),
+                          ),
+                          title: Text(emailLabel), // EMAIL visible
+                          trailing: Checkbox(
+                            value: checked,
+                            onChanged: atLimit && !checked
+                                ? null
+                                : (v) {
+                                    setBS(() {
+                                      if (v == true) {
+                                        selected.add(uid);
+                                      } else {
+                                        selected.remove(uid);
+                                      }
+                                    });
+                                  },
+                          ),
+                          onTap: () {
+                            if (atLimit && !checked) return;
+                            setBS(() {
+                              if (checked) {
+                                selected.remove(uid);
+                              } else {
+                                selected.add(uid);
+                              }
+                            });
+                          },
+                        );
+                      },
+                    ),
+                  ),
+                  const SizedBox(height: 12),
+                  Row(
+                    children: [
+                      Expanded(
+                        child: OutlinedButton.icon(
+                          icon: const Icon(Icons.close),
+                          label: const Text('Cancel'),
+                          onPressed: () => Navigator.pop(ctx),
+                        ),
+                      ),
+                      const SizedBox(width: 12),
+                      Expanded(
+                        child: FilledButton.icon(
+                          icon: const Icon(Icons.save),
+                          label: const Text('Save'),
+                          onPressed: () =>
+                              Navigator.pop(ctx, selected.toList()),
+                        ),
+                      ),
+                    ],
+                  ),
+                ],
+              ),
+            ),
+          ),
+        );
+      },
+    );
+
+    if (picked == null) return;
+    // make sure we have labels for any new picks (should already be warmed)
+    await _warmLabelsForUids(picked);
+    await _saveInvites(picked);
+  }
+
+  Future<void> _saveInvites(List<String> picked) async {
+    if (!_isOwner) return;
+    setState(() => _savingInvites = true);
+    try {
+      final uid = FirebaseAuth.instance.currentUser?.uid;
+      if (uid == null) throw 'Not signed in';
+
+      final meetingRef = _db.collection('meetings').doc(widget.meeting.id);
+
+      // 1) update invitedUserIds on the meeting document
+      await meetingRef.update({'invitedUserIds': picked});
+
+      // 2) create/update per-user invite docs
+      final batch = _db.batch();
+      for (final userId in picked) {
+        final invRef = meetingRef.collection('invites').doc(userId);
+        batch.set(invRef, {
+          'toUserId': userId,
+          'fromUserId': uid,
+          'status': 'pending',
+          'createdAt': FieldValue.serverTimestamp(),
+        }, SetOptions(merge: true));
+      }
+      await batch.commit();
+
+      setState(() => _invitedUserIds = picked);
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('Invites saved.')));
+    } catch (e) {
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(SnackBar(content: Text('Failed to save invites: $e')));
+    } finally {
+      setState(() => _savingInvites = false);
+    }
+  }
+
+  // ─────────────── Invite gate helpers (for invited users) ───────────────
+  bool _canAttendFromInvite(DocumentSnapshot<Map<String, dynamic>>? invSnap) {
+    if (_isOwner) return true; // owners are always allowed
+    if (invSnap == null || !invSnap.exists) return false;
+    final status = (invSnap.data()?['status'] ?? 'pending').toString();
+    return status == 'accepted';
+  }
+
+  Future<bool> ensureInviteAccepted() async {
+    if (_isOwner) return true;
+    final uid = FirebaseAuth.instance.currentUser?.uid;
+    if (uid == null) return false;
+    final inv = await _db
+        .collection('meetings')
+        .doc(widget.meeting.id)
+        .collection('invites')
+        .doc(uid)
+        .get();
+    if (!inv.exists || (inv.data()?['status'] ?? 'pending') != 'accepted') {
+      ScaffoldMessenger.of(context).showSnackBar(
+        const SnackBar(content: Text('Please accept the invitation first.')),
+      );
+      return false;
+    }
+    return true;
+  }
+
+  // ───────────────── Meet launcher ─────────────────
+  Future<void> _openMeetLink() async {
+    // sanitize
+    final raw = (_meetLink != null && _meetLink!.isNotEmpty)
+        ? _meetLink!
+        : _fallbackMeetLink;
+    final cleaned = raw.trim().replaceAll('\n', '').replaceAll(' ', '');
+
+    // ensure scheme
+    final String withScheme =
+        cleaned.startsWith('http://') || cleaned.startsWith('https://')
+        ? cleaned
+        : 'https://$cleaned';
+
+    final uri = Uri.parse(withScheme);
+
+    // Try external app (preferred), then fallback to in-app webview
+    final openedExternal = await launchUrl(
+      uri,
+      mode: LaunchMode.externalApplication,
+    );
+    if (!openedExternal) {
+      final openedInApp = await launchUrl(
+        uri,
+        mode: LaunchMode.inAppBrowserView, // or LaunchMode.inAppWebView
+      );
+      if (!openedInApp && mounted) {
+        ScaffoldMessenger.of(context).showSnackBar(
+          SnackBar(content: Text('Can’t open meet link: $withScheme')),
+        );
+      }
+    }
+  }
+
+  // Example hook you can call from your check-in button/flow.
+  // Guard with ensureInviteAccepted() and then open Google Meet.
+  Future<void> onCheckInPressed() async {
+    if (!await ensureInviteAccepted()) return;
+
+    final uid = FirebaseAuth.instance.currentUser?.uid;
+    if (uid == null) return;
+
+    await _db
+        .collection('meetings')
+        .doc(widget.meeting.id)
+        .collection('attendance')
+        .add({
+          'type': 'check_in',
+          'userId': uid,
+          'at': FieldValue.serverTimestamp(),
+        });
+
+    // NEW: open Meet link after check-in
+    await _openMeetLink();
+
+    if (mounted) {
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('Checked in')));
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final m = widget.meeting;
+    final df = DateFormat('EEE, MMM d • h:mm a');
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(m.name),
+        actions: [
+          if (!_loadingMeta && _isOwner)
+            IconButton(
+              tooltip: 'Invite users',
+              onPressed: _savingInvites ? null : _openInviteSheet,
+              icon: const Icon(Icons.person_add_alt_1),
+            ),
+        ],
+      ),
+      body: _loadingMeta
+          ? const Center(child: CircularProgressIndicator())
+          : StreamBuilder<DocumentSnapshot<Map<String, dynamic>>>(
+              stream: _isOwner ? null : _inviteStream,
+              builder: (context, inviteSnap) {
+                final inviteDoc = _isOwner
+                    ? null
+                    : (inviteSnap.data
+                          as DocumentSnapshot<Map<String, dynamic>>?);
+                final canAttend = _canAttendFromInvite(inviteDoc);
+
+                return ListView(
+                  padding: const EdgeInsets.all(16),
+                  children: [
+                    if (!_isOwner)
+                      _InviteStatusBanner(
+                        inviteSnap: inviteDoc,
+                        onAccept: _acceptInvite,
+                        onDecline: _declineInvite,
+                      ),
+
+                    Row(
+                      children: [
+                        Chip(
+                          avatar: Icon(
+                            m.isOnline ? Icons.wifi : Icons.place,
+                            size: 18,
+                          ),
+                          label: Text(m.isOnline ? 'Online' : 'In Person'),
+                        ),
+                        const SizedBox(width: 8),
+                        if (!m.isOnline)
+                          Chip(
+                            avatar: const Icon(Icons.radar, size: 18),
+                            label: Text(
+                              '${m.radiusMeters.toStringAsFixed(0)} m radius',
+                            ),
+                          ),
+                      ],
+                    ),
+                    const SizedBox(height: 8),
+                    Text(
+                      '${df.format(m.startTime)} — ${df.format(m.endTime)}',
+                      style: Theme.of(context).textTheme.bodyMedium,
+                    ),
+                    const SizedBox(height: 16),
+
+                    if (_invitedUserIds.isNotEmpty) ...[
+                      Text(
+                        'Invited users',
+                        style: Theme.of(context).textTheme.titleMedium,
+                      ),
+                      const SizedBox(height: 6),
+                      Wrap(
+                        spacing: 6,
+                        runSpacing: -6,
+                        children: _invitedUserIds
+                            .map(
+                              (u) => Chip(
+                                avatar: const Icon(Icons.person, size: 18),
+                                label: Text(_labelFor(u)), // EMAIL on chip
+                              ),
+                            )
+                            .toList(),
+                      ),
+                      const SizedBox(height: 16),
+                    ],
+
+                    SizedBox(
+                      width: double.infinity,
+                      child: FilledButton.icon(
+                        onPressed: canAttend ? onCheckInPressed : null,
+                        icon: const Icon(Icons.login),
+                        label: const Text('Check in'),
+                      ),
+                    ),
+                    const SizedBox(height: 12),
+
+                    const Divider(),
+                    const SizedBox(height: 12),
+                    Text(
+                      'Recent attendance events',
+                      style: Theme.of(context).textTheme.titleMedium,
+                    ),
+                    const SizedBox(height: 8),
+
+                    StreamBuilder<QuerySnapshot<Map<String, dynamic>>>(
+                      stream: _db
+                          .collection('meetings')
+                          .doc(m.id)
+                          .collection('attendance')
+                          .orderBy('at', descending: true)
+                          .limit(25)
+                          .snapshots(),
+                      builder: (context, snap) {
+                        if (snap.connectionState == ConnectionState.waiting) {
+                          return const Padding(
+                            padding: EdgeInsets.all(12.0),
+                            child: Center(child: CircularProgressIndicator()),
+                          );
+                        }
+                        if (snap.hasError) {
+                          return Text(
+                            'Error: ${snap.error}',
+                            style: const TextStyle(color: Colors.red),
+                          );
+                        }
+                        final docs = snap.data?.docs ?? [];
+                        if (docs.isEmpty) {
+                          return const Text('No attendance events yet.');
+                        }
+
+                        // Warm labels for any unknown userIds in the list
+                        final whoUids = <String>[
+                          for (final d in docs)
+                            (d.data()['userId'] ?? '').toString(),
+                        ]..removeWhere((e) => e.isEmpty);
+                        _warmLabelsForUids(whoUids);
+
+                        return Column(
+                          children: docs.map((d) {
+                            final data = d.data();
+                            final type = (data['type'] ?? '').toString();
+                            final at = (data['at'] as Timestamp?)?.toDate();
+                            final who = (data['userId'] ?? '').toString();
+                            return ListTile(
+                              leading: Icon(
+                                type == 'check_in'
+                                    ? Icons.login
+                                    : type == 'check_out'
+                                    ? Icons.logout
+                                    : Icons.event,
+                              ),
+                              title: Text(
+                                type.replaceAll('_', ' ').toUpperCase(),
+                              ),
+                              subtitle: Text(
+                                [
+                                  if (at != null)
+                                    DateFormat.yMd().add_jm().format(at),
+                                  if (who.isNotEmpty)
+                                    'by ${_labelFor(who)}', // EMAIL here
+                                ].join(' • '),
+                              ),
+                            );
+                          }).toList(),
+                        );
+                      },
+                    ),
+                  ],
+                );
+              },
+            ),
+    );
+  }
+
+  Future<void> _acceptInvite() async {
+    final user = FirebaseAuth.instance.currentUser;
+    if (user == null) return;
+
+    final uid = user.uid;
+    final emailLower = (user.email ?? '').toLowerCase();
+
+    final meetingRef = _db.collection('meetings').doc(widget.meeting.id);
+    final inviteRef = meetingRef.collection('invites').doc(uid);
+
+    // 1) update invite doc
+    await inviteRef.set({
+      'status': 'accepted',
+      'respondedAt': FieldValue.serverTimestamp(),
+    }, SetOptions(merge: true));
+
+    // 2) mirror status on meeting doc so list page can filter
+    final Map<String, dynamic> updates = {
+      'inviteStatusByUser.$uid': 'accepted',
+      'acceptedUserIds': FieldValue.arrayUnion([uid]),
+      'declinedUserIds': FieldValue.arrayRemove([uid]),
+    };
+
+    if (emailLower.isNotEmpty) {
+      updates['inviteStatusByEmail.$emailLower'] = 'accepted';
+      updates['acceptedEmails'] = FieldValue.arrayUnion([emailLower]);
+      updates['declinedEmails'] = FieldValue.arrayRemove([emailLower]);
+    }
+
+    await meetingRef.update(updates);
+
+    if (mounted) {
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('Invitation accepted')));
+    }
+  }
+
+  Future<void> _declineInvite() async {
+    final user = FirebaseAuth.instance.currentUser;
+    if (user == null) return;
+
+    final uid = user.uid;
+    final emailLower = (user.email ?? '').toLowerCase();
+
+    final meetingRef = _db.collection('meetings').doc(widget.meeting.id);
+    final inviteRef = meetingRef.collection('invites').doc(uid);
+
+    // 1) update invite doc
+    await inviteRef.set({
+      'status': 'declined',
+      'respondedAt': FieldValue.serverTimestamp(),
+    }, SetOptions(merge: true));
+
+    // 2) mirror status on meeting doc
+    final Map<String, dynamic> updates = {
+      'inviteStatusByUser.$uid': 'declined',
+      'declinedUserIds': FieldValue.arrayUnion([uid]),
+      'acceptedUserIds': FieldValue.arrayRemove([uid]),
+    };
+
+    if (emailLower.isNotEmpty) {
+      updates['inviteStatusByEmail.$emailLower'] = 'declined';
+      updates['declinedEmails'] = FieldValue.arrayUnion([emailLower]);
+      updates['acceptedEmails'] = FieldValue.arrayRemove([emailLower]);
+    }
+
+    await meetingRef.update(updates);
+
+    if (mounted) {
+      ScaffoldMessenger.of(
+        context,
+      ).showSnackBar(const SnackBar(content: Text('Invitation declined')));
+    }
+  }
+}
+
+class _InviteStatusBanner extends StatelessWidget {
+  const _InviteStatusBanner({
+    required this.inviteSnap,
+    required this.onAccept,
+    required this.onDecline,
+  });
+
+  final DocumentSnapshot<Map<String, dynamic>>? inviteSnap;
+  final VoidCallback onAccept;
+  final VoidCallback onDecline;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+
+    String status = 'pending';
+    if (inviteSnap != null && inviteSnap!.exists) {
+      status = (inviteSnap!.data()?['status'] ?? 'pending').toString();
+    }
+
+    Color bg;
+    String text;
+    List<Widget> actions = [];
+
+    switch (status) {
+      case 'accepted':
+        bg = scheme.primaryContainer;
+        text = 'You accepted this invite. You can check in.';
+        break;
+      case 'declined':
+        bg = scheme.errorContainer;
+        text = 'You declined this invite. Ask the owner to re-invite you.';
+        break;
+      default:
+        bg = scheme.surfaceVariant;
+        text = 'You have been invited to this meeting. Accept to check in.';
+        actions = [
+          TextButton(onPressed: onDecline, child: const Text('Decline')),
+          const SizedBox(width: 8),
+          FilledButton(onPressed: onAccept, child: const Text('Accept')),
+        ];
+    }
+
+    return Container(
+      margin: const EdgeInsets.only(bottom: 12),
+      padding: const EdgeInsets.all(12),
+      decoration: BoxDecoration(
+        color: bg,
+        borderRadius: BorderRadius.circular(12),
+      ),
+      child: Row(
+        children: [
+          const Icon(Icons.mark_email_unread),
+          const SizedBox(width: 8),
+          Expanded(child: Text(text)),
+          ...actions,
+        ],
+      ),
+    );
+  }
+}
